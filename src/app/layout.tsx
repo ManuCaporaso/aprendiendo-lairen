@@ -27,13 +27,14 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   applicationName: "Aprendiendo Lairenen",
   title: {
-    default: "Aprendiendo Lairenen — Contador de Vidas y Reglas",
+    default: "Aprendiendo Lairen — Contador de Vidas y Reglas",
     template: "%s · Aprendiendo Lairen",
   },
   description:
     "Compañero de mesa para Lairen: La Historia. Contador de vidas 1v1, reloj de ronda, dado D6 y consulta instantánea del manual, glosario, reglas de torneo y sanciones. Funciona offline.",
   keywords: [
     "Lairen",
+    "Aprendiendo Lairen"
     "La Historia",
     "TCG",
     "contador de vidas",
