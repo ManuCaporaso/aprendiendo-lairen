@@ -1,0 +1,51 @@
+{
+  "name": "Lairen Companion — Contador y Reglas",
+  "short_name": "Lairen",
+  "description": "Compañero de mesa para Lairen: La Historia. Contador de vidas, reloj de ronda y reglas offline.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D0F14",
+  "theme_color": "#0D0F14",
+  "lang": "es-AR",
+  "categories": ["games", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Contador de vidas",
+      "short_name": "Vidas",
+      "url": "/"
+    },
+    {
+      "name": "Buscar reglas",
+      "short_name": "Reglas",
+      "url": "/reglas"
+    },
+    {
+      "name": "Referencia rápida",
+      "short_name": "Referencia",
+      "url": "/herramientas"
+    }
+  ]
+}

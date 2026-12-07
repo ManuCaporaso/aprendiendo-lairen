@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+
+  /* Grimorio Lairen — paleta base */
+  --obsidian: #0b0d12;
+  --surface: #141821;
+  --elevated: #1c212e;
+  --gold: #d4af37;
+  --gold-bright: #e5b84b;
+  --gold-border: rgba(212, 175, 55, 0.28);
+  --parchment: #f4f4f6;
+  --muted: #9ca3af;
+
+  --background: var(--obsidian);
+  --foreground: var(--parchment);
+
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --bottom-nav-height: 64px;
+}
+
+@theme inline {
+  --color-obsidian: var(--obsidian);
+  --color-surface: var(--surface);
+  --color-elevated: var(--elevated);
+  --color-gold: var(--gold);
+  --color-gold-bright: var(--gold-bright);
+  --color-gold-border: var(--gold-border);
+  --color-parchment: var(--parchment);
+  --color-muted: var(--muted);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-display: var(--font-cinzel), "Cinzel", serif;
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-counter: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+
+  --shadow-grimoire: 0 18px 45px rgba(0, 0, 0, 0.45);
+  --shadow-gold: 0 0 0 1px var(--gold-border), 0 10px 30px rgba(212, 175, 55, 0.08);
+}
+
+* {
+  border-color: var(--gold-border);
+}
+
+html {
+  height: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100%;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overscroll-behavior-y: none;
+}
+
+button,
+[role="button"],
+a {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background-color: rgba(212, 175, 55, 0.35);
+  color: #fff;
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-cinzel), "Cinzel", serif;
+    letter-spacing: 0.03em;
+  }
+
+  .font-counter {
+    font-family: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+
+  .text-gold-glow {
+    text-shadow: 0 0 22px rgba(212, 175, 55, 0.35), 0 4px 20px rgba(0, 0, 0, 0.45);
+  }
+
+  .surface-card {
+    background-color: var(--surface);
+    border: 1px solid var(--gold-border);
+    box-shadow: var(--shadow-grimoire);
+  }
+
+  .surface-elevated {
+    background-color: var(--elevated);
+    border: 1px solid var(--gold-border);
+  }
+
+  .safe-bottom {
+    padding-bottom: var(--safe-bottom);
+  }
+
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+
+  .select-none-touch {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+@keyframes survival-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.25);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 28px rgba(248, 113, 113, 0.6);
+    transform: scale(1.04);
+  }
+}
+
+@keyframes life-delta-float {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.8);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0) scale(1.1);
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-55px) scale(1);
+  }
+}
+
+.life-delta-float {
+  animation: life-delta-float 1.5s ease-out forwards;
+  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .life-delta-float,
+  [class*="survival-pulse"] {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

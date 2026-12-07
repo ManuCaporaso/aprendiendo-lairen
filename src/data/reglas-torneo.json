@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "torneo-introduccion",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "0",
+    "title": "Introducción a las Reglas de Torneo",
+    "content": "La finalidad de este documento es brindar las herramientas para poder administrar y llevar a cabo de forma correcta y eficiente un torneo, celebrándose así con el cuidado de que no se provoquen situaciones disruptivas que puedan arruinar la experiencia de juego, fomentando así un ambiente amigable y organizado. El equipo directivo de jueces (desde ahora nombrado CDJ) es una organización dedicada al juego organizado. Promociona, desarrolla y hace cumplir reglas y políticas usando los objetivos y filosofías definidos en este documento y el manual de reglas del juego, trabajando en conjunto con los miembros del equipo de staff de Lairen (entendido Lairen como empresa). Constantemente revisa estas reglas y políticas para asegurarse de cumplir sus objetivos. Hay dos tipos de torneos que se celebran en Lairen: La historia casuales y oficiales. El propósito de este documento es proveer la infraestructura usada para organizar dichos torneos, definiendo las reglas, responsabilidades y procedimientos adecuados a seguir. Los torneos sancionados por la CDJ deben organizarse consistentemente sin importar su ubicación. Esto asegura un trato equitativo de los jugadores en distintas regiones. Todos los jugadores son tratados del mismo modo y comparten las responsabilidades de acuerdo al Manual de Reglas. Tanto jugadores como miembros del CDJ deben cooperar para alcanzar el objetivo común de un correcto torneo. Los jugadores y miembros del CDJ deben tratarse mutuamente de manera respetuosa, siguiendo tanto las reglas como el espíritu con el cual fueron creadas. Son responsables de seguir la última versión de las Reglas de torneo y el Manual de Reglas. Los espectadores tienen su propio grupo de responsabilidades. Los individuos que infrinjan estas reglas estarán sujetos a las penalizaciones definidas por este documento. La información en este documento puede contradecir (o no tener información contenida) en el Manual de Reglas. En esos casos, ese documento tiene precedencia.",
+    "keywords": [
+      "cdj",
+      "torneos casuales",
+      "torneos oficiales",
+      "introducción",
+      "las",
+      "reglas",
+      "torneo"
+    ],
+    "page": 4
+  },
+  {
+    "id": "torneo-1-1-tipos-de-torneos",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "1.1",
+    "title": "1.1 Tipos de torneos",
+    "content": "Los torneos se dividen en dos tipos:\n\n• Los torneos casuales, que pueden ser organizados por el Encargado de local, o por la misma comunidad de jugadores; estos no dependen de Lairen ni del CDJ, incluso si se contara con la presencia y participación de alguno de ellos.\n\n• Los torneos oficiales, cuya organización depende de Lairen y/o del CDJ. Estos torneos permiten a los jugadores participar de esquemas competitivos con clasificaciones a otras instancias de torneo. El formato actual de juego en Lairen, es el formato Dominación: los jugadores compiten en un enfrentamiento 1 vs 1 usando mazos preparados de antemano, y al Mejor de 1 (Best of one, BO1). Las finales, y algunas instancias de llaves de eliminación pueden jugarse al Mejor de 3 (Best of three, BO3).",
+    "keywords": [
+      "fundamentos de torneos",
+      "torneo",
+      "tipos",
+      "torneos"
+    ],
+    "page": 6
+  },
+  {
+    "id": "torneo-1-2-publicar-informacion-de-torneo",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "1.2",
+    "title": "1.2 Publicar información de torneo",
+    "content": "Lairen se reserva el derecho de publicar información de un torneo sancionado en cualquier momento (incluyendo durante el torneo). La información del torneo incluye, pero no está limitada a, los contenidos de los mazos de uno o más jugadores, descripciones de estrategias de juego, transcripciones y reproducciones de video. Los organizadores de torneo también pueden publicar esta información una vez que el torneo está terminado, excepto las imágenes y reproducciones de video que muestran el desarrollo de dicha jornada, que puede ser durante la misma. Lairen se reserva el derecho de publicar información de penalizaciones y suspensiones.",
+    "keywords": [
+      "fundamentos de torneos",
+      "torneo",
+      "publicar",
+      "información"
+    ],
+    "page": 6
+  },
+  {
+    "id": "torneo-1-3-roles-de-torneo",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "1.3",
+    "title": "1.3 Roles de torneo",
+    "content": "Para los propósitos del torneo se definen los siguientes roles:\n\n• Organizador de torneo\n\n• Juez principal\n\n• Juez de piso\n\n• Administrador de resultados\n\n• Jugador\n\n• Espectador Los primeros cuatro roles mencionados se consideran oficiales del torneo. El juez principal y los jueces de piso se consideran colectivamente jueces. Un mismo individuo puede actuar en cualquier combinación de roles de oficial de torneo. Cualquier individuo que no fuese un juez o un jugador de ese torneo, será considerado espectador.",
+    "keywords": [
+      "fundamentos de torneos",
+      "torneo",
+      "roles"
+    ],
+    "page": 7
+  },
+  {
+    "id": "torneo-1-4-elegibilidad-de-participacion",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "1.4",
+    "title": "1.4 Elegibilidad de participación",
+    "content": "Cualquiera puede participar como jugador en un torneo sancionado por la CDJ excepto:\n\n• Individuos actualmente suspendidos por la CDJ. Los individuos actualmente suspendidos por la CDJ no pueden actuar como oficiales de torneo;\n\n• Otros individuos específicamente prohibidos de participar por políticas de la CDJ o de Lairen (a determinar a sola discreción de Lairen);\n\n• Individuos de trece (13) años o menos que no tengan el permiso de sus padres o tutores;\n\n• Cualquiera prohibido por las leyes locales, municipales, estatales/provinciales o federales/nacionales, o cualquiera pertinente a la legislación correspondiente, las reglas del Organizador de torneo o la administración del local.\n\n• Los Organizadores de torneos pueden elegir restringir por edad cualquier evento que organicen detallando en todo tipo de información que brinden sobre la celebración de dicho evento.",
+    "keywords": [
+      "fundamentos de torneos",
+      "torneo",
+      "elegibilidad",
+      "participación"
+    ],
+    "page": 7
+  },
+  {
+    "id": "torneo-1-5-organizador-de-torneo",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "1.5",
+    "title": "1.5 Organizador de torneo",
+    "content": "El organizador de un torneo es responsable de toda la logística del torneo, incluyendo:\n\n• Ofrecer un lugar para el torneo que cumpla con las necesidades y expectativas del torneo.\n\n• Promocionar el torneo antes de la fecha del evento.\n\n• Conseguir personal adecuado para ser oficiales del torneo.\n\n• Proveer todos los materiales necesarios para operar el torneo.\n\n• Reportar los resultados del torneo a la CDJ.",
+    "keywords": [
+      "fundamentos de torneos",
+      "torneo",
+      "organizador"
+    ],
+    "page": 8
+  },
+  {
+    "id": "torneo-1-6-juez-principal",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "1.6",
+    "title": "1.6 Juez principal",
+    "content": "Los torneos sancionados requieren de la presencia física de un juez principal durante el juego para resolver disputas, interpretar las reglas y tomar otras decisiones oficiales. El juez principal es la autoridad judicial final en cualquier torneo sancionado por la CDJ y todos los participantes del torneo deben seguir sus interpretaciones. Las responsabilidades del juez principal incluyen:\n\n• Asegurarse que se sigan todos los pasos necesarios para lidiar con violaciones a las reglas de juego o política con que se encuentre o que se le informen.\n\n• Dictar las decisiones de reglas definitivas en todas las apelaciones, potencialmente contradiciendo la decisión de un juez de piso.\n\n• Coordinar y delegar las tareas entre los jueces de piso según se necesite. Si es necesario, el juez principal puede transferir sus tareas a cualquier juez si no puede cumplirlas por un tiempo. Además, en circunstancias excepcionales, si de lo contrario la integridad del torneo podría verse dañada, el organizador del torneo puede reemplazar al juez principal. Algunos torneos pueden tener varios jueces principales y/o distintos jueces principales para distintas partes del torneo. Todos los jueces principales comparten las mismas responsabilidades y tienen la misma autoridad mientras ofician de juez principal.",
+    "keywords": [
+      "fundamentos de torneos",
+      "torneo",
+      "juez",
+      "principal"
+    ],
+    "page": 8
+  },
+  {
+    "id": "torneo-1-7-jueces-de-piso",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "1.7",
+    "title": "1.7 Jueces de piso",
+    "content": "Los jueces de piso están disponibles para los jugadores y espectadores para responder preguntas, lidiar con jugadas ilegales o asistir con pedidos razonables. Los jueces generalmente no ayudarán a los jugadores a determinar el estado de juego actual, pero pueden responder preguntas sobre las reglas, interacciones entre cartas o proveer los textos de las cartas relevantes del documento de referencia de cartas del Buscador de Cartas de la página web oficial de Lairen: La historia. El juez puede ayudar a un jugador a entender el estado de juego en pos de su educación si lo considera necesario. Si un jugador desea hacer su pregunta lejos de la mesa, esa solicitud debe ser normalmente respetada. Los jugadores no pueden solicitar que un juez en particular responda sus dudas. Los jueces pueden intervenir tan pronto como se ha roto una regla durante la partida. Los jueces no deben dar consejos de cómo jugar. Solo tienen la función de corregir aquello que atenta contra el reglamento.",
+    "keywords": [
+      "fundamentos de torneos",
+      "torneo",
+      "jueces",
+      "piso"
+    ],
+    "page": 9
+  },
+  {
+    "id": "torneo-1-8-administrador-de-resultados",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "1.8",
+    "title": "1.8 Administrador de resultados",
+    "content": "El administrador de resultados asegura la creación correcta de las parejas y todos los otros registros necesarios durante el torneo. Las responsabilidades del administrador de resultados incluyen:\n\n• Generar las parejas correctamente en cada ronda, basado en las reglas de un torneo de sistema suizo, e ingresar correctamente los resultados de esas rondas.\n\n• Resolver todos los problemas de resultados que surjan consultando con el juez principal.\n\n• Asegurarse que toda la información necesaria es incluida en el informe del torneo que será enviado a la CDJ. El juez principal es la autoridad definitiva al determinar acciones correctivas para errores de resultados.",
+    "keywords": [
+      "fundamentos de torneos",
+      "torneo",
+      "administrador",
+      "resultados",
+      "suizo",
+      "swiss",
+      "35 minutos",
+      "turnos extras",
+      "top"
+    ],
+    "page": 10
+  },
+  {
+    "id": "torneo-1-9-jugadores",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "1.9",
+    "title": "1.9 Jugadores",
+    "content": "Los jugadores son responsables de:\n\n• Comportarse de manera respetuosa hacia los oficiales del torneo, otros participantes y espectadores y evitar tener conductas antideportivas en todo momento.\n\n• Mantener un estado de juego claro y legal.\n\n• Cumplir con los tiempos de inicio y límites de tiempo anunciados.\n\n• Llamar la atención sobre cualquier infracción de las reglas o políticas que noten en sus partidas.\n\n• Informar a un juez de cualquier discrepancia en su registro de partidas del torneo.\n\n• Informar a la CDJ de cualquier discrepancia en su historial de partidas o puntajes tan pronto como se entere de ella.\n\n• Evitar registrarse en torneos en los cuales no tienen permitido participar por políticas.\n\n• Estar familiarizado con las reglas contenidas en este documento y el Manual de Reglas.\n\n• Estar físicamente presente en el torneo. Los jugadores deben traer los siguientes ítems para participar en un torneo:\n\n• Un método físico, visible y confiable para mantener y anotar información del juego (fichas, contador de vidas (obligatoriamente app de celular, un celular por partido), papel y lápiz, etc.).\n\n• Cualquier material específicamente requerido para un formato de torneo particular, como un mazo ya armado y/o listas de registro para torneos construidos. Los jugadores que están observando el partido de otros jugadores pueden avisar a un juez si detectan una violación a las reglas de parte de estos (y que los jugadores no lo hayan detectado o no lo corrijan). Los jugadores que no cumplan con sus responsabilidades serán sujetos a penalizaciones y revisión posterior de la CDJ. Lairen y la CDJ se reservan el derecho de suspender a un jugador sin advertencia previa por cualquier razón que consideren necesaria.",
+    "keywords": [
+      "fundamentos de torneos",
+      "torneo",
+      "jugadores"
+    ],
+    "page": 10
+  },
+  {
+    "id": "torneo-1-10-espectadores",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "1.10",
+    "title": "1.10 Espectadores",
+    "content": "Cualquier persona físicamente presente en el torneo y que no está en una de las categorías mencionadas es un espectador. Los espectadores son responsables de permanecer pasivos y en silencio durante las partidas y otras secciones oficiales del torneo en la cual se requiera a los jugadores también permanecer en silencio. Si los espectadores creen que han visto una violación de política o reglas, se los incita a avisar a un juez tan pronto como sea posible. En los torneos casuales, los espectadores pueden pedir a los jugadores que pausen la partida mientras avisan a un juez. Los oficiales de torneo pueden pedir a un espectador que no observe una partida.",
+    "keywords": [
+      "fundamentos de torneos",
+      "torneo",
+      "espectadores"
+    ],
+    "page": 12
+  },
+  {
+    "id": "torneo-1-11-niveles-de-rigidez-en-las-reglas-aplicadas-para-torneos-casuales-y-ofici",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "1.11",
+    "title": "1.11 Niveles de rigidez en las reglas aplicadas para Torneos Casuales y Oficiales",
+    "content": "Los Niveles rigidez son una manera de comunicar a los jugadores y jueces qué expectativas pueden tener del torneo en términos de qué tan estrictos serán los jueces en la imposición de reglas, juego técnicamente correcto y procedimientos usados. Torneo Casual Los torneos casuales están focalizados en los aspectos sociales y de entretenimiento, no en el profesionalismo. La mayoría de los torneos se organizan en este nivel a menos que ofrezcan premios grandes. Se espera que los jugadores conozcan la mayoría de las reglas de juego, hayan oído hablar de políticas y lo que está “realmente mal”, pero normalmente juegan de la misma manera que juegan en casa. Los jugadores siguen siendo responsables de seguir las reglas, pero el foco está en la educación y juego deportivo más que el juego técnicamente preciso. Torneo Oficial Los torneos oficiales son los torneos competitivos por excelencia. Se espera que los jugadores conozcan las reglas de juego y que estén familiarizados con las políticas y procedimientos. Este documento brinda, en su segunda parte, una guía para tener presente a la hora de sancionar a jugadores que incurren en ciertos errores.",
+    "keywords": [
+      "mecánicas de torneo",
+      "torneo",
+      "niveles",
+      "rigidez",
+      "las",
+      "reglas",
+      "aplicadas",
+      "para",
+      "torneos",
+      "casuales",
+      "oficiales"
+    ],
+    "page": 12
+  },
+  {
+    "id": "torneo-2-1-estructura-de-partida",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.1",
+    "title": "2.1 Estructura de partida",
+    "content": "En un torneo, las partidas de Lairen pueden ser jugadas al Mejor de 1, o bien al Mejor de 3 (según la instancia dónde se encuentren). Si el tiempo ronda (usualmente entre 35 minutos) termina antes de que haya finalizado un partido, se añadirán 6 turnos adicionales que son compartidos por todos los jugadores. A su vez, corren 10 minutos de duración para esos turnos extras (el reloj podría ser detenido a discreción de un juez si se considera que hay juego lento en un turno de un jugador). Si la partida no finaliza en los 10 minutos de reloj adicionales, deberá terminarse el turno que esté jugandose en ese momento, y además, si dicho turno es impar (en otras palabras, un jugador ha jugado una cantidad de turnos que difiere a la de su oponente, como por ejemplo jugador A jugó 3 turnos y jugador B jugó 2 turno), deberá terminarse ese turno en cuestión y además se jugará también el turno del oponente, de forma tal que ambos jugadores hayan jugado la misma exacta cantidad de turnos. Finalizado estos turnos, si todavía no hay una victoria, el juego se declara como empate. Si en instancia de eliminación directa hubiese un empate (porque ambos jugadores llegaron al mismo tiempo a 0 vidas o por algún efecto que provocara eso), se realizará otro juego/game a muerte súbita: el primer jugador en obtener una diferencia de 5 vidas a su favor (sea porque ha ganado vidas o el oponente las ha perdido), ganará ese juego/game.",
+    "keywords": [
+      "mecánicas de torneo",
+      "torneo",
+      "estructura",
+      "partida",
+      "suizo",
+      "swiss",
+      "35 minutos",
+      "turnos extras",
+      "top"
+    ],
+    "page": 14
+  },
+  {
+    "id": "torneo-2-2-antes-de-empezar-una-partida",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.2",
+    "title": "2.2 Antes de empezar una partida",
+    "content": "Para el primer juego de una partida, ambos jugadores deberán comunicarse los subtipos que están jugando. Posterior a eso, un jugador designado (el ganador de un método aleatorio como un lanzamiento de dado o de una moneda, o bien en llaves de eliminación elige la persona que quedó arriba en el standing de las rondas suizas) elige si juega primero o segundo. Luego, podrán intercambiar cartas entre su reino y su sidedeck en los casos de BO1 (en instancias BO3, se utiliza al finalizar el primer juego). Está estrictamente prohibido traer consigo cualquier tipo de anotación previa realizada, sea consejos de que cartas usar en el sidedeck, anotaciones de cómo juega el oponente, etc. Después de cada juego en una partida, el perdedor de ese juego decide si juega primero o segundo en el siguiente juego (en el caso de haberlo).",
+    "keywords": [
+      "mecánicas de torneo",
+      "torneo",
+      "antes",
+      "empezar",
+      "una",
+      "partida",
+      "suizo",
+      "swiss",
+      "35 minutos",
+      "turnos extras",
+      "top"
+    ],
+    "page": 15
+  },
+  {
+    "id": "torneo-2-3-procedimientos-pre-juego",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.3",
+    "title": "2.3 Procedimientos Pre-Juego",
+    "content": "Se deben realizar los siguientes pasos en un tiempo razonable antes de que cada juego comience: un dorso único que resulte indistinguible, con la posibilidad de que un jugador llame a un juez si ve un protector que pueda distinguirse del resto (sea por tener marcas, deterioro, distinto patrón, dibujo, etc). Se permite utilizar folios de un color determinado para el mazo Reino y de un color distinto para el mazo Bóveda. único juego en BO1, y en cada juego en BO3) podrá revisarse la lista del oponente. El tiempo para ello es de 1 minuto por reloj, controlado por el juez. jugador también puede hacer un mezclado sencillo y rápido del mazo del oponente antes de cortarlo. (mezclar todas las cartas en el Reino y robar la misma cantidad de cartas), o bien colocar una carta en el fondo del Reino (la cantidad de cartas que deberá colocar en el fondo incrementará en 1 desde la segunda vez que haya realizado un Mulligan). Cuando elija empezar el juego o hacer otro mulligan, es cuando el otro jugador puede elegir si quiere realizar un mulligan o empezar el juego (el que va primero deberá esperar a que este decida). De esta manera se ceden la oportunidad de elegir hacer mulligan o empezar, hasta que ambos estén listos para comenzar. Se considera que el juego comienza una vez que todos los jugadores robaron del mazo principal las 7 cartas iniciales y hayan colocado en el fondo del Reino la cantidad correspondiente de cartas. Los procedimientos pre-juego pueden realizarse antes de que comience oficialmente el tiempo de ronda. El mazo y el sideboard deben ser regresados a su composición original antes del primer juego de cada partida.",
+    "keywords": [
+      "el jugador que debe ir primero, podrá optar entre realizar un mulligan",
+      "torneo",
+      "procedimientos",
+      "pre-juego",
+      "mazo principal",
+      "deck",
+      "45",
+      "60",
+      "4 copias"
+    ],
+    "page": 15,
+    "isFrequent": true
+  },
+  {
+    "id": "torneo-2-4-concediendo-y-empatando-intencionalmente",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.4",
+    "title": "2.4 Concediendo y empatando intencionalmente",
+    "content": "Si un juego o partida no ha terminado, los jugadores pueden conceder ese juego o partida. Se considera que una partida está terminada una vez que se completó el resultado del encuentro, o si un jugador deja la mesa después de que el juego terminó. Los jugadores no pueden acordar una concesión a cambio de ninguna recompensa o incentivo. Hacer eso se considera Soborno (ver la sección 5.2). Si un jugador se niega a jugar, se asume que concede la partida. Los jugadores pueden acordar el empate en cualquier momento durante el transcurso de la partida. Los jugadores no pueden determinar el resultado de la partida en un método librado al azar. Los jugadores no pueden determinar el resultado de la partida basado en los resultados de otras mesas (esta acción es sancionable con la descalificación).",
+    "keywords": [
+      "el jugador que debe ir primero, podrá optar entre realizar un mulligan",
+      "torneo",
+      "concediendo",
+      "empatando",
+      "intencionalmente"
+    ],
+    "page": 16,
+    "isFrequent": true
+  },
+  {
+    "id": "torneo-2-5-extensiones-de-tiempo",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.5",
+    "title": "2.5 Extensiones de tiempo",
+    "content": "Si un juez pausa una partida por más de un minuto mientras está corriendo el reloj, puede extender el tiempo de partida adecuadamente. Si la partida fue interrumpida para realizar una revisión de mazo, los jugadores reciben tiempo adicional igual al tiempo que demoró la revisión más dos minutos. Las penalizaciones por juego lento pueden agregar una cantidad entre uno a cinco minutos, a discreción del juez principal.",
+    "keywords": [
+      "el jugador que debe ir primero, podrá optar entre realizar un mulligan",
+      "torneo",
+      "extensiones",
+      "tiempo",
+      "slow play",
+      "reloj",
+      "stalling"
+    ],
+    "page": 17
+  },
+  {
+    "id": "torneo-2-6-registro-del-mazo",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.6",
+    "title": "2.6 Registro del Mazo",
+    "content": "Los jugadores deben registrar sus mazos y sidedecks en el tiempo y forma correspondiente anunciadas según las condiciones del torneo a jugarse. La metodología es que el jugador realice la conformación de su decklist por la App oficial de Lairen o por la página web (www.lairentcg.com.ar). Una vez que la lista del mazo fue aceptada por un oficial del torneo, no puede ser alterada (es decir, intercambiar una carta de la lista por otra distinta).",
+    "keywords": [
+      "el jugador que debe ir primero, podrá optar entre realizar un mulligan",
+      "torneo",
+      "registro",
+      "del",
+      "mazo",
+      "banquillo",
+      "7 cartas",
+      "cambio de mazo"
+    ],
+    "page": 17
+  },
+  {
+    "id": "torneo-2-7-control-de-mazos",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.7",
+    "title": "2.7 Control de Mazos",
+    "content": "Se deben realizar controles de mazos en todos los torneos oficiales sancionados por la CDJ. Al menos el cinco por ciento de los mazos deberían ser controlados durante el transcurso del torneo. Un control del mazo completo no debería realizarse si un jugador ya robó una mano inicial.",
+    "keywords": [
+      "el jugador que debe ir primero, podrá optar entre realizar un mulligan",
+      "torneo",
+      "control",
+      "mazos"
+    ],
+    "page": 18
+  },
+  {
+    "id": "torneo-2-8-apelaciones-al-juez-principal",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.8",
+    "title": "2.8 Apelaciones al Juez Principal",
+    "content": "Si un jugador no está de acuerdo con la decisión de un juez, puede apelar la decisión al juez principal. Los jugadores no pueden apelar antes de que el juez de piso haya respondido completamente la duda de reglas. Las decisiones del Juez principal son finales.",
+    "keywords": [
+      "el jugador que debe ir primero, podrá optar entre realizar un mulligan",
+      "torneo",
+      "apelaciones",
+      "juez",
+      "principal"
+    ],
+    "page": 18
+  },
+  {
+    "id": "torneo-2-9-abandonando-un-torneo",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.9",
+    "title": "2.9 Abandonando un torneo",
+    "content": "Los jugadores pueden abandonar un torneo en cualquier momento. Si un jugador abandona un torneo antes que comience la primera ronda de juego, se considera que no participó del torneo y no figurará en el orden final. Los jugadores que elijan abandonar un torneo deben informar al administrador de resultados por los medios provistos para el torneo antes de que estén las parejas de la siguiente ronda. Si un jugador no se presenta en su partida (el tiempo de tolerancia es de 5 minutos para presentarse), será automáticamente eliminado del torneo a menos que se reporte al administrador de resultados. Los jugadores que regular y/o intencionalmente abandonen torneos sin informar a los administradores de resultados pueden ser sujetos a penalizaciones que pueden llegar a incluir suspensiones. Los jugadores no pueden abandonar un torneo a cambio o influenciados por alguna recompensa o incentivo. Hacer eso se considera Soborno (ver la sección 5.2).",
+    "keywords": [
+      "el jugador que debe ir primero, podrá optar entre realizar un mulligan",
+      "torneo",
+      "abandonando",
+      "suizo",
+      "swiss",
+      "35 minutos",
+      "turnos extras",
+      "top"
+    ],
+    "page": 18
+  },
+  {
+    "id": "torneo-2-10-tomando-notas",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.10",
+    "title": "2.10 Tomando Notas",
+    "content": "Se permite a los jugadores tomar notas escritas durante una partida y pueden referirse a dichas notas mientras la partida está en progreso. Al comienzo de una partida, la hoja de notas de cada jugador debe estar vacía y permanecer visible durante la partida. Los jugadores no tienen por qué explicar o mostrar las notas a otros jugadores. Los jueces pueden pedir ver las notas de un jugador y/o solicitar al jugador que se las explique. Los jugadores no pueden mirar otras notas, incluyendo notas de partidas anteriores, durante los juegos. Grandes cantidades de anotaciones (a criterio del juez) no están permitidas y serán penalizadas como juego lento. No está permitido realizar anotaciones innecesarias y tardías, como anotar el mazo del oponente tras un efecto que le haya permitido revisarlo, ni el descarte o el averno del oponente. Si el torneo fuera de lista abierta, tampoco es legal anotarse el mazo del otro jugador cuando comienza la partida.",
+    "keywords": [
+      "el jugador que debe ir primero, podrá optar entre realizar un mulligan",
+      "torneo",
+      "tomando",
+      "notas"
+    ],
+    "page": 19
+  },
+  {
+    "id": "torneo-2-11-dispositivos-electronicos",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.11",
+    "title": "2.11 Dispositivos electrónicos",
+    "content": "En torneos oficiales sancionados por la CDJ los jugadores no pueden usar dispositivos electrónicos excepto para llevar un registro de los puntos de vida de cada uno. Aun así, puede que un jugador necesite recibir o realizar una llamada de forma urgente por problemas personales, por lo que deberá, previamente, avisar a un Juez de ello y ausentarse de la mesa para realizarlo (se tolerará hasta 2 minutos de retraso, teniendo un game loss en el caso de haberse excedido. El tiempo menor a 2 minutos, será colocado por el juez como tiempo adicional). Caso contrario a que avise, y que el jugador utilice su celular para cualquier tipo de chat y mensaje, se presumirá como está recibiendo Ayuda Externa. Utilizar el celular también está permitido para buscar el texto de una carta en el Buscador de cartas de la web oficial de Lairen o en la Aplicación Móvil de Lairen, con previa autorización de un juez o el oponente, siempre teniendo la pantalla a la vista.",
+    "keywords": [
+      "el jugador que debe ir primero, podrá optar entre realizar un mulligan",
+      "torneo",
+      "dispositivos",
+      "electrónicos"
+    ],
+    "page": 19
+  },
+  {
+    "id": "torneo-2-12-cobertura-en-video",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "2.12",
+    "title": "2.12 Cobertura en video",
+    "content": "Algunos torneos oficiales sancionados por la CDJ utilizan video para transmitir en vivo o publicar grabaciones de partidas. Los comentaristas de video se consideran espectadores del torneo, pero pueden hablar durante la partida siempre y cuando los jugadores de la cobertura no puedan escucharlos. Son responsables de comportarse respetuosamente con todos los participantes del torneo durante la cobertura. Los jugadores no pueden solicitar a un juez que consulte una grabación de video, pero el juez tiene la facultad de poder solicitarlo. Las grabaciones de video pueden usarse también para investigaciones más adelante.",
+    "keywords": [
+      "reglas de torneo",
+      "torneo",
+      "cobertura",
+      "video"
+    ],
+    "page": 20
+  },
+  {
+    "id": "torneo-3-1-cartas-permitidas",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "3.1",
+    "title": "3.1 Cartas Permitidas",
+    "content": "Los jugadores pueden usar cualquier carta de juego autorizada de expansiones, colecciones básicas, colecciones especiales, suplementos e impresiones promocionales de Lairen. Las cartas de juego autorizadas son las que, sin alteración, cumplen las siguientes condiciones:\n\n• La carta es genuina y publicada por Lairen\n\n• La carta no es una carta de ficha.\n\n• La carta no está dañado, o modificada de manera tal que esté marcada.\n\n• En caso de estar escrita o modificada, la carta debe seguir mostrando correctamente: Nombre de la carta. Coste de oro. Subtipos. No puede tener ningún tipo de escritura (exceptuando firmas). En todos los casos, debe poder seguir siendo fácilmente reconocible.\n\n• La carta es legal para el torneo según define su formato Antes de empezar un torneo: Si se le pide a un jugador que reemplace una carta en su mazo (antes del comienzo del torneo) y no puede encontrar un reemplazo de esa misma carta, deberá cambiarla por cualquier otra carta que posea que sea genuina, modificando también su decklist. Durante el transcurso del torneo: El juez principal de un torneo puede crear una carta de reemplazo (ver la sección 3.4) para una carta que fue dañada o marcada durante un torneo en curso. El juez principal es la autoridad final sobre qué cartas son aceptables para un torneo.",
+    "keywords": [
+      "reglas de torneo",
+      "torneo",
+      "cartas",
+      "permitidas",
+      "token",
+      "tokens"
+    ],
+    "page": 20
+  },
+  {
+    "id": "torneo-3-2-cartas-de-reemplazo",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "3.2",
+    "title": "3.2 Cartas de Reemplazo",
+    "content": "Una carta de reemplazo se usa durante una competencia para representar una carta de Lairen legal que no puede ser incluida en un mazo sin que el mismo esté marcado. Los jugadores no pueden crear sus propias cartas de reemplazo; sólo pueden ser creadas por el juez principal quien a su discreción decidirá si la creación de la carta de reemplazo es apropiada. Cuando un juez crea una carta de reemplazo, es incluida en el mazo del jugador y debe ser marcada como un reemplazo de manera clara y evidente. La carta original se mantiene cerca durante la partida y se cambia por la carta de reemplazo mientras está en una zona pública y mientras sea reconocible. Una carta de reemplazo es válida sólo durante el torneo para el cual fue creada. No puede crearse cartas de reemplazo para casos de extravíos de cartas de una lista. En ese caso, si el jugador no puede conseguir la carta faltante de su lista, será descalificado del torneo.",
+    "keywords": [
+      "reglas de torneo",
+      "torneo",
+      "cartas",
+      "reemplazo"
+    ],
+    "page": 21
+  },
+  {
+    "id": "torneo-3-3-identificacion-e-interpretacion-de-una-carta",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "3.3",
+    "title": "3.3 Identificación e interpretación de una carta",
+    "content": "Una carta se considera nombrada en un juego cuando un jugador provee una descripción (que puede incluir el nombre o nombre parcial) que podría aplicarse a una única carta. Cualquier jugador o juez que crea que la descripción o el nombre de la carta es todavía ambigua, puede pedir una aclaración. Los jugadores tienen el derecho de solicitar acceso al texto oficial de una carta que pueden nombrar. Esos pedidos serán cumplidos mientras sea logísticamente posible. El texto oficial de cualquier carta es el texto del Buscador de Cartas de la página web de Lairen, que corresponde con el nombre de la carta.",
+    "keywords": [
+      "reglas de torneo",
+      "torneo",
+      "identificación",
+      "interpretación",
+      "una",
+      "carta"
+    ],
+    "page": 22
+  },
+  {
+    "id": "torneo-3-4-marcadores-de-juego",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "3.4",
+    "title": "3.4 Marcadores de Juego",
+    "content": "Elementos pequeños (como dados, monedas, etc) pueden usarse como marcadores y colocadas encima del descarte o el mazo como recordatorio de efectos del juego. Estos marcadores no pueden ocultar la cantidad de cartas que quedan en esa zona o tapar completamente alguna carta.",
+    "keywords": [
+      "reglas de torneo",
+      "torneo",
+      "marcadores",
+      "juego",
+      "cementerio",
+      "graveyard",
+      "tumba"
+    ],
+    "page": 22
+  },
+  {
+    "id": "torneo-3-5-mezclado-de-cartas",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "3.5",
+    "title": "3.5 Mezclado de cartas",
+    "content": "Los mazos deben ser aleatorizados al comienzo de cada juego y siempre que una instrucción lo requiera. Está prohibido mezclar un mazo sin motivo solo porque el jugador así lo quiso y es una acción sancionable. Aleatorizar se define como poner el mazo en un estado en el cual ningún jugador puede tener información del orden o posición de las cartas en ninguna parte del mazo. Mezclar haciendo pilas no puede realizarse más de una vez al comienzo de cada juego para contar las cartas de un mazo. Una vez que el mazo está aleatorizado, debe ser presentado a un oponente. Con esta acción, los jugadores afirman que sus mazos son legales y están aleatorizados. El oponente puede luego cortarlo. Las cartas y protectores no deben correr riesgo de ser dañados durante este proceso. Si el oponente no cree que el jugador hizo un esfuerzo razonable para aleatorizar su mazo, el oponente debe notificar a un juez. Los jugadores pueden solicitar que sea un juez quien mezcle el mazo del oponente en lugar de ese jugador; ese requerimiento será cumplido a discreción del juez. Si un jugador tuvo la oportunidad de ver cualquier frente de carta del mazo que está siendo barajado, se considera que el mazo ya no está aleatorizado y debe ser barajado nuevamente (esto puede ser sancionable si se considera que hubo una conducta anti deportiva).",
+    "keywords": [
+      "reglas de torneo",
+      "torneo",
+      "mezclado",
+      "cartas",
+      "shuffle",
+      "mazo",
+      "stack",
+      "prioridad",
+      "respuesta",
+      "resolver"
+    ],
+    "page": 22
+  },
+  {
+    "id": "torneo-3-6-protectores",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "3.6",
+    "title": "3.6 Protectores",
+    "content": "Todos los protectores (denominados también como folios) deben ser idénticos y todas las cartas en su mazo deben estar en protectores de la misma manera. Se permite utilizar dos tipos de protectores distintos para diferenciar los tesoros del mazo de tesoros (bóveda), y las cartas que conforman el mazo principal (reino). Durante una partida, un jugador puede pedir a un juez que inspeccione los protectores de cartas de su oponente. El juez puede prohibir los protectores de cartas si cree que están marcados, doblados o tienen alguna condición que de alguna manera interfieran con el barajado o el juego. En pos de la eficiencia, el juez puede optar por retrasar un cambio de protectores hasta el final de la partida. Los torneos oficiales tienen restricciones adicionales sobre los protectores.\n\n● No se permiten los reversos muy reflectantes.\n\n● No se permiten folios transparentes o demasiado translúcidos.\n\n● Los protectores con patrones de holograma en parte o todo el frente o reverso del protector no están permitidos.\n\n● Los protectores con arte en su reverso están sujetos a una revisión adicional, especialmente si no tienen bordes homogéneos. El juez principal es la autoridad final sobre qué protectores se permiten. Los jueces pueden pedir a un jugador que quite sus protectores o reemplace algunos de inmediato, o antes de la próxima ronda. En un caso severo de protectores marcados, queda a discreción de los jueces la descalificación del jugador del torneo.",
+    "keywords": [
+      "reglas de torneo",
+      "torneo",
+      "protectores",
+      "mazo principal",
+      "deck",
+      "45",
+      "60",
+      "4 copias",
+      "tesoros",
+      "15 cartas",
+      "30 puntos",
+      "oro",
+      "mana",
+      "recurso"
+    ],
+    "page": 23
+  },
+  {
+    "id": "torneo-3-7-cartas-marcadas",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "3.7",
+    "title": "3.7 Cartas Marcadas",
+    "content": "Los jugadores son responsables de asegurarse que sus cartas y/o protectores no están marcados durante un torneo. Se considera que una carta está marcada si tiene algo que hace posible su identificación sin ver su frente, incluyendo (pero no limitado a) rayas, decoloraciones, dobleces no naturales, etc. El juez principal tiene la autoridad para determinar si una carta o serie de cartas en el mazo de un jugador están marcadas o no. Los jueces pueden pedir a un jugador que reemplace algunas de inmediato, o antes de la próxima ronda. En un caso severo de cartas marcadas, queda a discreción de los jueces la descalificación del jugador del torneo.",
+    "keywords": [
+      "comunicación",
+      "torneo",
+      "cartas",
+      "marcadas"
+    ],
+    "page": 24
+  },
+  {
+    "id": "torneo-4-1-comunicacion-entre-jugadores",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "4.1",
+    "title": "4.1 Comunicación entre jugadores",
+    "content": "La comunicación entre jugadores es esencial para poder jugar cualquier juego que contenga objetos virtuales o información oculta. A pesar de que alardear (bluffing) puede ser un aspecto de los juegos, es necesario que existan pautas claras sobre qué es y qué no es aceptable que los jugadores digan o representen. Esto confirmará las expectativas de los jugadores deportivos y competitivos durante el juego. Un jugador debería tener una ventaja por comprender mejor las opciones ofrecidas por las reglas del juego, tener mayor conciencia de las interacciones en el estado de juego actual y tener un planeamiento táctico superior. Los jugadores no tienen ninguna obligación de ayudar a sus oponentes a jugar el juego. Por sobre todo, se espera que los jugadores traten a los oponentes con cortesía y respeto. El no hacerlo puede derivar en penalizaciones de Conducta Antideportiva. Hay tres categorías de información: de estado, libre, derivada y privada. La información de estado es información que debe ser anunciada con cualquier cambio y registrada físicamente por el jugador afectado. Estos métodos de registro deben ser visibles para ambos jugadores durante la partida. Un método compartido es aceptable siempre y cuando todos los jugadores tengan acceso a él.\n\n• Totales de vidas (que deben registrarse en una app de celular obligatoriamente, uno por partida)\n\n• Contadores que una carta tiene colocados.\n\n• Efectos que no finalizan en su resolución de forma inmediata, como la carta que regresa del Averno que condena Antiguo discipulo de Kyle. La información libre es aquella a la cual todos los jugadores tienen derecho a acceder sin contaminación u omisión de parte de sus oponentes. Si un jugador no puede o no quiere proveer información libre a un oponente que la haya solicitado, dicho jugador deberá llamar a un juez y explicarle la situación. La información libre consiste en:\n\n• Detalles sobre las acciones actuales y pasadas del juego que continúen afectando el estado de juego.\n\n• El nombre de cualquier objeto visible.\n\n• La cantidad y tipo de cualquier contador que no está definido como información de estado.\n\n• El estado (si la unidad ha atacado, si está sentenciada, etc) y la zona actual donde se encuentra cualquier carta dentro del campo de juego.\n\n• La puntuación de juegos en la partida actual.\n\n• El paso y/o fase actual donde se encuentran y quién es el jugador con prioridad.\n\n• Cantidad de cartas en cualquiera de los dos mazos.\n\n• Cantidad y conformación de las cartas del descarte y del averno y de la mano. La información derivada es información a la que todos los jugadores tienen derecho de acceso, pero los oponentes no están obligados a ayudarlos. Determinarlos puede requerir cierta habilidad o cálculo. La información derivada consta de:\n\n• El número de objetos de cualquier tipo presentes en cualquier zona de juego que no estén definidos como información libre.\n\n• Todas las características de los objetos en zonas públicas que no están definidas como información libre o de estado.\n\n• Reglas del juego, Política de torneos, contenido de La base de datos oficial de Lairen y cualquier otra información oficial relacionada con el torneo actual. Se considera que las cartas tienen impreso el texto de La base de datos oficial de Lairen. La información privada, en cambio, es toda aquella que no es obligatorio revelar, por lo tanto, es información que ningún jugador le puede solicitar revelar al otro. Algunos ejemplos son:\n\n• Qué cartas específicas se poseen en el reino o la bóveda.\n\n• Que cartas específicas se poseen en el sideboard o si realizó algún cambio con el mismo. Si un jugador nota una discrepancia en la información de estado realizada o anunciada, se espera que se indique tan pronto como note la discrepancia. Se anima a los jueces a ayudar a los jugadores a determinar la información libre y de estado, pero deben evitar ayudar a los jugadores con información derivada sobre el estado del juego.",
+    "keywords": [
+      "comunicación",
+      "torneo",
+      "entre",
+      "jugadores"
+    ],
+    "page": 26,
+    "isFrequent": true
+  },
+  {
+    "id": "torneo-4-2-saltear-fases-de-turno",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "4.2",
+    "title": "4.2 Saltear fases de turno",
+    "content": "Saltear fases de un turno es un acuerdo adoptado por los jugadores para saltear partes de la secuencia técnica de juego sin anunciarlas explícitamente. Estos son esenciales para el correcto transcurso del juego, porque permiten que los jugadores jueguen de forma clara sin tener que entrar en las menudencias de las reglas. La mayoría de los atajos de torneo tienen que ver con saltear uno o más pasajes de prioridad por un acuerdo mutuo entre todos los jugadores; tras intentar realizar un salteo de fases de un turno, el oponente puede y debe anunciar explícitamente en ese momento que desea regresar a una fase anterior donde pudiera y quisiera jugar una carta o disparar un efecto. A partir de ese instante, el Jugador Activo también tiene la oportunidad de apilar efectos y jugar cartas. Resuelta esa interacción, continúan en la fase de turno donde se regresaron para poder realizar esa interacción.",
+    "keywords": [
+      "comunicación",
+      "torneo",
+      "saltear",
+      "fases",
+      "turno"
+    ],
+    "page": 28
+  },
+  {
+    "id": "torneo-4-3-bucles-loops",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "4.3",
+    "title": "4.3 Bucles (loops)",
+    "content": "El jugador debe indicar exactamente cómo consiste el bucle que está realizando, paso a paso de manera detallada y clara, e indicar la cantidad de veces que realizará dicho bucle una vez que el oponente ha declarado que no tendrá intervención en el mismo. Caso contrario, el oponente declarará de forma precisa en qué número de la iteración del bucle decide intervenir.",
+    "keywords": [
+      "comunicación",
+      "torneo",
+      "bucles",
+      "loops"
+    ],
+    "page": 29
+  },
+  {
+    "id": "torneo-4-4-efectos-disparados-de-beneficio-o-perjuicio",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "4.4",
+    "title": "4.4 Efectos disparados de beneficio o perjuicio",
+    "content": "Se espera que los jugadores recuerden sus propias habilidades disparadas. Los jugadores no tienen por qué señalar la existencia de habilidades disparadas que no controlan, aunque pueden hacerlo si lo desean. Los efectos disparados de propio beneficio del controlador se consideran olvidados por su controlador una vez que tomó una acción después del momento en que el efecto debería haber tenido un impacto visible en el juego. Dichos efectos disparados olvidados no se considera que fueron a la pila. En caso de habilidades disparadas que pudieran perjudicar a su controlador, estas deben ser recordadas de forma obligatoria. Su omisión, puede ser considerada Hacer Trampa. El oponente puede señalar esta omisión y esto provoca que deba resolverse dicho efecto disparado si todavía es posible (en ese caso, debe llamar a un juez para resolver la situación).",
+    "keywords": [
+      "comunicación",
+      "torneo",
+      "efectos",
+      "disparados",
+      "beneficio",
+      "perjuicio"
+    ],
+    "page": 29
+  },
+  {
+    "id": "torneo-4-5-revertir-decisiones",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "4.5",
+    "title": "4.5 Revertir decisiones",
+    "content": "Se espera que los jugadores consideren sus opciones antes de realizar una acción y normalmente no se les permite volver atrás una acción que ha sido comunicada a sus oponentes, ya sea verbal o físicamente. A veces, un jugador se dará cuenta que tomó una decisión incorrecta después de realizar la jugada. Al realizar la comunicación, de forma clara, ese jugador no podrá deshacer su decisión tomada. El oponente puede permitir, sin obligación alguna, que ese jugador revierta su jugada en tal situación. Un juez puede decidir que una jugada no sea revertida, incluso si su oponente lo permitiera, sin obligación de explicar durante la partida por qué toma dicha decisión (ya que el juez es una persona más experimentada en el reglamento y el comportamiento de los jugadores, y puede visualizar que existe un aprovechamiento de información que el jugador que permite revertir la jugada no ha logrado ver previamente). El agotar un tesoro específico y luego modificarlo por otro es una interacción que puede modificarse sin necesidad de aprobación del oponente (siempre y cuando aún no se haya jugado una carta usando ese oro generado).",
+    "keywords": [
+      "infracciones de torneo",
+      "torneo",
+      "revertir",
+      "decisiones"
+    ],
+    "page": 30
+  },
+  {
+    "id": "torneo-5-1-hacer-trampa",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "5.1",
+    "title": "5.1 Hacer Trampa",
+    "content": "No se tolerará que los jugadores hagan trampa. El juez principal revisa todas las acusaciones de trampa, y si cree que el jugador ha hecho trampa, emitirá la penalización apropiada basada en este mismo documento.",
+    "keywords": [
+      "infracciones de torneo",
+      "torneo",
+      "hacer",
+      "trampa"
+    ],
+    "page": 32
+  },
+  {
+    "id": "torneo-5-2-soborno",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "5.2",
+    "title": "5.2 Soborno",
+    "content": "La decisión de abandonar o conceder de forma intencional no puede realizarse a influenciada por una oferta de alguna recompensa o incentivo, ni tampoco puede influenciarse de esta manera una decisión dentro del juego. Hacer una oferta de este tipo o incitar a alguien a que haga una oferta está prohibido y se considera soborno. Los jugadores no pueden realizar ninguna oferta a los oficiales de torneo intentando influenciar el resultado de una decisión de reglas. No es soborno cuando los jugadores comparten premios que todavía no recibieron en el torneo actual y pueden acordar ello antes o durante su partida, siempre y cuando ese compartir no ocurra a cambio del resultado de un juego o partida o por abandonar el torneo. Las partidas deben ser jugadas obligatoriamente a pesar de dichos acuerdos entre jugadores. Los jugadores no pueden llegar a un acuerdo en conjunto con otras partidas. Los jugadores pueden usar información de partidas o juegos de otras mesas. Sin embargo, los jugadores no pueden dejar sus asientos durante sus partidas ni realizar esfuerzos para conseguir esa información.",
+    "keywords": [
+      "infracciones de torneo",
+      "torneo",
+      "soborno"
+    ],
+    "page": 32
+  },
+  {
+    "id": "torneo-5-3-conducta-antideportiva",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "5.3",
+    "title": "5.3 Conducta Antideportiva",
+    "content": "La conducta antideportiva no será tolerada en ningún momento. Los participantes del torneo deben comportarse de manera medida y respetable. La conducta antideportiva incluye, pero no está limitada a:\n\n• Reclamos y quejas expresadas de forma irrespetuosa (por ejemplo, en voz alta).\n\n• Comportarse de manera tal que, razonablemente, podría esperarse que cree un sentimiento de ser molestado, amenazado, intimidado o acosado.\n\n• Discutir, insultar o actuar de manera belicosa contra oficiales del torneo, jugadores o espectadores\n\n• Violar la privacidad o seguridad personal de cualquier participante, incluyendo espectadores o personal.\n\n• Usar redes sociales para intimidar o avergonzar a otros participantes.\n\n• No seguir las instrucciones de un oficial de torneo Los oficiales deben investigar estos asuntos tan pronto como sean avisados de ellos y actuar para desalentar la repetición de este comportamiento. Todos los incidentes de conducta antideportiva estarán sujetos a una revisión posterior por la CDJ. Ante nuevas infracciones, los jugadores que fueron sancionados en algún momento por Conducta Antideportiva podrían recibir sanciones más severas que las que recomienda este reglamento, a discreción del Juez principal.",
+    "keywords": [
+      "infracciones de torneo",
+      "torneo",
+      "conducta",
+      "antideportiva"
+    ],
+    "page": 32
+  },
+  {
+    "id": "torneo-5-4-juego-lento",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "5.4",
+    "title": "5.4 Juego Lento",
+    "content": "Los jugadores deben utilizar el tiempo de sus turnos de manera prudente independientemente de la complejidad de la situación y cumplir con los límites de tiempo especificados para el torneo. Los jugadores deben mantener un ritmo que permita que la partida termine dentro del límite de tiempo anunciado. Hacer tiempo es totalmente inaceptable. Los jugadores pueden pedir a un juez que observe si en su partida existe juego lento; esa solicitud se cumplirá si es posible. La determinación de la existencia de juego lento queda a discreción del juez, que tendrá a consideración el estado e información de juego. Los cambios relevantes del estado de juego pueden ameritar un tiempo de mayor tolerancia. Las situaciones donde el estado e información de juego no cambian de forma considerable, deberían ser de menor tolerancia. Si el juez determina la existencia de Juego Lento, sancionará con un Warning al jugador infractor.",
+    "keywords": [
+      "infracciones de torneo",
+      "torneo",
+      "juego",
+      "lento",
+      "slow play",
+      "tiempo",
+      "reloj",
+      "stalling"
+    ],
+    "page": 33,
+    "isFrequent": true
+  },
+  {
+    "id": "torneo-5-5-ayuda-externa",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "5.5",
+    "title": "5.5 Ayuda externa",
+    "content": "Durante las partidas, los jugadores no pueden pedir consejos. Durante la construcción de mazos (formatos de sellado y draft), los jugadores y espectadores no pueden dar consejos o hacer comentarios a un jugador hasta que la lista de mazo de ese jugador haya sido entregada. Los jugadores y espectadores deben evitar dar cualquier información y se espera permanezcan en silencio. Los espectadores que intentarán dar consejos a los jugadores, serán expulsados del establecimiento del torneo.",
+    "keywords": [
+      "reglas de torneos construidos – formato",
+      "torneo",
+      "ayuda",
+      "externa"
+    ],
+    "page": 34
+  },
+  {
+    "id": "torneo-6-1-restricciones-de-construccion-de-mazo-principal-reino",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "6.1",
+    "title": "6.1 Restricciones de construcción de mazo principal (reino)",
+    "content": "Los mazos construidos deben contener un mínimo de 45 cartas y un máximo de 60 cartas. Máximo 4 copias de una carta del mismo nombre.",
+    "keywords": [
+      "reglas de torneos construidos – formato",
+      "torneo",
+      "restricciones",
+      "construcción",
+      "mazo",
+      "principal",
+      "reino",
+      "mazo principal",
+      "deck",
+      "45",
+      "60",
+      "4 copias"
+    ],
+    "page": 35,
+    "isFrequent": true
+  },
+  {
+    "id": "torneo-6-2-restricciones-de-construccion-del-mazo-de-tesoros-boveda",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "6.2",
+    "title": "6.2 Restricciones de construcción del mazo de tesoros (bóveda)",
+    "content": "Los mazos de tesoros deben estar conformados por exactamente 15 cartas, de las cuales solo pueden ser cartas del tipo Tesoro. Los tesoros contienen puntuaciones en cada uno de ellos, y la suma de estos 15 no puede superar los 30 puntos. Máximo una copia de cada tesoro, exceptuando los tesoros genéricos.",
+    "keywords": [
+      "reglas de torneos construidos – formato",
+      "torneo",
+      "restricciones",
+      "construcción",
+      "del",
+      "mazo",
+      "tesoros",
+      "bóveda",
+      "15 cartas",
+      "30 puntos",
+      "oro",
+      "mana",
+      "recurso",
+      "revelar"
+    ],
+    "page": 35,
+    "isFrequent": true
+  },
+  {
+    "id": "torneo-6-3-restricciones-de-construccion-del-sidedeck",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "6.3",
+    "title": "6.3 Restricciones de construcción del sidedeck",
+    "content": "El sidedeck es obligatorio y es exactamente de 7 cartas. Se permite todos los tipos de cartas (exceptuando tesoros) en el sidedeck. Cada cambio de cartas de un mazo con las cartas de un sideboard debe ser hecho en las mismas cantidades, de forma que el número del mazo Reino nunca sea alterado. La cantidad de copias de una misma carta no puede ser mayor a 4 (esto tiene presente tanto las copias en el Reino como en el Sidedeck).",
+    "keywords": [
+      "reglas de torneos construidos – formato",
+      "torneo",
+      "restricciones",
+      "construcción",
+      "del",
+      "sidedeck",
+      "mazo principal",
+      "deck",
+      "45",
+      "60",
+      "4 copias",
+      "banquillo",
+      "7 cartas",
+      "cambio de mazo"
+    ],
+    "page": 35,
+    "isFrequent": true
+  },
+  {
+    "id": "torneo-6-4-cartas-prohibidas-en-el-formato",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "6.4",
+    "title": "6.4 Cartas prohibidas en el formato",
+    "content": "No puede usarse bajo ningún concepto una carta que esté anunciada en entre la lista de cartas prohibidas.",
+    "keywords": [
+      "reglas de sanción",
+      "torneo",
+      "cartas",
+      "prohibidas",
+      "formato"
+    ],
+    "page": 35
+  },
+  {
+    "id": "torneo-7-1-minimos-de-participacion",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "7.1",
+    "title": "7.1 Mínimos de participación",
+    "content": "Los mínimos de participación para que un torneo oficial sea sancionado por la CDJ son los siguientes:\n\n● Para torneos de tienda, debe participar un mínimo de seis (6) jugadores.\n\n● Para torneos clasificatorios e instancias superiores, debe participar un mínimo de ocho (8) jugadores. Si no se alcanza un mínimo de participación, el torneo no se considera sancionado por la CDJ. Si no se alcanzan los mínimos de participación en un torneo sancionado, el organizador del torneo debe reportarlo como “No realizado”.",
+    "keywords": [
+      "reglas de sanción",
+      "torneo",
+      "mínimos",
+      "participación"
+    ],
+    "page": 36
+  },
+  {
+    "id": "torneo-7-2-cantidad-de-rondas",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "7.2",
+    "title": "7.2 Cantidad de rondas",
+    "content": "Cantidad de rondas suizas y llave de eliminación directa según jugadores inscriptos:\n\n• 6–8 jugadores: 3 rondas de Suizo | Sin llave de eliminación\n\n• 9–16 jugadores: 4 rondas de Suizo | Top 4\n\n• 17–32 jugadores: 5 rondas de Suizo | Top 8\n\n• 33–64 jugadores: 6 rondas de Suizo | Top 8\n\n• 65–128 jugadores: 7 rondas de Suizo | Top 8\n\n• 129–256 jugadores: 8 rondas de Suizo | Top 8\n\n• 257–512 jugadores: 9 rondas de Suizo | Top 8\n\n• 513–1024 jugadores: 10 rondas de Suizo | Top 8",
+    "keywords": [
+      "reglas de sanción",
+      "torneo",
+      "cantidad",
+      "rondas",
+      "suizo",
+      "swiss",
+      "35 minutos",
+      "turnos extras",
+      "top"
+    ],
+    "page": 36,
+    "isFrequent": true
+  },
+  {
+    "id": "torneo-7-3-algoritmo-de-emparejamiento",
+    "source": "torneo",
+    "category": "reglas-torneo",
+    "sectionNumber": "7.3",
+    "title": "7.3 Algoritmo de emparejamiento",
+    "content": "El torneo debe ser sancionado conforme a las reglas de emparejamiento suizo y se utilizará aplicaciones o programas que funcionen bajo esa modalidad.",
+    "keywords": [
+      "reglas de sanción",
+      "torneo",
+      "algoritmo",
+      "emparejamiento"
+    ],
+    "page": 37
+  },
+  {
+    "id": "inf-1-filosofia-general",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "1",
+    "title": "1. Filosofía General de Infracciones",
+    "penalty": null,
+    "content": "GUÍA DE PROCEDIMIENTOS DE INFRACCIONES La Guía de procedimientos de infracciones de Lairen da a los jueces las penalizaciones y procedimientos adecuados para manejar violaciones de reglas que ocurren durante un torneo, así como la filosofía que respalda su implementación. Existe para proteger a los jugadores de potenciales abusos y para proteger la integridad del mismo torneo. Los jueces deben ser árbitros neutrales y quienes hacen cumplir las políticas y reglas. Un juez no debería intervenir en un juego a menos que crea que ocurrió una violación de reglas, un jugador con una pregunta o preocupación solicita asistencia, o el juez desea evitar que una situación empeore. Los jueces no evitan que sucedan los errores de juego, sino que lidian con errores que ocurrieron, penalizan a aquellos que violan las reglas o políticas y promueven el juego limpio y la conducta deportiva con el ejemplo y la diplomacia. Los jueces pueden intervenir para prevenir o evitar errores que ocurren fuera de un juego. Conocer la historia o la habilidad de un jugador no cambia la infracción, pero puede ser considerado durante una investigación. El propósito de una penalización es educar al jugador para que no repita errores similares en el futuro. Esto se logra a través de la explicación de dónde fueron violadas las reglas o políticas y una penalización para reforzar la educación. Las penalizaciones también son una disuasión y educación para todos los otros jugadores en el evento y también sirven para llevar registro del comportamiento de un jugador en el tiempo. Si una violación menor es corregida rápidamente por los jugadores y ambos están satisfecho, un juez no necesita intervenir. Si los jugadores están jugando de manera clara para ellos, pero que podría confundir a un observador externo, los jueces podrían solicitar a los jugadores que aclaren la situación, pero no asignar ninguna infracción o penalización. En ambas situaciones, el juez debe asegurarse que el juego progresa normalmente. Las violaciones más significativas se atienden primero identificando qué infracción se aplica y luego procediendo con las correspondientes instrucciones. Sólo el Juez principal está autorizado a dar penalizaciones que se desvían de estos lineamientos. El Juez principal no puede desviarse de los procedimientos de esta guía salvo bajo circunstancias significativas y excepcionales, o una situación que no tiene una filosofía que se le aplique para usar de guía. Las circunstancias significativas y excepcionales son raras: se cae una mesa, un jugador se desmaya, etc. Los jueces son humanos y cometen errores. Cuando un juez comete un error, debería reconocer su error, pedir disculpas a los jugadores y corregirlo si no es muy tarde. Si un miembro del CDJ del torneo da a un jugador información errónea que hace que cometa una infracción, el Juez principal está autorizado a bajar la penalización.",
+    "keywords": [
+      "jueces",
+      "penalizaciones",
+      "arbitraje",
+      "filosofía",
+      "general",
+      "infracciones"
+    ],
+    "page": 39
+  },
+  {
+    "id": "inf-1-1-definicion-de-penalizaciones",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "1.1",
+    "title": "1.1. Definición de Penalizaciones",
+    "penalty": null,
+    "content": "Advertencia (Warning) Las Advertencias se usan en situaciones de juego incorrecto cuando se necesita un poco de tiempo para implementar el procedimiento correctivo. El propósito de una Advertencia es alertar a los jueces y jugadores involucrados que ha ocurrido un problema y mantener un registro permanente de la infracción. Debería agregarse una extensión de tiempo si aplicarla toma más de un minuto. Con una Advertencia se presume que el jugador debería tener el correctivo suficiente para mejorar su juego, por lo que, si acumula 3 Advertencias, tendría una Pérdida de Juego, y si acumula 4 Advertencias, estaría directamente Descalificado del torneo en cuestión. Pérdida de Juego (Game Loss) Una Pérdida de juego termina el juego actual inmediatamente y el jugador que cometió la infracción se considera que perdió el juego a efectos de reportar la partida. El jugador que recibe la Pérdida de juego elige si jugar o robar en el siguiente juego de la partida, si corresponde. Las pérdidas de juego se aplican inmediatamente si el juego está en curso, si no se aplican al próximo juego del jugador (suponiendo que la Advertencia fue dada en un momento que el juego aún no había comenzado). Normalmente, se espera que la Pérdida de Juego sea aplicada por la acumulación de tres Advertencias. Sin embargo, existen diversas acciones que los jugadores pueden realizar, las cuales percibirán directamente esta sanción, aunque no tuviesen Advertencias previas. En el caso de que eso ocurriera, será contado como que es su primer Advertencia (por lo que, al recibir dos Advertencias más, tendrá otra Pérdida de Juego). Descalificación Una descalificación se asigna a actividades que dañan la integridad del torneo como tal, o por una conducta antideportiva severa, o bien por la acumulación de 4 Advertencias durante el mismo certamen. La descalificación puede ocurrir sin prueba de hecho siempre y cuando el Juez Principal determine que tiene suficiente información para creer que la integridad del torneo fue comprometida. Se recomienda que el informe del Juez Principal refleje este hecho. Cuando se aplica esta penalización, el jugador pierde su partida actual y es retirado del torneo. Si un jugador ya recibió cualquier tipo de producto por su participación cuando es descalificado, ese jugador puede conservar esos productos, pero no recibe más productos ni premios que todavía pueda haber merecido. Cuando un jugador es descalificado durante un torneo, es removido del torneo y no ocupa un lugar en las posiciones. Esto significa que todos los jugadores en el torneo avanzan un lugar en las posiciones y reciben cualquier premio relativo a la nueva posición. Aun así, si se ha avanzado de una fase de suizo a una fase de eliminación directa, y un jugador de este nuevo bracket recibe la descalificación, no se vuelve a reconstruir el bracket de eliminación directa, por lo que ningún jugador avanza para reemplazar al jugador que haya sido descalificado.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "penalización",
+      "definición",
+      "penalizaciones"
+    ],
+    "page": 41
+  },
+  {
+    "id": "inf-1-2-aplicando-penalizaciones",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "1.2",
+    "title": "1.2. Aplicando penalizaciones",
+    "penalty": null,
+    "content": "Las penalizaciones son informadas con el torneo para que quede un registro permanente en la base de datos de penalizaciones de la CDJ. Además, cualquier penalización de Pérdida de juego o mayor debería ser informada al Juez Principal, y se recomienda que sólo el Juez Principal asigne penalizaciones de este tipo (excepto las de Tardanza (3.1) o Problemas de lista de mazo (3.4)). Estar anotado en el torneo no es un requisito para recibir una penalización. Aunque esta guía se refiere a jugadores, otras personas en el local, como espectadores, staff o jueces pueden ser inscriptos (y eliminados) del torneo para poder recibir una penalización. Las penalizaciones se asignan incluso si el jugador abandonó el torneo antes de que tuvieran efecto. En cualquier momento que se aplica una penalización, el juez debe explicar la infracción, el procedimiento para corregir la situación y la penalización para todos los jugadores involucrados. Si el Juez Principal decide desviarse de la Guía de procedimientos de infracciones, se espera que explique la penalización normal y la razón para desviarse. Algunas infracciones incluyen soluciones para manejar la ofensa más allá de la penalización básica. Estos procedimientos existen para proteger a los oficiales de acusaciones de favoritismo. Si un juez toma una decisión de reglas que es consistente con el texto citado, entonces las quejas de un jugador pasan de una acusación de favoritismo de parte del juez a una acusación de favoritismo contra la política. Las desviaciones de estos procedimientos pueden generar acusaciones contra el juez de parte de los jugadores involucrados, o de aquellos que escuchan sobre ella. Estos procedimientos no deberían tomar en consideración el juego que se está jugando, la situación actual en la que está el juego o quién se beneficia estratégicamente del procedimiento asociado con la penalización. Aunque es tentador intentar “arreglar” las situaciones de juego, el peligro de perder un detalle sutil o mostrar favoritismo hacia un jugador (aunque sea no intencional), lo convierte en una mala idea.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "penalización",
+      "aplicando",
+      "penalizaciones"
+    ],
+    "page": 42
+  },
+  {
+    "id": "inf-1-3-mezclando-un-mazo",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "1.3",
+    "title": "1.3. Mezclando un mazo",
+    "penalty": null,
+    "content": "La solución para algunas infracciones en este documento incluye el mazo. Los barajados realizados por un juez como parte de una solución no se consideran barajados para propósito del juego.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "penalización",
+      "mezclando",
+      "mazo"
+    ],
+    "page": 44
+  },
+  {
+    "id": "inf-1-4-volver-atras",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "1.4",
+    "title": "1.4. Volver atrás",
+    "penalty": null,
+    "content": "Algunas infracciones de este documento permiten al juez considerar la posibilidad de volver atrás una jugada. Debido a la cantidad de información que puede ahora estar disponible a los jugadores y puede afectar su juego, volver atrás es una solución de último recurso, solo aplicada a situaciones donde dejar el juego en su estado actual es una solución sustancialmente peor. Volver atrás correctamente resultará en una situación donde la información ganada no hace diferencia y la línea de juego permanece igual (exceptuando el error, que fue corregido). Esto significa limitar situaciones de vuelta atrás a aquellas que las decisiones adoptadas por los jugadores hayan sido escasas. Solo el juez principal puede autorizar una vuelta atrás. Para volver atrás, cada acción individual desde el punto del error es revertida, comenzando con la más reciente y yendo hacia atrás. Cada acción debe ser revertida; ninguna parte de la secuencia debería ser omitida o reordenada. Las vueltas atrás que involucran elementos aleatorios o desconocidos deberían ser tratadas con extremo cuidado, especialmente si eso causa o amenaza causar una situación en la cual un jugador termine con cartas distintas de las que debería una vez que haya robado correctamente esas cartas. Por ejemplo, regresar cartas al mazo principal cuando un jugador tiene un efecto que lo hace mezclar cartas en el mazo principal no es algo que debería hacerse salvo en situaciones extremas.\n\nLos Errores de juego son ocasionados por un juego incorrecto o inadecuado de tal modo que resulta en una violación del Manual de Reglas de Lairen: La historia. Muchas ofensas entran en esta categoría y sería imposible enumerarlas todas. La guía a continuación está designada para dar a los jueces un marco de trabajo para saber cómo manejar un Error de juego. Se asume que la mayoría de las infracciones por Errores de juego fueron cometidas sin intención. Si el juez cree que el error fue intencional, debería considerar primero si ocurrió una infracción de Conducta antideportiva — Hacer trampa. En los torneos sancionados y competitivos, las advertencias son acumulables durante todo el certamen. Durante el juego, el jugador podría cometer una serie de errores que el Juez puede determinar que son sin intención y fruto del descuido, aunque, si el juez considera, podrá colocar una advertencia al jugador. La primera Advertencia debería ser suficiente para que el jugador ponga más atención a la resolución de efectos y cartas, y al juego en general. La acumulación de tres Advertencias hará que pierdas directamente el juego que estás jugando. Si se acumularan cuatro Advertencias, el jugador quedará Descalificado de ese torneo, y si el Juez determina que esto fue una acción de Conducta antideportiva— Hacer trampa, la sanción podría incluso alcanzar a fechas posteriores, o ser permanente.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "penalización",
+      "volver",
+      "atrás"
+    ],
+    "page": 44
+  },
+  {
+    "id": "inf-2-1-error-de-juego-efectos-olvidados",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "2.1",
+    "title": "2.1. Error de juego — Efectos olvidados",
+    "penalty": "Sin penalización",
+    "content": "Definición Un efecto, sea disparado o estático, está modificando el juego, pero el jugador que controla el efecto no demuestra conocimiento de la existencia de ellos en el primer momento en que habría afectado el juego visiblemente. El punto en el cual el jugador necesita demostrar este conocimiento depende del impacto que el efecto tendría en el juego:\n\n• Un efecto disparado que requiere que el controlador elija objetivos, modos, y otras elecciones realizadas cuando la habilidad es puesta en la pila: El controlador debe anunciar esas elecciones antes de pasar prioridad.\n\n• Un efecto disparado que cambia las reglas del juego: El controlador debe reconocer el disparo o detener a un oponente que intenta realizar una acción ilegal resultante.\n\n• Un efecto disparado que afecta el estado de juego de manera no visible: El controlador debe dar a conocer el cambio la primera vez que el cambio tenga un efecto en el estado de juego visible.\n\n• Un efecto estático que está modificando el juego de forma constante.\n\nFilosofía Se espera que un jugador conozca los efectos de las cartas que juega, y que su oponente también tenga conocimiento de ellos. El oponente no tiene ninguna obligación de hacerle recordar efectos beneficiosos. En determinadas situaciones, efectos que usualmente son beneficios para un jugador, pueden ser perjudiciales dependiendo el contexto de la partida, o el jugador puede tener un motivo para querer retrasar dicho efecto. En caso de que un juez determine que esto está transcurriendo adrede, se considerará Conducta antideportiva — Hacer Trampa. Aumento: Si el jugador, más de dos veces, olvida un mismo efecto señalado, se puede aplicar una Advertencia. Si luego de esta Advertencia olvidara el mismo efecto, se presumirá que está realizando una acción de Conducta antideportiva — Hacer trampa, obteniendo una Pérdida de Partida y siendo Descalificado del torneo.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "sin penalización",
+      "error",
+      "juego",
+      "efectos",
+      "olvidados",
+      "missed trigger",
+      "disparo olvidado"
+    ],
+    "page": 46,
+    "isFrequent": true
+  },
+  {
+    "id": "inf-2-2-error-de-juego-mirar-cartas-adicionales",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "2.2",
+    "title": "2.2. Error de juego — Mirar cartas adicionales",
+    "penalty": "Warning",
+    "content": "Definición Un jugador toma una acción que podría permitirle ver los frentes de cartas que no debería haber visto. Esta penalización se aplica sólo una vez cuando una o más cartas se miran en la misma acción o secuencia de acciones.\n\nEjemplos\n\nA. Un jugador accidentalmente muestra (da vuelta, se le cae) una carta mientras mezcla el mazo de un oponente.\n\nB. Un jugador levanta una carta adicional mientras roba de su mazo.\n\nC. Un jugador mira la última carta de su mazo cuando lo presenta a su oponente para cortar.\n\nFilosofía Un jugador puede accidentalmente mirar cartas adicionales y esta infracción maneja situaciones donde un error de destreza o de reglas llevó a un jugador a ver cartas que no debiera haber visto. Los jugadores no deberían usar esta penalización para obtener un \"mezclado de mazo gratis\" o para intentar barajar cartas que no quieren robar, o buscar robar una carta extra por error. En caso de que un juez determine que esta es la intención del jugador, puede aplicar sanciones adicionales. Aumento: Si el jugador recibiera una Advertencia por este motivo y luego volviera a hacerlo, el juez puede presumir que existe una acción de Conducta antideportiva - Hacer trampa, por lo que puede aplicar una Descalificación del torneo a dicho jugador.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "warning",
+      "error",
+      "juego",
+      "mirar",
+      "cartas",
+      "adicionales"
+    ],
+    "page": 48
+  },
+  {
+    "id": "inf-2-3-error-de-juego-violacion-de-regla-de-juego",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "2.3",
+    "title": "2.3. Error de juego — Violación de regla de juego",
+    "penalty": "Warning",
+    "content": "Definición Esta infracción cubre la mayoría de las situaciones de juego en las cuales un jugador comete un error o no sigue un procedimiento de juego correctamente. Lidia con violaciones a las Reglas completas que no están cubiertas por los otros Errores de juego. Los errores y violaciones a las reglas del juego son determinadas por el Manual Oficial de las reglas de Lairen: La historia, el cual es de acceso público para todos los jugadores, y contiene todo el reglamento actualizado y también el Glosario de las palabras más importantes y de utilidad para desarrollar el juego de forma correcta.\n\nFilosofía Si bien las Violaciones de reglas de juego pueden atribuirse a un jugador, normalmente ocurren en una zona pública y ambos jugadores son responsables de saber qué está pasando en el juego. Es tentador intentar \"arreglar\" estos errores, pero es importante que sean tratados de manera consistente sin importar el impacto en el juego. Solución adicional Primero, considera una vuelta atrás simple (ver la sección 1.4). Si el juego ha continuado más allá del punto donde podría esperarse razonablemente que un oponente haya notado el error, el oponente también ha cometido una infracción. En la mayoría de los casos es “Error de juego — No mantener el estado de juego”. Sin embargo, si el juez cree que ambos jugadores fueron responsables por la Violación de regla de juego, por ejemplo, porque el oponente controla el efecto estático que modifica las reglas de juego que llevaron a la Violación de regla de juego o porque un jugador realizó una acción siguiendo una indicación de otro, en vez de eso, ambos jugadores reciben una\n\nAdvertencia cada uno, bajo la sanción de Error de juego - Violación de regla de juego. Los errores de torneo son violaciones al manual de Reglas de Torneo de Lairen: La historia. Si el juez cree que el error fue intencional, debería considerar Conducta antideportiva — Hacer trampa. Si un jugador viola las Reglas de torneo de una manera no cubierta por las infracciones aquí mencionadas, el juez debería explicar el procedimiento adecuado al jugador, pero no asignar una penalización. Ignorar repetida o voluntariamente estas reglas puede requerir una investigación adicional.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "warning",
+      "error",
+      "juego",
+      "violación",
+      "regla"
+    ],
+    "page": 49,
+    "isFrequent": true
+  },
+  {
+    "id": "inf-3-1-error-de-torneo-tardanza",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "3.1",
+    "title": "3.1. Error de torneo — Tardanza",
+    "penalty": "Game Loss",
+    "content": "Definición Un jugador no está en su asiento al comienzo de una ronda, o no ha completado tareas asignadas dentro del tiempo permitido. Si una ronda comienza antes del tiempo en que hubiera terminado la ronda anterior (porque todos los jugadores terminaron temprano, es decir, antes de que se cumpliera el tiempo original de ronda), se lanzaría la siguiente ronda, por lo que es responsabilidad de los jugadores no irse del establecimiento donde se desarrolla el torneo, o bien estar atentos a ello para estar presentes al momento de comenzar una nueva ronda. El jugador que no está presente en la mesa al momento de que un juez arranque la ronda, ese jugador percibe una Advertencia y tampoco podrá hacer Mulligan, y su oponente elige si va primero o segundo. Por otro lado, si antes o durante una partida, un jugador solicita y recibe permiso a un juez para tener un retraso por una tarea legítima, como ir al baño o encontrar cartas perdidas, ese jugador puede tener hasta 2 minutos para realizar esa tarea sin que se considere tardanza. Si el jugador usa más de 2 minutos, percibe una Advertencia y el castigo de no poder hacer Mulligan, y que su oponente elija si quiere ir primero o segundo. En caso de tardar más de 5 minutos, percibe una sanción de Pérdida de partida.\n\nFilosofía Los jugadores son responsables de estar a tiempo y en el asiento correcto para sus partidas, y de completar los registros en el tiempo adecuado. El Organizador del torneo puede anunciar que está dando a los jugadores algo de tiempo adicional antes de asignar la penalización. De otro modo, se aplica la penalización tan pronto como comience la ronda. Solución adicional Los jugadores reciben una extensión de tiempo correspondiente con la duración de la tardanza. Aumento Un jugador que no se encuentre en su asiento a los 5 minutos de comenzada la ronda recibirá una Pérdida de partida y será descalificado del torneo a menos que se presente con el Juez principal o el Administrador de resultados antes del final de la ronda.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "game loss",
+      "error",
+      "torneo",
+      "tardanza",
+      "suizo",
+      "swiss",
+      "35 minutos",
+      "turnos extras",
+      "top"
+    ],
+    "page": 51
+  },
+  {
+    "id": "inf-3-2-error-de-torneo-ayuda-externa",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "3.2",
+    "title": "3.2. Error de torneo — Ayuda externa",
+    "penalty": "Descalificación",
+    "content": "Definición Un jugador, espectador u otro participante del torneo realiza algo de lo siguiente:\n\n• Busca consejo de juego o información privada sobre su partida de otras personas una vez que se sentó para su partida.\n\n• Da consejo de juego o muestra información privada a jugadores que se sentaron para su partida.\n\n• Durante un juego, mira notas tomadas antes del comienzo oficial de la partida actual.\n\n• Durante un juego, toma su celular y chatea con alguien utilizando cualquier servicio de mensajería, sin dar previo aviso a su oponente y al Juez de ello. Estos criterios también se aplican a cualquier parte de construcción de mazo y draft de un torneo limitado. Además, no se pueden tomar ningún tipo de notas durante un draft. Las notas tomadas fuera de la partida actual sólo pueden verse entre juegos, y deben haber estado en poder del jugador desde el comienzo de la partida.\n\nFilosofía Los torneos prueban la destreza de un jugador, no su habilidad para seguir consejos externos o indicaciones. Cualquier consejo estratégico, consejo de juego o de construcción de una fuente externa se considera ayuda externa. El Juez Principal es la autoridad final sobre qué cartas y qué notas son aceptables para el torneo. A los espectadores, terceros u otros jugadores que dieran una ayuda externa a otro, serán descalificados quienes estén participando de dicho torneo, o si son espectadores, serán retirados del establecimiento. A su vez, cualquier interacción que un jugador tuviera con su celular con un servicio de mensajería (dígase WhatsApp, Messenger, Discord, Instagram, Telegram, etc) y sin que haya dado previo aviso a un Juez de ello, será tomado en cuenta como que recibió Ayuda Externa.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "descalificación",
+      "error",
+      "torneo",
+      "ayuda",
+      "externa"
+    ],
+    "page": 53
+  },
+  {
+    "id": "inf-3-3-error-de-torneo-juego-lento",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "3.3",
+    "title": "3.3. Error de torneo — Juego lento",
+    "penalty": "Warning",
+    "content": "Definición Un jugador toma más tiempo del razonablemente necesario para completar acciones de juego. Si un juez cree que un jugador está intencionalmente jugando lento para sacar ventaja del límite de tiempo, la infracción es Conducta antideportiva — Demorar la partida, la cual puede percibir una Pérdida de Juego. También es juego lento si un jugador continúa ejecutando un ciclo sin poder dar una cantidad exacta de veces que lo repetirá y el estado de juego resultante esperado.\n\nEjemplos\n\nA. Un jugador revisa varias veces el descarte o el averno de su oponente sin ningún cambio significativo en el estado de juego.\n\nB. Un jugador usa una cantidad de tiempo excesiva para mezclar su mazo entre juegos.\n\nFilosofía Todos los jugadores tienen la responsabilidad de jugar suficientemente rápido para que su oponente no tenga una desventaja significativa por el límite de tiempo. Un jugador puede estar jugando lento sin darse cuenta. Un comentario del tipo “Necesito que juegues un poco más rápido” es apropiado y normalmente suficiente. Si sigue jugando lento, debería ser penalizado. El tiempo de cada turno debe ser analizado en su contexto para determinar si existe realmente juego lento. Por ejemplo, si no hay cambios considerables del estado de juego entre turno y turno, se espera que requiera menos tiempo para los jugadores que el que usaron anteriormente. Solución adicional En la eventualidad de que la partida exceda el límite de tiempo, se pueden agregar una cantidad de minutos acorde al hecho acontecido y a discreción del juez. Esta extensión de turno ocurre antes que comience el procedimiento de final de partida y después de cualquier extensión de tiempo que se haya otorgado.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "warning",
+      "error",
+      "torneo",
+      "juego",
+      "lento",
+      "slow play",
+      "tiempo",
+      "reloj",
+      "stalling"
+    ],
+    "page": 54,
+    "isFrequent": true
+  },
+  {
+    "id": "inf-3-4-error-de-torneo-problema-de-lista-de-mazo",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "3.4",
+    "title": "3.4. Error de torneo — Problema de lista de mazo",
+    "penalty": "Descalificación",
+    "content": "Definición La lista de mazo es ilegal, no se corresponde con lo que el jugador planea jugar, o necesita ser modificada porque se perdió una carta durante el transcurso del torneo.\n\nEjemplos\n\nA. Un jugador en un torneo tiene una carta prohibida.\n\nB. Un jugador tiene una lista de 50 cartas en su reino, pero en realidad tiene 51 cartas físicamente.\n\nC. La lista debe estar siempre conformada, sin excepciones, por la aplicación o web oficiales de Lairen.\n\nD. Un jugador pierde algunas cartas y no puede encontrar copias de reemplazo, impidiéndole jugar un mazo que coincida con su lista de mazo.\n\nFilosofía Las listas de mazo se usan para asegurar que los mazos no son cambiados durante el transcurso de un torneo. Los jueces y otros oficiales de torneo deben estar atentos y recordar a los jugadores antes de comenzar el torneo de la importancia de entregar una lista de mazo legal y jugar con un mazo legal. Solución Si el jugador tuviera algún problema con su lista (entre ellos los mencionados en los ejemplos), y se encuentra en la primera ronda del torneo, recibirá una Pérdida de Juego y tendrá la oportunidad de solucionar las discrepancias en relación a la lista que se presentó originalmente (es decir, deberá estar tal cual como se presentó en el momento requerido por la organización). En el caso de no poder solucionarlo, o si el problema de discrepancia ocurriera ya desde la segunda ronda en adelante, recibirá una Descalificación (a excepción de haber perdido una o más cartas, la cual también tendrá 2 minutos antes del comienzo de la ronda para encontrarlas o reemplazarlas por otras copias).",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "descalificación",
+      "error",
+      "torneo",
+      "problema",
+      "lista",
+      "mazo",
+      "mazo principal",
+      "deck",
+      "45",
+      "60",
+      "4 copias"
+    ],
+    "page": 55
+  },
+  {
+    "id": "inf-3-5-error-de-torneo-violacion-del-procedimiento-de-limitado",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "3.5",
+    "title": "3.5. Error de torneo — Violación del procedimiento de Limitado",
+    "penalty": "Warning",
+    "content": "Definición Un jugador comete un error técnico durante un draft o sellado.\n\nEjemplos\n\nA. Un jugador pasa un sobre de draft a su izquierda cuando debería hacerlo a la derecha.\n\nB. Un jugador se excede en el tiempo para realizar su elección de draft.\n\nC. Un jugador pone una carta en su montón de draft, y luego lo toma nuevamente.\n\nD. Un jugador mueve su cabeza de costado en momentos inadecuados.\n\nFilosofía Los errores en el draft son disruptivos y podrían serlo aún más si no se corrigen inmediatamente. Los anuncios previos al draft o las reglas específicas del torneo pueden especificar penalizaciones adicionales por Violación del procedimiento de Limitado.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "warning",
+      "error",
+      "torneo",
+      "violación",
+      "del",
+      "procedimiento",
+      "limitado"
+    ],
+    "page": 56
+  },
+  {
+    "id": "inf-3-6-error-de-torneo-violacion-de-la-politica-de-comunicacion",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "3.6",
+    "title": "3.6. Error de torneo — Violación de la política de comunicación",
+    "penalty": "Warning",
+    "content": "Definición Un jugador viola la política de Comunicación de jugadores detallada en la sección 4 de las Reglas de torneo de Lairen: La historia y el juez cree que su oponente tomó una acción en el juego o claramente decidió no actuar basado en información errónea. Esta infracción sólo se aplica a violaciones de esa política, no a una confusión de comunicación general.\n\nFilosofía Una comunicación clara es esencial al jugar Lairen. Aunque muchas faltas serán intencionales, es posible que un jugador cometa un error genuino que genera confusión y no debería ser penalizado con severidad. Un jugador puede cometer esta infracción en situaciones en las que no habla. Un estado ambiguo de la mesa no es automáticamente una penalización, pero se alienta a los jueces a pedirle a los jugadores que corrijan situaciones ambiguas antes de que resulten problemáticas. La aplicación incorrecta de un atajo normalmente no es una Violación de la política de comunicación, ya que la interpretación por defecto se aplica en situaciones ambiguos y el oponente puede actuar sobre ese atajo. Cualquier desviación de un atajo de torneo requiere una explicación clara.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "warning",
+      "error",
+      "torneo",
+      "violación",
+      "política",
+      "comunicación"
+    ],
+    "page": 57
+  },
+  {
+    "id": "inf-3-7-error-de-torneo-cartas-marcadas",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "3.7",
+    "title": "3.7. Error de torneo — Cartas marcadas",
+    "penalty": "Warning",
+    "content": "Definición Las cartas o protectores en el mazo de un jugador tienen inconsistencias que permitirían que fueran diferenciadas entre ellas mientras están en el mazo. Esto incluye marcas de raspado, marcas de uñas, decoloraciones, bordes doblados, diferentes colores o dibujos, arqueos por ser foil, entre otros.\n\nFilosofía Los protectores y las cartas normalmente se marcan durante el transcurso de un torneo y, mientras un jugador no intente obtener ventaja de esto, solucionar la situación es suficiente en la mayoría de los casos. Nótese que casi todos los protectores pueden ser considerados marcados en alguna manera y los jueces deberían tener esto en cuenta al aplicar penalizaciones. Solución adicional El jugador necesita reemplazar la(s) carta(s) o protector(es) por una versión no marcada. Si las mismas cartas se marcaron durante el juego del torneo, el Juez principal podría decidir hacer una carta de reemplazo. Aumento Si el Juez principal cree que el propietario de un mazo al notar el patrón de marcas podría sacar ventaja sustancial de este conocimiento, esta acción deberá interpretarse como Conducta Antideportiva – Hacer Trampa, otorgando una Pérdida de Juego o Descalificación del torneo.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "warning",
+      "error",
+      "torneo",
+      "cartas",
+      "marcadas"
+    ],
+    "page": 58,
+    "isFrequent": true
+  },
+  {
+    "id": "inf-3-8-error-de-torneo-barajar-insuficientemente",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "3.8",
+    "title": "3.8. Error de torneo — Barajar insuficientemente",
+    "penalty": "Warning",
+    "content": "Definición Un jugador, sin intención, no mezcla lo suficientemente su mazo o una porción de su mazo antes de presentarlo a su oponente, o no lo presenta a su oponente para que lo corte en dos mitades adicionalmente. Un mazo no está mezclado si un juez cree que un jugador podría conocer la posición o distribución de una o más cartas en su mazo.\n\nEjemplos\n\nA. Un jugador se olvida de mezclar su mazo después de buscar una carta.\n\nB. Un jugador busca una carta, luego hace un único barajado y no lo presenta a su oponente para que este también pueda cortarlo adicionalmente.\n\nFilosofía Se espera que los jugadores mezclen su mazo cuando es necesario y se espera de ellos también que tengan la habilidad y el conocimiento de aleatorización para hacerlo correctamente. Sin embargo, como el oponente tiene la oportunidad de barajar después de que el jugador lo hace, el potencial de ventaja disminuye si se siguen las políticas de torneos. Por el contrario, el jugador no puede mezclar en ningún momento su mazo sin motivo para ello, es decir, efectos que lo hayan hecho buscar cartas en el mazo. La conducta antideportiva es un comportamiento disruptivo que puede afectar la seguridad, competitividad, diversión o integridad de un torneo de manera significativa. La conducta antideportiva no es lo mismo que la falta de conducta deportiva. Hay mucho lugar para comportamiento “competitivo” que ciertamente no es “agradable” ni “deportivo” pero que aun así no califica como “antideportivo”. El juez principal es la autoridad final sobre qué constituye conducta antideportiva. Los jueces deberían informar al jugador cómo su conducta es disruptiva. Se espera que el jugador corrija esa situación y comportamiento inmediatamente. Sin embargo, aunque asegurarse de que el jugador entiende la severidad de sus acciones es importante, los jueces deben focalizarse primero en calmar la situación y luego en asignar infracciones y penalizaciones.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "warning",
+      "error",
+      "torneo",
+      "barajar",
+      "insuficientemente",
+      "shuffle",
+      "mazo"
+    ],
+    "page": 59
+  },
+  {
+    "id": "inf-4-1-conducta-antideportiva-menor",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "4.1",
+    "title": "4.1. Conducta antideportiva — Menor",
+    "penalty": "Warning",
+    "content": "Definición Un jugador realiza una acción que es disruptiva para el torneo o sus participantes.\n\nEjemplos\n\nA. Un jugador usa lenguaje excesivamente profano y vulgar.\n\nB. Un jugador demanda repetida e inapropiadamente a un juez que su oponente reciba una penalización.\n\nC. Un jugador apela al Juez Principal antes de esperar que el juez de piso explique su decisión sobre una regla.\n\nD. Un jugador arroja su mazo al piso tras perder un juego.\n\nE. Un jugador deja demasiada basura en el área de juego después de dejar la mesa.\n\nF. Un jugador no sigue una petición de un oficial de torneo.\n\nFilosofía Todos los participantes deberían esperar un entorno seguro y divertido en un torneo, y un jugador necesita saber si su comportamiento no es aceptable para mantener ese entorno. Solución adicional El jugador debe corregir el problema inmediatamente. Infracciones subsiguientes por Conducta antideportiva — Menor, incluso por ofensas distintas, resultarán en una Pérdida de Juego. Si se da una Pérdida de Juego por infracciones repetidas, y esto ocurre al final del juego, es aceptable que el juez aplique la penalización para el próximo juego.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "warning",
+      "conducta",
+      "antideportiva",
+      "menor"
+    ],
+    "page": 61
+  },
+  {
+    "id": "inf-4-2-conducta-antideportiva-mayor",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "4.2",
+    "title": "4.2. Conducta antideportiva — Mayor",
+    "penalty": "Descalificación",
+    "content": "Definición Un jugador realiza una acción contra uno o más individuos que razonablemente podría esperarse que cree un sentimiento de ser molestado, amenazado, intimidado o acosado. Esto puede incluir insultos basados en raza, color, religión, nacionalidad, edad, género, discapacidad u orientación sexual. Las amenazas de violencia física deberían ser tratadas como Conducta antideportiva — Comportamiento agresivo. Es posible que quien ofende cometa esta infracción sin intención de malicia o daño al sujeto molestado.\n\nEjemplos\n\nA. Un jugador usa un insulto racial contra su oponente.\n\nB. Un jugador toma fotos inapropiadas de otro jugador sin su permiso expreso.\n\nC. Un jugador obstruye el paso a propósito a otro jugador intentando inducir el contacto físico.\n\nD. Un espectador utiliza redes sociales para intimidar a otro jugador.\n\nFilosofía Un ambiente seguro es una expectativa básica de cualquier asistente a un torneo. La intimidación socava la seguridad e integridad de un torneo. Los jugadores que conscientemente creen situaciones dañinas u hostiles en un torneo se espera que corrijan el comportamiento inmediatamente y demuestren arrepentimiento o sean removidos. Por la naturaleza conflictiva de esta infracción, los jueces necesitan detener cualquier partida en curso y separar a los jugadores. Se debe tener cuidado de no empeorar la situación si es posible. El ofensor será removido del área para recibir la penalización, y educación sobre por qué el comportamiento no es aceptable sin importar las excusas. Puede que necesiten unos momentos para tranquilizarse. Se anima a pedir disculpas, pero el deseo de los otros individuos de no interactuar con su acosador debe ser respetado. Los oficiales deben investigar estos asuntos tan pronto como sean avisados de ellos. Si determinan que la infracción no coincide con los criterios para Conducta antideportiva — Mayor, igualmente se recomienda hablar con los jugadores para evitar futuros malentendidos. Solución adicional El jugador debe corregir su comportamiento de inmediato, mostrando un total arrepentimiento y conocimiento de que obró de mala forma. De ser así, el juez principal puede considerar solo dar una pérdida de juego como penalización para ese jugador. Aumento Si la ofensa fue cometida con mala intención, el jugador no muestra arrepentimiento, o la ofensa es repetida más adelante, la penalización es expulsión permanente de los torneos sancionados por la CDJ.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "descalificación",
+      "conducta",
+      "antideportiva",
+      "mayor"
+    ],
+    "page": 62
+  },
+  {
+    "id": "inf-4-3-conducta-antideportiva-comportamiento-agresivo",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "4.3",
+    "title": "4.3. Conducta antideportiva — Comportamiento agresivo",
+    "penalty": "Descalificación y Expulsión Permanente",
+    "content": "Definición Un jugador actúa de manera amenazante hacia otros o su propiedad.\n\nEjemplos\n\nA. Un jugador amenaza con golpear a otro jugador si no le concede.\n\nB. Un jugador mueve la silla de otro jugador, causando que éste caiga al suelo.\n\nC. Un jugador amenaza a un juez después de recibir una decisión de reglas.\n\nD. Un jugador rompe una carta de otro jugador.\n\nE. Un jugador intencionalmente vuelca una mesa.\n\nFilosofía La seguridad de todas las personas en el torneo es extremadamente importante. No se tolerará ningún abuso físico o intimidación. Solución adicional El organizador debería pedirle al ofensor que abandone el salón.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "descalificación y expulsión permanente",
+      "conducta",
+      "antideportiva",
+      "comportamiento",
+      "agresivo"
+    ],
+    "page": 64
+  },
+  {
+    "id": "inf-4-4-conducta-antideportiva-determinar-incorrectamente-un-ganador",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "4.4",
+    "title": "4.4. Conducta antideportiva — Determinar incorrectamente un ganador",
+    "penalty": "Game Loss",
+    "content": "Definición Los jugadores usan métodos externos para determinar al ganador de la partida.\n\nEjemplo\n\nA. Lanzamiento de un dado para determinar al ganador.\n\nFilosofía Usar un método fuera del juego para determinar un ganador compromete la integridad del torneo.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "game loss",
+      "conducta",
+      "antideportiva",
+      "determinar",
+      "incorrectamente",
+      "ganador"
+    ],
+    "page": 65
+  },
+  {
+    "id": "inf-4-5-conducta-antideportiva-soborno-y-apuestas",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "4.5",
+    "title": "4.5. Conducta antideportiva — Soborno y apuestas",
+    "penalty": "Descalificación",
+    "content": "Definición Un jugador ofrece un incentivo para que su oponente acepte conceder, empatar o cambiar el resultado de una partida, incita un incentivo de ese tipo, o acepta uno. Referirse a la sección 5.2 de las Reglas de Torneos de Lairen: La historia para una descripción detallada de qué constituye soborno.\n\nEjemplos\n\nA. Un jugador en una ronda Suiza ofrece a su oponente una cantidad de dinero para que conceda la partida.\n\nB. Un jugador ofrece a su oponente una carta a cambio de que le permita ganar un juego.\n\nC. Un jugador pide que el oponente le conceda el juego a cambio de un reparto de premios.\n\nD. Dos jugadores acuerdan que el ganador de una partida podrá elegir una carta del mazo de la otra persona después de la partida.\n\nFilosofía El soborno y las apuestas son muy disruptivos para la integridad del torneo y están estrictamente prohibidos.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "descalificación",
+      "conducta",
+      "antideportiva",
+      "soborno",
+      "apuestas",
+      "suizo",
+      "swiss",
+      "35 minutos",
+      "turnos extras",
+      "top"
+    ],
+    "page": 65
+  },
+  {
+    "id": "inf-4-6-conducta-antideportiva-robo-de-material-de-torneo",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "4.6",
+    "title": "4.6. Conducta antideportiva — Robo de material de torneo",
+    "penalty": "Descalificación y Expulsión Permanente",
+    "content": "Definición Un jugador roba material del torneo, incluyendo, pero no limitado a cartas o equipo de torneo.\n\nEjemplos\n\nA. Un jugador roba cartas del sideboard de su oponente.\n\nB. Un jugador roba un número de mesa.\n\nC. Un jugador se percata que tiene una carta de un oponente anterior, pero la esconde en lugar de avisarle a un oficial.\n\nFilosofía Los jugadores participan de un torneo y esperan que sus materiales sean protegidos. Esto no absuelve a los jugadores de la responsabilidad de cuidar sus posesiones, pero deberían poder esperar quedarse con el producto con el que comenzaron el torneo o se les dio en él. Otras instancias de robo que no involucran materiales del torneo son la responsabilidad del Organizador del torneo, aunque los jueces deberían ayudar como puedan.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "descalificación y expulsión permanente",
+      "conducta",
+      "antideportiva",
+      "robo",
+      "material",
+      "torneo",
+      "banquillo",
+      "7 cartas",
+      "cambio de mazo"
+    ],
+    "page": 66
+  },
+  {
+    "id": "inf-4-7-conducta-antideportiva-demorar-la-partida",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "4.7",
+    "title": "4.7. Conducta antideportiva — Demorar la partida",
+    "penalty": "Game Loss",
+    "content": "Definición Un jugador intencionalmente juega lento para obtener ventaja del límite de tiempo. Si el juego lento no es intencional, por favor referirse a Error de torneo — Juego lento.\n\nEjemplos\n\nA. Un jugador tiene todos sus tesoros pagados, ninguna opción disponible que afecte significativamente el juego y usa demasiado tiempo \"pensando\" qué hacer para que pase el tiempo.\n\nB. Un jugador jugando lento apela una Advertencia intentando ganar ventaja al tener más tiempo para tomar una decisión.\n\nC. Un jugador intencionalmente demora en mezclar sus mazos antes del tercer juego intentando que su oponente no pueda ganar en el tiempo restante.\n\nD. Un jugador perdiendo un juego baja su ritmo de juego intentando que se acabe el tiempo de ronda.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "game loss",
+      "conducta",
+      "antideportiva",
+      "demorar",
+      "partida",
+      "slow play",
+      "tiempo",
+      "reloj",
+      "stalling",
+      "oro",
+      "mana",
+      "recurso"
+    ],
+    "page": 67
+  },
+  {
+    "id": "inf-4-8-conducta-antideportiva-hacer-trampa",
+    "source": "infracciones",
+    "category": "sanciones",
+    "sectionNumber": "4.8",
+    "title": "4.8. Conducta antideportiva— Hacer trampa",
+    "penalty": "Descalificación",
+    "content": "Definición Una persona viola una regla definida por los documentos de torneo, miente a un oficial o nota una infracción cometida en su partida y no llama la atención sobre ella. Además, la ofensa debe cumplir las siguientes condiciones para ser considerada Hacer trampa:\n\n• El jugador debe estar intentando obtener una ventaja de su acción.\n\n• El jugador debe tener conocimiento de que está haciendo algo ilegal. Si no se cumplen todas estas condiciones, la ofensa no es Hacer trampa y es considerada con una infracción distinta. Hacer trampa aparecerá normalmente como un Error de juego o un Error de torneo, y debe ser investigado por el juez para determinar la intención y conocimiento.\n\nEjemplos A.Un jugador altera el resultado al brindárselo a un oficial sin que su oponente lo sepa.\n\nB. Un jugador miente a un oficial de torneo sobre lo que pasó en un juego para mejorar su posición.\n\nC. Un jugador permite que un oponente ponga una unidad en el descarte, aunque no fuera destruida correctamente.\n\nD. Un jugador nota que su oponente resolvió solo la mitad de un efecto disparado y aún resta una parte cuya resolución es de carácter obligatorio y decide no hacer notar el error.\n\nE. Un jugador espía las elecciones de otro jugador durante un draft.\n\nF. Un jugador se da cuenta de que robó una carta adicional y no lo corrige en ese momento. Siempre que un juez tenga dudas de si corresponde sancionar con una descalificación, podrá consultar con los miembros de la CDJ para evaluar cómo proceder.",
+    "keywords": [
+      "infracción",
+      "sanción",
+      "descalificación",
+      "conducta",
+      "antideportiva",
+      "hacer",
+      "trampa"
+    ],
+    "page": 67
+  }
+]
