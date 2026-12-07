@@ -25,10 +25,10 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  applicationName: "Lairen Companion",
+  applicationName: "Aprendiendo Lairenen",
   title: {
-    default: "Lairen Companion — Contador de Vidas y Reglas",
-    template: "%s · Lairen Companion",
+    default: "Aprendiendo Lairenen — Contador de Vidas y Reglas",
+    template: "%s · Aprendiendo Lairen",
   },
   description:
     "Compañero de mesa para Lairen: La Historia. Contador de vidas 1v1, reloj de ronda, dado D6 y consulta instantánea del manual, glosario, reglas de torneo y sanciones. Funciona offline.",
@@ -42,13 +42,13 @@ export const metadata: Metadata = {
     "glosario",
     "juegos de cartas",
   ],
-  authors: [{ name: "Lairen Companion" }],
-  creator: "Lairen Companion",
+  authors: [{ name: "Aprendiendo Lairen" }],
+  creator: "Aprendiendo Lairen",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "Lairen Companion",
+    title: "Aprendiendo Lairen",
   },
   formatDetection: {
     telephone: false,
@@ -56,14 +56,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "es_AR",
-    siteName: "Lairen Companion",
-    title: "Lairen Companion — Contador de Vidas y Reglas",
+    siteName: "Aprendiendo Lairen",
+    title: "Aprendiendo Lairen — Contador de Vidas y Reglas",
     description:
       "Contador de vidas 1v1, reloj de ronda y consulta instantánea de reglas para Lairen: La Historia. Pensado para jugar en mesa, incluso sin conexión.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lairen Companion — Contador de Vidas y Reglas",
+    title: "Aprendiendo Lairen — Contador de Vidas y Reglas",
     description:
       "Contador de vidas 1v1, reloj de ronda y consulta instantánea de reglas para Lairen: La Historia.",
   },
