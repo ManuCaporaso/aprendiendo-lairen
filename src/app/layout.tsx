@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Cinzel, Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
 import { BottomNav } from "@/components/layout/BottomNav";
+import { SplashScreen } from "@/components/layout/SplashScreen";
 import "./globals.css";
 
 const cinzel = Cinzel({
@@ -25,6 +26,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://aprendiendo-lairen.dev.ar"),
   applicationName: "Aprendiendo Lairen",
   title: {
     default: "Aprendiendo Lairen — Contador de Vidas y Reglas",
@@ -43,8 +45,8 @@ export const metadata: Metadata = {
     "glosario",
     "juegos de cartas",
   ],
-  authors: [{ name: "Aprendiendo Lairen" }],
-  creator: "Aprendiendo Lairen",
+  authors: [{ name: "Manuel Caporaso", url: "https://manuelcaporaso.online" }],
+  creator: "Caporaso DEV",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
@@ -57,6 +59,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "es_AR",
+    url: "https://aprendiendo-lairen.dev.ar",
     siteName: "Aprendiendo Lairen",
     title: "Aprendiendo Lairen — Contador de Vidas y Reglas",
     description:
@@ -92,6 +95,7 @@ export default function RootLayout({
       <body
         className={`${cinzel.variable} ${plusJakarta.variable} ${spaceGrotesk.variable} min-h-dvh bg-obsidian font-sans text-parchment antialiased`}
       >
+        <SplashScreen />
         {children}
         <BottomNav />
       </body>
