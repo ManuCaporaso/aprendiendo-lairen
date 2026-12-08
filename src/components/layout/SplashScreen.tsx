@@ -12,11 +12,11 @@ export function SplashScreen() {
       return;
     }
 
-    const fadeTimer = setTimeout(() => setFading(true), 1100);
+    const fadeTimer = setTimeout(() => setFading(true), 2200);
     const hideTimer = setTimeout(() => {
       setVisible(false);
       sessionStorage.setItem("lairen-splash-seen", "1");
-    }, 1500);
+    }, 2600);
 
     return () => {
       clearTimeout(fadeTimer);
@@ -28,7 +28,7 @@ export function SplashScreen() {
 
   return (
     <div
-      className={`fixed inset-0 z-50 flex flex-col items-center justify-between bg-[#0D0F14] px-6 py-12 transition-opacity duration-400 ${
+      className={`fixed inset-0 z-[100] flex flex-col items-center justify-between bg-[#0D0F14] px-6 pt-12 pb-16 transition-opacity duration-400 ${
         fading ? "pointer-events-none opacity-0" : "opacity-100"
       }`}
     >
@@ -37,7 +37,7 @@ export function SplashScreen() {
       {/* Logo central de Lairen */}
       <div className="flex flex-col items-center gap-4">
         <img
-          src="/icons/icon-512x512.png"
+          src="/icons/icon-512.png"
           alt="Aprendiendo Lairen"
           className="h-32 w-32 rounded-3xl shadow-2xl"
         />
@@ -46,7 +46,7 @@ export function SplashScreen() {
         </span>
       </div>
 
-      {/* Firma inferior con colores originales */}
+      {/* Firma inferior */}
       <div className="flex flex-col items-center gap-2">
         <span className="text-[8px] uppercase tracking-[0.4em] text-white/50">
           Developed by
@@ -54,7 +54,7 @@ export function SplashScreen() {
         <img
           src="/images/logo/logo-dev.png"
           alt="Caporaso DEV"
-          className="h-7 w-auto opacity-90"
+          className="h-7 w-auto opacity-95"
         />
       </div>
     </div>
