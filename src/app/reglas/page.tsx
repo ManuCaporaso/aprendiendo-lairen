@@ -25,6 +25,17 @@ const FREQUENT_QUERIES = [
   "Juego Lento",
 ];
 
+const ESSENTIAL_TITLES = [
+  "la pila",
+  "¿que implica tener prioridad de juego?",
+  "¿que es un mulligan?",
+  "armado de mazos",
+  "sorpresivo",
+  "supervivencia",
+  "despertar",
+  "juego lento",
+];
+
 const CHIP_CATEGORIES: Record<FilterChip, RuleCategory[] | null> = {
   todos: null,
   glosario: ["glosario"],
@@ -33,6 +44,16 @@ const CHIP_CATEGORIES: Record<FilterChip, RuleCategory[] | null> = {
   piramide: ["piramide"],
   torneos: ["reglas-torneo"],
   sanciones: ["sanciones"],
+};
+
+const CHIP_LABELS: Record<FilterChip, string> = {
+  todos: "Esenciales en mesa",
+  glosario: "Glosario (A–Z)",
+  "fases-turno": "Fases del turno",
+  "pila-prioridad": "Pila, prioridad y fundamentos",
+  piramide: "Pirámide de interacciones",
+  torneos: "Reglas de torneo",
+  sanciones: "Infracciones y sanciones",
 };
 
 interface SearchDoc extends RuleEntry {
@@ -78,23 +99,49 @@ export default function ReglasPage() {
 
   const results = useMemo(() => {
     const text = normalize(query);
-    let found: RuleEntry[];
+    const categories = CHIP_CATEGORIES[chip];
 
-    if (!text) {
-      found = ALL_ENTRIES.filter((entry) => entry.isFrequent);
-    } else {
-      found = fuse
+    // 1. Si hay texto de búsqueda, usamos Fuse y opcionalmente filtramos por chip
+    if (text) {
+      let found = fuse
         .search(text, { limit: 80 })
         .sort((a, b) => (a.score ?? 1) - (b.score ?? 1))
         .map((hit) => hit.item);
+
+      if (categories) {
+        found = found.filter((entry) => categories.includes(entry.category));
+      }
+      return found;
     }
 
-    const categories = CHIP_CATEGORIES[chip];
+    // 2. Si no hay búsqueda pero hay un chip seleccionado, mostramos toda esa categoría ordenada
     if (categories) {
-      found = found.filter((entry) => categories.includes(entry.category));
+      const filtered = ALL_ENTRIES.filter((entry) =>
+        categories.includes(entry.category)
+      );
+
+      if (chip === "glosario") {
+        return [...filtered].sort((a, b) =>
+          a.title.localeCompare(b.title, "es", { sensitivity: "base" })
+        );
+      }
+
+      return filtered;
     }
-    return found;
+
+    // 3. Vista inicial (sin búsqueda ni filtro): Top 8 esenciales en orden curado
+    const essentials = ESSENTIAL_TITLES.map((target) =>
+      ALL_ENTRIES.find((entry) => normalize(entry.title).startsWith(target))
+    ).filter((entry): entry is RuleEntry => Boolean(entry));
+
+    return essentials.length > 0
+      ? essentials
+      : ALL_ENTRIES.filter((entry) => entry.isFrequent).slice(0, 8);
   }, [query, chip, fuse]);
+
+  const sectionTitle = query
+    ? "Resultados"
+    : CHIP_LABELS[chip];
 
   return (
     <main className="min-h-dvh bg-obsidian pb-[calc(64px+var(--safe-bottom))]">
@@ -128,16 +175,19 @@ export default function ReglasPage() {
 
         <div className="mb-3 flex items-center justify-between gap-2">
           <h2 className="font-display text-sm font-bold text-parchment">
-            {query ? "Resultados" : "Lo más consultado"}
+            {sectionTitle}
           </h2>
-          <span className="text-xs text-muted">{results.length} reglas</span>
+          <span className="text-xs text-muted">
+            {results.length} {results.length === 1 ? "regla" : "reglas"}
+          </span>
         </div>
 
         {results.length === 0 ? (
           <div className="surface-card rounded-xl px-5 py-10 text-center">
             <p className="text-sm text-muted">
-              No encontramos reglas para <strong className="text-parchment">“{query}”</strong>.
-              Probá con otra palabra o quitá los acentos.
+              No encontramos reglas para{" "}
+              <strong className="text-parchment">“{query}”</strong>. Probá con
+              otra palabra o quitá los acentos.
             </p>
           </div>
         ) : (
