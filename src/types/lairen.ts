@@ -54,6 +54,15 @@ export interface PlayerTheme {
   name: string;
   from: string;
   to: string;
+  /** Imagen opcional en public/images/themes/ (se usa el color si no existe). */
+  image?: string;
+}
+
+/** Ráfaga de cambios de vida: se acumula y se consolida en un solo log. */
+export interface LifeBurst {
+  id: number;
+  delta: number;
+  fading: boolean;
 }
 
 export interface PlayerConfig {
@@ -71,12 +80,48 @@ export interface GameState {
 }
 
 export const PLAYER_THEMES: PlayerTheme[] = [
-  { id: "zafiro", name: "Azul Zafiro", from: "#1B365D", to: "#2B547E" },
-  { id: "arcano", name: "Púrpura Arcano", from: "#3B2667", to: "#5B3A9E" },
-  { id: "carmesi", name: "Carmesí Sangre", from: "#5C1922", to: "#8B2635" },
-  { id: "bosque", name: "Verde Bosque", from: "#1A4331", to: "#276348" },
-  { id: "realeza", name: "Dorado Realeza", from: "#6B4F1D", to: "#9A7328" },
-  { id: "averno", name: "Negro Averno", from: "#14161D", to: "#242834" },
+  {
+    id: "zafiro",
+    name: "Azul Zafiro",
+    from: "#1B365D",
+    to: "#2B547E",
+    image: "/images/themes/zafiro.webp",
+  },
+  {
+    id: "arcano",
+    name: "Púrpura Arcano",
+    from: "#3B2667",
+    to: "#5B3A9E",
+    image: "/images/themes/arcano.webp",
+  },
+  {
+    id: "carmesi",
+    name: "Carmesí Sangre",
+    from: "#5C1922",
+    to: "#8B2635",
+    image: "/images/themes/carmesi.webp",
+  },
+  {
+    id: "bosque",
+    name: "Verde Bosque",
+    from: "#1A4331",
+    to: "#276348",
+    image: "/images/themes/bosque.webp",
+  },
+  {
+    id: "realeza",
+    name: "Dorado Realeza",
+    from: "#6B4F1D",
+    to: "#9A7328",
+    image: "/images/themes/realeza.webp",
+  },
+  {
+    id: "averno",
+    name: "Negro Averno",
+    from: "#14161D",
+    to: "#242834",
+    image: "/images/themes/averno.webp",
+  },
 ];
 
 export const DEFAULT_PLAYERS: Record<PlayerId, PlayerConfig> = {

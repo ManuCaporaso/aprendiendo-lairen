@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { CenterControls } from "@/components/life-counter/CenterControls";
 import { DiceModal } from "@/components/life-counter/DiceModal";
 import { HistoryModal } from "@/components/life-counter/HistoryModal";
@@ -13,11 +13,20 @@ import { useWakeLock } from "@/hooks/useWakeLock";
 import {
   DEFAULT_PLAYERS,
   type GameState,
+  type LifeBurst,
   type PlayerId,
   type PlayerThemeId,
 } from "@/types/lairen";
 
 type ActiveModal = "timer" | "dice" | "history" | "reset" | null;
+
+/** Ventana de inactividad para acumular una ráfaga de vidas. */
+const LIFE_BURST_WINDOW_MS = 1200;
+/** Duración del fade-out una vez cerrada la ráfaga. */
+const LIFE_BURST_FADE_MS = 300;
+
+type BurstMap = Record<PlayerId, LifeBurst | null>;
+type BurstTimers = Record<PlayerId, { commit: number | null; fade: number | null }>;
 
 const INITIAL_GAME: GameState = {
   players: DEFAULT_PLAYERS,
@@ -33,56 +42,134 @@ const newLogId = () =>
 
 export default function Home() {
   const [game, setGame] = useLocalStorage<GameState>("lairen:game", INITIAL_GAME);
+  const [bursts, setBursts] = useState<BurstMap>({ player1: null, player2: null });
   const timer = useRoundTimer();
   const wakeLock = useWakeLock(true);
   const [modal, setModal] = useState<ActiveModal>(null);
 
+  // Espejos síncronos: permiten acumular ráfagas rápidas sin perder toques
+  // entre renders (React puede agrupar varios eventos seguidos).
+  const gameRef = useRef(game);
+  const burstsRef = useRef<BurstMap>(bursts);
+  const burstSeq = useRef(0);
+  const burstTimers = useRef<BurstTimers>({
+    player1: { commit: null, fade: null },
+    player2: { commit: null, fade: null },
+  });
+
+  useEffect(() => {
+    gameRef.current = game;
+  }, [game]);
+
+  useEffect(
+    () => () => {
+      for (const player of ["player1", "player2"] as const) {
+        const timers = burstTimers.current[player];
+        if (timers.commit !== null) window.clearTimeout(timers.commit);
+        if (timers.fade !== null) window.clearTimeout(timers.fade);
+      }
+    },
+    []
+  );
+
+  const commitGame = (next: GameState) => {
+    gameRef.current = next;
+    setGame(next);
+  };
+
+  const setBurst = (player: PlayerId, burst: LifeBurst | null) => {
+    burstsRef.current = { ...burstsRef.current, [player]: burst };
+    setBursts(burstsRef.current);
+  };
+
+  const clearBurstTimers = (player: PlayerId) => {
+    const timers = burstTimers.current[player];
+    if (timers.commit !== null) window.clearTimeout(timers.commit);
+    if (timers.fade !== null) window.clearTimeout(timers.fade);
+    timers.commit = null;
+    timers.fade = null;
+  };
+
   const changeLife = (player: PlayerId, delta: number) => {
-    setGame((prev) => {
-      const config = prev.players[player];
-      const nextLife = Math.max(0, config.life + delta);
-      const applied = nextLife - config.life;
-      if (applied === 0) return prev;
-      return {
-        ...prev,
-        players: {
-          ...prev.players,
-          [player]: { ...config, life: nextLife },
-        },
-        logs: [
-          {
-            id: newLogId(),
-            timestamp: Date.now(),
-            player,
-            delta: applied,
-            newTotal: nextLife,
-          },
-          ...prev.logs,
-        ].slice(0, 60),
-      };
+    const currentLife = gameRef.current.players[player].life;
+    const nextLife = Math.max(0, currentLife + delta);
+    const applied = nextLife - currentLife;
+    if (applied === 0) return;
+
+    // La vida se actualiza al instante; el log se consolida al cerrar la ráfaga.
+    commitGame({
+      ...gameRef.current,
+      players: {
+        ...gameRef.current.players,
+        [player]: { ...gameRef.current.players[player], life: nextLife },
+      },
     });
+
+    const previous = burstsRef.current[player];
+    const burst: LifeBurst = {
+      id: ++burstSeq.current,
+      delta: (previous && !previous.fading ? previous.delta : 0) + applied,
+      fading: false,
+    };
+    setBurst(player, burst);
+
+    // Cada toque reinicia la ventana de inactividad.
+    clearBurstTimers(player);
+    const timers = burstTimers.current[player];
+    timers.commit = window.setTimeout(() => {
+      timers.commit = null;
+      const finished = burstsRef.current[player];
+      if (!finished) return;
+
+      if (finished.delta !== 0) {
+        commitGame({
+          ...gameRef.current,
+          logs: [
+            {
+              id: newLogId(),
+              timestamp: Date.now(),
+              player,
+              delta: finished.delta,
+              newTotal: gameRef.current.players[player].life,
+            },
+            ...gameRef.current.logs,
+          ].slice(0, 60),
+        });
+      }
+
+      setBurst(player, { ...finished, fading: true });
+      timers.fade = window.setTimeout(() => {
+        timers.fade = null;
+        setBurst(player, null);
+      }, LIFE_BURST_FADE_MS);
+    }, LIFE_BURST_WINDOW_MS);
   };
 
   const changeTheme = (player: PlayerId, theme: PlayerThemeId) => {
-    setGame((prev) => ({
-      ...prev,
+    commitGame({
+      ...gameRef.current,
       players: {
-        ...prev.players,
-        [player]: { ...prev.players[player], theme },
+        ...gameRef.current.players,
+        [player]: { ...gameRef.current.players[player], theme },
       },
-    }));
+    });
   };
 
   const resetGame = () => {
-    setGame((prev) => ({
-      ...prev,
+    for (const player of ["player1", "player2"] as const) {
+      clearBurstTimers(player);
+      setBurst(player, null);
+    }
+    commitGame({
+      ...gameRef.current,
       players: {
-        player1: { ...prev.players.player1, life: 20 },
-        player2: { ...prev.players.player2, life: 20 },
+        ...gameRef.current.players,
+        player1: { ...gameRef.current.players.player1, life: 20 },
+        player2: { ...gameRef.current.players.player2, life: 20 },
       },
       turn: 1,
       logs: [],
-    }));
+    });
     timer.reset();
     setModal(null);
   };
@@ -95,6 +182,7 @@ export default function Home() {
           name={game.players.player2.name}
           life={game.players.player2.life}
           theme={game.players.player2.theme}
+          burst={bursts.player2}
           rotated
           active={game.turn === 2}
           onLifeChange={(delta) => changeLife("player2", delta)}
@@ -121,6 +209,7 @@ export default function Home() {
           name={game.players.player1.name}
           life={game.players.player1.life}
           theme={game.players.player1.theme}
+          burst={bursts.player1}
           active={game.turn === 1}
           onLifeChange={(delta) => changeLife("player1", delta)}
           onThemeChange={(theme) => changeTheme("player1", theme)}

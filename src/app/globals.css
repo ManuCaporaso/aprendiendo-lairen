@@ -131,27 +131,23 @@ a {
   }
 }
 
-@keyframes life-delta-float {
+/* El indicador se queda quieto mientras acumula: solo "late" en cada toque.
+   El fade-out lo controla React con transition-opacity al cerrar la ráfaga. */
+@keyframes life-delta-pop {
   0% {
-    opacity: 0;
-    transform: translateY(10px) scale(0.8);
+    transform: scale(0.82);
   }
-  20% {
-    opacity: 1;
-    transform: translateY(0) scale(1.1);
-  }
-  75% {
-    opacity: 1;
+  55% {
+    transform: scale(1.14);
   }
   100% {
-    opacity: 0;
-    transform: translateY(-55px) scale(1);
+    transform: scale(1);
   }
 }
 
 .life-delta-float {
-  animation: life-delta-float 1.5s ease-out forwards;
-  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.65);
+  animation: life-delta-pop 240ms ease-out;
+  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.75), 0 0 8px rgba(0, 0, 0, 0.4);
 }
 
 @media (prefers-reduced-motion: reduce) {

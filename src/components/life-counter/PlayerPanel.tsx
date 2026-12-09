@@ -4,14 +4,14 @@ import { Palette } from "@phosphor-icons/react/dist/ssr";
 import { GiCrackedShield } from "react-icons/gi";
 import { useEffect, useRef, useState, type PointerEvent } from "react";
 import { ColorPicker } from "./ColorPicker";
-import type { PlayerId, PlayerThemeId } from "@/types/lairen";
-import { PLAYER_THEMES } from "@/types/lairen";
+import { PLAYER_THEMES, type LifeBurst, type PlayerId, type PlayerThemeId } from "@/types/lairen";
 
 interface PlayerPanelProps {
   playerId: PlayerId;
   name: string;
   life: number;
   theme: PlayerThemeId;
+  burst: LifeBurst | null;
   rotated?: boolean;
   active?: boolean;
   onLifeChange: (delta: number) => void;
@@ -31,30 +31,34 @@ export function PlayerPanel({
   name,
   life,
   theme,
+  burst,
   rotated = false,
   active = false,
   onLifeChange,
   onThemeChange,
 }: PlayerPanelProps) {
   const pressRef = useRef<PressState | null>(null);
-  const floatSeq = useRef(0);
-  const [float, setFloat] = useState<{ id: number; delta: number } | null>(null);
   const [themeOpen, setThemeOpen] = useState(false);
+  const [imageOk, setImageOk] = useState(false);
 
   const themeDef =
     PLAYER_THEMES.find((t) => t.id === theme) ?? PLAYER_THEMES[0];
 
-  const applyDelta = (delta: number) => {
-    onLifeChange(delta);
-    floatSeq.current += 1;
-    setFloat({ id: floatSeq.current, delta });
-  };
-
+  // La imagen es opcional: si no existe o falla, queda el gradiente del tema.
   useEffect(() => {
-    if (!float) return;
-    const id = window.setTimeout(() => setFloat(null), 1500);
-    return () => window.clearTimeout(id);
-  }, [float]);
+    setImageOk(false);
+    if (!themeDef.image) return;
+    const probe = new window.Image();
+    probe.onload = () => setImageOk(true);
+    probe.onerror = () => setImageOk(false);
+    probe.src = themeDef.image;
+    return () => {
+      probe.onload = null;
+      probe.onerror = null;
+    };
+  }, [themeDef.image]);
+
+  const applyDelta = (delta: number) => onLifeChange(delta);
 
   const startPress = (event: PointerEvent<HTMLButtonElement>, side: Side) => {
     if (event.pointerType === "mouse" && event.button !== 0) return;
@@ -97,6 +101,21 @@ export function PlayerPanel({
       aria-label={`Panel de ${name}`}
       data-player={playerId}
     >
+      {/* Fondo opcional del tema + veladura para mantener el contraste. */}
+      {themeDef.image && imageOk && (
+        <>
+          <div
+            className="pointer-events-none absolute inset-0 bg-cover bg-center"
+            style={{ backgroundImage: `url("${themeDef.image}")` }}
+            aria-hidden
+          />
+          <div
+            className="pointer-events-none absolute inset-0 bg-gradient-to-b from-black/25 via-black/45 to-black/55"
+            aria-hidden
+          />
+        </>
+      )}
+
       {/* Zonas táctiles: izquierda resta, derecha suma */}
       <div className="absolute inset-0 flex">
         <button
@@ -162,21 +181,26 @@ export function PlayerPanel({
         <Palette weight="duotone" size={24} />
       </button>
 
-      {/* Feedback del delta */}
-      {float && (
+      {/* Acumulado de la ráfaga. Vive dentro del panel rotado, así el rival lo lee derecho. */}
+      {burst && (
         <span
-          key={float.id}
-          className={`life-delta-float pointer-events-none absolute top-1/2 z-20 font-counter text-4xl font-bold ${
-            float.delta > 0 ? "text-emerald-300" : "text-red-300"
-          }`}
-          style={float.delta > 0 ? { right: "18%" } : { left: "18%" }}
+          key={burst.id}
+          className={`life-delta-float pointer-events-none absolute top-1/2 z-20 font-counter text-4xl font-bold transition-opacity duration-300 ${
+            burst.fading ? "opacity-0" : "opacity-100"
+          } ${burst.delta >= 0 ? "text-emerald-300" : "text-red-300"}`}
+          style={burst.delta >= 0 ? { right: "18%" } : { left: "18%" }}
+          aria-hidden
         >
-          {float.delta > 0 ? `+${float.delta}` : float.delta}
+          {burst.delta > 0 ? `+${burst.delta}` : burst.delta}
         </span>
       )}
 
       {themeOpen && (
-        <div className={`absolute inset-0 z-30 ${rotated ? "rotate-180" : ""}`}>
+        /* El panel ya tiene rotate-180 cuando es el rival: NO contra-rotar.
+           Así el selector hereda ese giro y se lee derecho desde arriba
+           (0deg en el panel de VOS). Los botones siguen recibiendo toques
+           normalmente porque CSS transform no altera el hit-testing. */
+        <div className="absolute inset-0 z-30">
           <ColorPicker
             current={theme}
             onSelect={(next) => {

@@ -40,9 +40,12 @@ export function ColorPicker({ current, onSelect, onClose }: ColorPickerProps) {
                 }`}
               >
                 <span
-                  className="size-6 shrink-0 rounded-md border border-white/15"
+                  className="size-6 shrink-0 rounded-md border border-white/15 bg-cover bg-center"
                   style={{
-                    backgroundImage: `linear-gradient(140deg, ${theme.from}, ${theme.to})`,
+                    // Si la imagen no existe, queda visible el gradiente base.
+                    backgroundImage: theme.image
+                      ? `linear-gradient(140deg, rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url("${theme.image}"), linear-gradient(140deg, ${theme.from}, ${theme.to})`
+                      : `linear-gradient(140deg, ${theme.from}, ${theme.to})`,
                   }}
                 />
                 <span className="leading-tight">{theme.name}</span>
