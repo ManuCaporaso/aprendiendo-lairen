@@ -1,6 +1,7 @@
 "use client";
 
 import { GiGavel } from "react-icons/gi";
+import { RichCardText } from "@/components/cards/RichCardText";
 import {
   expansionLabel,
   formatCardType,
@@ -66,9 +67,7 @@ export function CardCard({ card }: CardCardProps) {
       </header>
 
       {card.texto ? (
-        <p className="mt-3 whitespace-pre-line text-[13px] leading-relaxed text-parchment/85">
-          {card.texto}
-        </p>
+        <RichCardText text={card.texto} />
       ) : (
         <p className="mt-3 text-[13px] italic text-muted/70">
           Sin texto de habilidad.

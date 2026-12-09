@@ -10,12 +10,15 @@ import cardsData from "@/data/cartas.json";
 import {
   ALL_EXPANSIONS,
   ALL_RARITIES,
+  ALL_SUBTIPOS,
   ALL_TYPES,
   EXPANSION_OPTIONS,
   RARITY_OPTIONS,
   TYPE_OPTIONS,
+  collectSubtipos,
   expansionLabel,
   rarityStyle,
+  titleCase,
   typeLabel,
 } from "@/lib/cards";
 import { normalizeSearchText } from "@/lib/search";
@@ -24,6 +27,8 @@ import type { CardEntry } from "@/types/lairen";
 const ALL_CARDS = cardsData as CardEntry[];
 const PAGE_SIZE = 30;
 const RULING_COUNT = ALL_CARDS.filter((card) => card.aclaraciones !== null).length;
+const SUBTIPO_OPTIONS = collectSubtipos(ALL_CARDS);
+const NEUTRAL_COUNT = ALL_CARDS.filter((card) => card.subtipos.length === 0).length;
 
 interface CardSearchDoc extends CardEntry {
   normalizedNombre: string;
@@ -47,8 +52,36 @@ export default function CartasPage() {
   const [expansion, setExpansion] = useState<string>(ALL_EXPANSIONS);
   const [tipo, setTipo] = useState<string>(ALL_TYPES);
   const [rareza, setRareza] = useState<string>(ALL_RARITIES);
+  const [subtipo1, setSubtipo1] = useState<string>(ALL_SUBTIPOS);
+  const [subtipo2, setSubtipo2] = useState<string>(ALL_SUBTIPOS);
+  const [includeNeutral, setIncludeNeutral] = useState(false);
   const [onlyRulings, setOnlyRulings] = useState(false);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+
+  // Unión OR: hasta dos subtipos. Duplicados se descartan para no contar dos veces.
+  const selectedSubtipos = useMemo(
+    () => [
+      ...new Set(
+        [subtipo1, subtipo2].filter((value) => value !== ALL_SUBTIPOS)
+      ),
+    ],
+    [subtipo1, subtipo2]
+  );
+
+  const changeSubtipo = (slot: 1 | 2, value: string) => {
+    if (value !== ALL_SUBTIPOS) {
+      if (slot === 1 && value === subtipo2) setSubtipo2(ALL_SUBTIPOS);
+      if (slot === 2 && value === subtipo1) setSubtipo1(ALL_SUBTIPOS);
+    }
+    if (slot === 1) setSubtipo1(value);
+    else setSubtipo2(value);
+
+    const stillSelected =
+      slot === 1
+        ? value !== ALL_SUBTIPOS || subtipo2 !== ALL_SUBTIPOS
+        : subtipo1 !== ALL_SUBTIPOS || value !== ALL_SUBTIPOS;
+    if (!stillSelected) setIncludeNeutral(false);
+  };
 
   const fuse = useMemo(
     () =>
@@ -75,24 +108,43 @@ export default function CartasPage() {
           a.nombre.localeCompare(b.nombre, "es", { sensitivity: "base" })
         );
 
-    return matches.filter(
-      (card) =>
+    return matches.filter((card) => {
+      const matchesSubtipos =
+        selectedSubtipos.length === 0 ||
+        (includeNeutral && card.subtipos.length === 0) ||
+        card.subtipos.some((subtipo) => selectedSubtipos.includes(subtipo));
+
+      return (
+        matchesSubtipos &&
         (expansion === ALL_EXPANSIONS || card.expansion === expansion) &&
         (tipo === ALL_TYPES || card.tipo === tipo) &&
         (rareza === ALL_RARITIES || card.rareza === rareza) &&
         (!onlyRulings || card.aclaraciones !== null)
-    );
-  }, [query, expansion, tipo, rareza, onlyRulings, fuse]);
+      );
+    });
+  }, [
+    query,
+    expansion,
+    tipo,
+    rareza,
+    selectedSubtipos,
+    includeNeutral,
+    onlyRulings,
+    fuse,
+  ]);
 
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
-  }, [query, expansion, tipo, rareza, onlyRulings]);
+  }, [query, expansion, tipo, rareza, subtipo1, subtipo2, includeNeutral, onlyRulings]);
 
   const resetFilters = useCallback(() => {
     setQuery("");
     setExpansion(ALL_EXPANSIONS);
     setTipo(ALL_TYPES);
     setRareza(ALL_RARITIES);
+    setSubtipo1(ALL_SUBTIPOS);
+    setSubtipo2(ALL_SUBTIPOS);
+    setIncludeNeutral(false);
     setOnlyRulings(false);
   }, []);
 
@@ -101,6 +153,8 @@ export default function CartasPage() {
     expansion !== ALL_EXPANSIONS ||
     tipo !== ALL_TYPES ||
     rareza !== ALL_RARITIES ||
+    selectedSubtipos.length > 0 ||
+    includeNeutral ||
     onlyRulings;
 
   return (
@@ -215,19 +269,82 @@ export default function CartasPage() {
             </select>
           </div>
 
-          <button
-            type="button"
-            onClick={() => setOnlyRulings((value) => !value)}
-            aria-pressed={onlyRulings}
-            className={`mt-2 inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[11px] font-semibold transition-colors ${
-              onlyRulings
-                ? "border-gold bg-gold/15 text-gold-bright"
-                : "border-gold-border bg-surface text-muted hover:text-parchment"
-            }`}
-          >
-            <GiGavel size={14} aria-hidden />
-            Con aclaración oficial ({RULING_COUNT})
-          </button>
+          <div className="mt-2 grid grid-cols-2 gap-2">
+            <label className="sr-only" htmlFor="filter-subtipo-1">
+              Subtipo 1
+            </label>
+            <select
+              id="filter-subtipo-1"
+              value={subtipo1}
+              onChange={(event) => changeSubtipo(1, event.target.value)}
+              aria-label="Filtrar por subtipo 1"
+              className={`min-w-0 rounded-lg border bg-surface px-2 py-2 text-[11px] font-semibold outline-none transition-colors focus:border-gold ${
+                subtipo1 === ALL_SUBTIPOS
+                  ? "border-gold-border text-muted"
+                  : "border-gold text-gold-bright"
+              }`}
+            >
+              <option value={ALL_SUBTIPOS}>Subtipo 1: todos</option>
+              {SUBTIPO_OPTIONS.map((value) => (
+                <option key={value} value={value}>
+                  {titleCase(value)}
+                </option>
+              ))}
+            </select>
+
+            <label className="sr-only" htmlFor="filter-subtipo-2">
+              Subtipo 2
+            </label>
+            <select
+              id="filter-subtipo-2"
+              value={subtipo2}
+              onChange={(event) => changeSubtipo(2, event.target.value)}
+              aria-label="Filtrar por subtipo 2"
+              className={`min-w-0 rounded-lg border bg-surface px-2 py-2 text-[11px] font-semibold outline-none transition-colors focus:border-gold ${
+                subtipo2 === ALL_SUBTIPOS
+                  ? "border-gold-border text-muted"
+                  : "border-gold text-gold-bright"
+              }`}
+            >
+              <option value={ALL_SUBTIPOS}>Subtipo 2: todos</option>
+              {SUBTIPO_OPTIONS.map((value) => (
+                <option key={value} value={value}>
+                  {titleCase(value)}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div className="mt-2 flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={() => setOnlyRulings((value) => !value)}
+              aria-pressed={onlyRulings}
+              className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[11px] font-semibold transition-colors ${
+                onlyRulings
+                  ? "border-gold bg-gold/15 text-gold-bright"
+                  : "border-gold-border bg-surface text-muted hover:text-parchment"
+              }`}
+            >
+              <GiGavel size={14} aria-hidden />
+              Con aclaración oficial ({RULING_COUNT})
+            </button>
+
+            {selectedSubtipos.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setIncludeNeutral((value) => !value)}
+                aria-pressed={includeNeutral}
+                className={`rounded-full border px-3 py-1.5 text-[11px] font-semibold transition-colors ${
+                  includeNeutral
+                    ? "border-gold bg-gold/15 text-gold-bright"
+                    : "border-gold-border bg-surface text-muted hover:text-parchment"
+                }`}
+              >
+                Incluir cartas sin subtipo ({NEUTRAL_COUNT})
+              </button>
+            )}
+          </div>
         </div>
       </header>
 
@@ -242,6 +359,13 @@ export default function CartasPage() {
               : `${Math.min(visibleCount, results.length)} de ${results.length} cartas`}
           </span>
         </div>
+
+        {results.length > 0 && (
+          <p className="mb-3 text-[11px] leading-relaxed text-muted/70">
+            Tocá las palabras en dorado subrayado para leer su definición del
+            glosario oficial.
+          </p>
+        )}
 
         {results.length === 0 ? (
           <div className="surface-card rounded-xl px-5 py-10 text-center">

@@ -3,6 +3,21 @@ import type { CardEntry } from "@/types/lairen";
 export const ALL_EXPANSIONS = "TODAS";
 export const ALL_TYPES = "TODOS";
 export const ALL_RARITIES = "TODAS";
+export const ALL_SUBTIPOS = "TODOS";
+
+/** Lista única de subtipos presentes en el catálogo, ordenada A–Z. */
+export function collectSubtipos(cards: CardEntry[]): string[] {
+  const values = new Set<string>();
+  for (const card of cards) {
+    for (const subtipo of card.subtipos) {
+      const value = subtipo.trim();
+      if (value) values.add(value);
+    }
+  }
+  return [...values].sort((a, b) =>
+    a.localeCompare(b, "es", { sensitivity: "base" })
+  );
+}
 
 export const EXPANSION_OPTIONS = [
   "BOSQUE VIEJO",
