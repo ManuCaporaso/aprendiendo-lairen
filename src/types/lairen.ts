@@ -135,3 +135,20 @@ export interface RuleDataset {
   sourceFile: string;
   entries: RuleEntry[];
 }
+
+/** Carta del catálogo oficial, normalizada por scripts/build-cards.mjs. */
+export interface CardEntry {
+  id: string;
+  nombre: string;
+  coste: number | null;
+  texto: string | null;
+  expansion: string | null;
+  rareza: string | null;
+  tipo: string | null;
+  supertipo: string | null;
+  subtipos: string[];
+  aclaraciones: string | null;
+  /** Solo las cartas de tipo UNIDAD tienen stats (el resto queda en null). */
+  fuerza: number | null;
+  resistencia: number | null;
+}

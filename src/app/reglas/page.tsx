@@ -10,6 +10,7 @@ import {
 } from "@/components/rules/SearchHeader";
 import manualData from "@/data/manual-juego.json";
 import torneoData from "@/data/reglas-torneo.json";
+import { normalizeSearchText } from "@/lib/search";
 import type { RuleCategory, RuleEntry } from "@/types/lairen";
 
 const ALL_ENTRIES = [...manualData, ...torneoData] as unknown as RuleEntry[];
@@ -62,19 +63,11 @@ interface SearchDoc extends RuleEntry {
   normalizedContent: string;
 }
 
-function normalize(value: string): string {
-  return value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .trim();
-}
-
 const SEARCH_DOCS: SearchDoc[] = ALL_ENTRIES.map((entry) => ({
   ...entry,
-  normalizedTitle: normalize(entry.title),
-  normalizedKeywords: normalize(entry.keywords.join(" ")),
-  normalizedContent: normalize(entry.content),
+  normalizedTitle: normalizeSearchText(entry.title),
+  normalizedKeywords: normalizeSearchText(entry.keywords.join(" ")),
+  normalizedContent: normalizeSearchText(entry.content),
 }));
 
 export default function ReglasPage() {
@@ -98,7 +91,7 @@ export default function ReglasPage() {
   );
 
   const results = useMemo(() => {
-    const text = normalize(query);
+    const text = normalizeSearchText(query);
     const categories = CHIP_CATEGORIES[chip];
 
     // 1. Si hay texto de búsqueda, usamos Fuse y opcionalmente filtramos por chip
@@ -131,7 +124,9 @@ export default function ReglasPage() {
 
     // 3. Vista inicial (sin búsqueda ni filtro): Top 8 esenciales en orden curado
     const essentials = ESSENTIAL_TITLES.map((target) =>
-      ALL_ENTRIES.find((entry) => normalize(entry.title).startsWith(target))
+      ALL_ENTRIES.find((entry) =>
+        normalizeSearchText(entry.title).startsWith(target)
+      )
     ).filter((entry): entry is RuleEntry => Boolean(entry));
 
     return essentials.length > 0

@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "parse:pdfs": "tsx scripts/parse-pdfs.ts",
     "validate:data": "tsx scripts/validate-data.ts",
-    "data:pipeline": "npm run parse:pdfs && npm run validate:data"
+    "cards:pipeline": "node scripts/build-cards.mjs",
+    "data:pipeline": "npm run parse:pdfs && npm run validate:data && npm run cards:pipeline"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",
@@ -32,6 +33,7 @@
     "eslint": "^9",
     "eslint-config-next": "15.5.29",
     "pdf-parse": "^2.4.5",
+    "read-excel-file": "^9.3.25",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5"

@@ -18,6 +18,16 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## Catálogo de cartas
+
+El catálogo de `/cartas` se genera desde `data-source/ListadoDeCartas.xlsx` (hoja `Datos`):
+
+```bash
+npm run cards:pipeline
+```
+
+Eso reescribe `src/data/cartas.json` (612 cartas, ids únicos, stats solo en unidades). El JSON se importa en build-time y viaja dentro del chunk precacheado de la ruta, así que la búsqueda funciona sin conexión.
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More

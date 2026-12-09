@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s · Aprendiendo Lairen",
   },
   description:
-    "Compañero de mesa para Lairen: La Historia. Contador de vidas 1v1, reloj de ronda, dado D6 y consulta instantánea del manual, glosario, reglas de torneo y sanciones. Funciona offline.",
+    "Compañero de mesa para Lairen: La Historia. Contador de vidas 1v1, reloj de ronda, dado D6, catálogo de cartas y consulta instantánea del manual, glosario, reglas de torneo y sanciones. Funciona offline.",
   keywords: [
     "Lairen",
     "Aprendiendo Lairen",

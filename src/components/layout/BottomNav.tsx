@@ -1,6 +1,11 @@
 "use client";
 
-import { GiGreatPyramid, GiHeartBeats, GiSpellBook } from "react-icons/gi";
+import {
+  GiGreatPyramid,
+  GiHeartBeats,
+  GiSpellBook,
+  GiStack,
+} from "react-icons/gi";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { ComponentType } from "react";
@@ -13,6 +18,7 @@ interface NavItem {
 
 const NAV_ITEMS: NavItem[] = [
   { href: "/", label: "Vidas", Icon: GiHeartBeats },
+  { href: "/cartas", label: "Cartas", Icon: GiStack },
   { href: "/reglas", label: "Reglas", Icon: GiSpellBook },
   { href: "/herramientas", label: "Referencia", Icon: GiGreatPyramid },
 ];
