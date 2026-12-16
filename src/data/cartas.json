@@ -9882,5 +9882,1939 @@
     "aclaraciones": null,
     "fuerza": null,
     "resistencia": null
+  },
+  {
+    "id": "daga-marina",
+    "nombre": "DAGA MARINA",
+    "coste": 1,
+    "texto": "Destreza.\n1 y Destruina Pon la carta de acción\nobjetivo de coste igual o menor que la\nfuerza de esta unidad, de tu Descarte\nen el tope.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 0,
+    "resistencia": 1
+  },
+  {
+    "id": "tormento-de-los-mares",
+    "nombre": "TORMENTO DE LOS MARES",
+    "coste": 1,
+    "texto": "Temible.\nAparición en juego:\nRoba una carta, luego descarta una carta.\nEn Profundidad: Gana +2/+2 y Evasión.",
+    "expansion": "RESURGIR",
+    "rareza": "DIAMANTE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO",
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 2
+  },
+  {
+    "id": "explorador-coral",
+    "nombre": "EXPLORADOR CORAL",
+    "coste": 1,
+    "texto": "Curar.\n(El controlador gana vidas igual al\ndaño que haga la unidad).\nEvasión.\n(Solo puede ser bloqueada por unidades\ncon Evasión o Vigía).\nSiempre que ataque, Predicción 1.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 1
+  },
+  {
+    "id": "voluntaria-de-sacrificio",
+    "nombre": "VOLUNTARIA DE SACRIFICIO",
+    "coste": 1,
+    "texto": "Sorpresivo.\nDerrotado:\nHasta el final de tu próximo turno, la\nprimera orden de acción que juegues\nes Ininterrumpible.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 1
+  },
+  {
+    "id": "sabio-del-control",
+    "nombre": "SABIO DEL CONTROL",
+    "coste": 2,
+    "texto": "Atracción. Curar.Mientras un oponente controle un\nmonstruo, la primera orden de acción que\njuegues en tu turno cuesta 1 menos. Él\ncoste no puede ser menor que 1.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 4
+  },
+  {
+    "id": "controladora-de-alimanas",
+    "nombre": "CONTROLADORA DE ALIMAÑAS",
+    "coste": 2,
+    "texto": "Destreza.\n(Siempre que juegues una orden de acción, gana un\ncontador+1+1).\nAparición en juego:\nHipnotiza la unidad rival objetivo.\nNo puede atacar ni bloquear hasta tu próximo turno y\ngana un contador de Hipnosis. Cuando gane el tercero,\ntoma el control de esa unidad si no es un Tritón).",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 1
+  },
+  {
+    "id": "invocadora-coral",
+    "nombre": "INVOCADORA CORAL",
+    "coste": 2,
+    "texto": "Sorpresivo.\nAparición en juego:\nCrea una Hreha tritón 0/1 con Destreza.\n1 y Destruir: Cancela el efecto rival\nobjefivo de una fuente de coste X o menos,\nsiendo X la cantidad de cartas de acción en\ntu Descarte.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 0,
+    "resistencia": 1
+  },
+  {
+    "id": "vigilante-de-la-costa",
+    "nombre": "VIGILANTE DE LA COSTA",
+    "coste": 2,
+    "texto": "Apoyo. Evasión.\nDerrotado y Siempre que ataque:\nPuedes descartar una carta. Si lo haces, roba\nuna carta.\nEn Profundidad: Gana +1/+1 y Frenesí.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "HUMANO",
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 1
+  },
+  {
+    "id": "manacu-celador-del-mar",
+    "nombre": "MANACU, CELADOR DEL MAR",
+    "coste": 2,
+    "texto": "Resguardo:1.\nSiempre que juegues una orden de acción,\nel jugador objetivo Derrumba X, siendo X\nel coste de esa orden.\nSi fueras a robar una carta mientras tu\nReino no tiene cartas, en vez de eso,\nganas el juego.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 3,
+    "resistencia": 3
+  },
+  {
+    "id": "eisiel-dama-coral",
+    "nombre": "EISIEL, DAMA CORAL",
+    "coste": 3,
+    "texto": "Atracción. Curar.\nAparición en juego:\nMira las primeras cuatro cartas de tu Reino.\nPuedes mostrar una carta de acción y ponerla\nen tu mano. Pon el resto en el fondo.\nLa primera orden de acción que juegues\ncada turno cuesta 1 menos. El coste no puede ser menor que 1",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 4
+  },
+  {
+    "id": "alquimista-coral",
+    "nombre": "ALQUIMISTA CORAL",
+    "coste": 3,
+    "texto": "Sorpresivo.\nAparición en juego y Siempre que\njuegues una orden de acción:\nRoba una carta, luego descarta una carta.\nEn Profundidad, Gana +2/+2 y Evasión.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 2
+  },
+  {
+    "id": "practicante-del-oceano",
+    "nombre": "PRACTICANTE DEL OCÉANO",
+    "coste": 3,
+    "texto": "Destreza. Frenesí.\nSiempre que ataque, puedes descartar\nuna carta de acción. Si lo haces, hace\ndaño a la unidad rival objetivo igual al\ncoste de la carta descartada.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "HUMANO",
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 3
+  },
+  {
+    "id": "cazadora-de-mentes",
+    "nombre": "CAZADORA DE MENTES",
+    "coste": 3,
+    "texto": "(Como coste adicional, descarta\nuna carta de Acción).\nPotenciar: Hipnotiza tres unidades aliadas.\nResguardo: 1. Curar.\nAparición en juego:\nPredicción 3. Luego, si fue potenciado, muestra la\nprimera carta de tu Reino. Si es una carta de\nAcción, ponla en tu mano.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 4,
+    "resistencia": 5
+  },
+  {
+    "id": "hipnosis-de-marea",
+    "nombre": "HIPNOSIS DE MAREA",
+    "coste": 4,
+    "texto": "Aparición en juego:\nHipnotiza hasta dos unidades objetivo.\nDerrotado:\nRoba dos cartas, luego descarta dos\ncartas.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 4,
+    "resistencia": 1
+  },
+  {
+    "id": "lefron-protector-del-rio",
+    "nombre": "LEFRON, PROTECTOR DEL RÍO",
+    "coste": 0,
+    "texto": "Resguardo :2.Destreza. Destreza. Destreza.\nAparición en juego:\nRegresa la carta de acción objetivo de tu\nDescarte a tu mano.\nEn Profundidad: Gana Fantasmal.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "ELFO",
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 0,
+    "resistencia": 1
+  },
+  {
+    "id": "resiliente-coral",
+    "nombre": "RESILIENTE CORAL",
+    "coste": 5,
+    "texto": "Resguardo: 2. Evasión.\nAparición en juego y Siempre que ataque:\nLa carta de acción objetivo de tu Descarte\ngana Resonar hasta el final del turno.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 3,
+    "resistencia": 7
+  },
+  {
+    "id": "hechicera-del-lago",
+    "nombre": "HECHICERA DEL LAGO",
+    "coste": 6,
+    "texto": "Evasión. Sorpresivo.\nCuando juegues esta orden, hace X daños a\ntodas las unidades, siendo X la cantidad de\ncartas de acción en tu Descarte.\nAl inicio de tu turno, regresa la carta de\nacción objetivo de tu Descarte a tu\nmano.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 3,
+    "resistencia": 3
+  },
+  {
+    "id": "campeon-del-arrecife",
+    "nombre": "CAMPEÓN DEL ARRECIFE",
+    "coste": 7,
+    "texto": "(Cuesta 1 menos por cada carta de\nacción en tu Descarte. El coste no\npuede ser menor que 1).\nResguardo: 2. Curar.\nDerrotado:\nPredicción 4.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 4,
+    "resistencia": 3
+  },
+  {
+    "id": "curandera-escurridiza",
+    "nombre": "CURANDERA ESCURRIDIZA",
+    "coste": 7,
+    "texto": "(En Profundidad, es Ininterrumpible).\nCurar. Evasión.\nAparición en juego:\nMuestra las primeras siete cartas de tu\nReino. Pon todas las cartas de acción en\ntu mano y el resto en el fondo.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 7
+  },
+  {
+    "id": "extrayendo-conocimiento",
+    "nombre": "EXTRAYENDO CONOCIMIENTO",
+    "coste": 1,
+    "texto": "Potenciar:3\nRoba dos cartas, luego descarta dos\ncartas. Luego, si fue potenciado, la\nunidad aliada objetivo gana +X/+0 hasta\nel final del turno, siendo X la cantidad\nde cartas de acción en tu Descarte.",
+    "expansion": "RESURGIR",
+    "rareza": "DIAMANTE",
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "formando-la-tropa-coral",
+    "nombre": "FORMANDO LA TROPA CORAL",
+    "coste": 1,
+    "texto": "Crea una ficha tritón 0/1 con Destreza.\nPredicción 1. En Profundidad, crea dos de\nesas fichas y Predicción 2 en su lugar.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ACCIÓN",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "coordinando-el-ataque",
+    "nombre": "COORDINANDO EL ATAQUE",
+    "coste": 2,
+    "texto": "(En Profundidad, es Ininterrumpible)\nHace X daños a la unidad rival objetivo,\nsiendo X la cantidad de cartas de acción\nen tu Descarte. Si X es 7 o más, roba una\ncarta, luego descarta una carta.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "ACCIÓN",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "hechizando-el-oasis",
+    "nombre": "HECHIZANDO EL OASIS",
+    "coste": 2,
+    "texto": "Interrumpe la orden rival objetivo que no sea de\nunidad a menos que su controlador pague\nSi paga, puedes pagar 2. Si lo haces, elige 1:\n-Regresa esta carta de tu Descarte a tu mano.\n- Crea una ficha lámpara.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": null,
+    "subtipos": [
+      "DJINN",
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "protegiendo-el-arrecife",
+    "nombre": "PROTEGIENDO EL ARRECIFE",
+    "coste": 5,
+    "texto": "Elige 1:\n- Interrumpe la orden objetivo. Si lo haces,\nroba dos cartas, luego descarta una carta.\n- Crea dos fichas tritón 0/1 con Destreza.\n(Siempre que juegues una orden de acción, gana\nun contador +1+1).",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "confabular-la-jugada",
+    "nombre": "CONFABULAR LA JUGADA",
+    "coste": 6,
+    "texto": "Cada oponente descarta tres cartas.\nAl inicio de tu turno, puedes pagar 2. Si lo\nhaces, regresa esta carta de tu Descarte a tu\nmano.\n2 y Descartar de tu mano: Predicción 2.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "ACCIÓN",
+    "supertipo": null,
+    "subtipos": [
+      "INSECTO",
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "coral-hipnotico",
+    "nombre": "CORAL HIPNÓTICO",
+    "coste": 3,
+    "texto": "Aparición en juego:\nHipnotiza la unidad rival objetivo.\nActivar: Genera 1. Usa este oro solo\npara jugar órdenes de acción. Activa solo\nuna vez durante tu turno.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "MONUMENTO",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "fundacion-del-totem",
+    "nombre": "FUNDACIÓN DEL TOTEM",
+    "coste": 5,
+    "texto": "Sorpresivo.\nAl inicio de tu turno, regresa la carta de\nSiempre que juegues una orden de\nacción, las unidades aliadas ganan +1/+1\nhasta el final del turno.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "MONUMENTO",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "lanza-coral",
+    "nombre": "LANZA CORAL",
+    "coste": 2,
+    "texto": "Equipar: 2.Durabilidad:2.\nSorpresivo.\nAparición en juego: Roba dos cartas,\nluego descarta dos cartas.\nLa unidad equipada\ngana Destreza.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ARMA",
+    "supertipo": null,
+    "subtipos": [
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "rio-del-comercio-escenario-jakari-triton",
+    "nombre": "RÍO DEL COMERCIO ESCENARIO-JAKARI TRITÓN",
+    "coste": 2,
+    "texto": "Sorpresivo. Cuando juegues esta orden Excavar 3. Hace X daños hasta un objetivo. Siempre que una unidad sea bloqueada, su dueño puede destruirla. Si lo hace, ese jugador roba una carta, luego descarta una carta.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ESCENARIO",
+    "supertipo": "2 TURNOS",
+    "subtipos": [
+      "JAKARI",
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "cazador-nocturno",
+    "nombre": "CAZADOR NOCTURNO",
+    "coste": null,
+    "texto": "Entra al campo con X contadores +1/+1.\nAparición en juego:\nCondena hasta un permanente no tesoro rival\nobjetivo de coste X o menos.\nCuando deje el çampo, el dueño del\npermanente condenado crea una ficha\nmonstruo X/X, siendo X el coste de ese\npermanente.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "araneae-humanoide",
+    "nombre": "ARANEAE HUMANOIDE",
+    "coste": 1,
+    "texto": "Dureza.\nAparición en juego y\nDerrotado:\nExcavar 2.\n2: Resurrección.\nEs imposible dimensionar el nivel de perversión de las\nmentes de aquellos que crearon estas criaturas,\ncondenadas al sufrimiento y la obediencia.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 0,
+    "resistencia": 1
+  },
+  {
+    "id": "esclavizado-por-nocryx",
+    "nombre": "ESCLAVIZADO POR NOCRYX",
+    "coste": 1,
+    "texto": "Atracción.\nSiempre que un tesoro aliado entre al\ncampo, el jugador objetivo\nDerrumba 2.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "DROW",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 0,
+    "resistencia": 4
+  },
+  {
+    "id": "huevo-de-naiacaris",
+    "nombre": "HUEVO DE NAIACARIS",
+    "coste": 1,
+    "texto": "Derrotado:\nPon dos contadores -1/-1 en la\nunidad objetivo.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "INSECTO",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 2
+  },
+  {
+    "id": "huesos-vivos",
+    "nombre": "HUESOS VIVOS",
+    "coste": 2,
+    "texto": "Temible.\n(Solo puede ser bloqueado por dos o más unidades).\nEntra al campo con un contador +1/+1\npor cada carta de unidad en tu Descarte.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 0,
+    "resistencia": 0
+  },
+  {
+    "id": "aike-brazo-mutado",
+    "nombre": "AIKE, BRAZO MUTADO",
+    "coste": 2,
+    "texto": "Resguardo: Te hace 2 daños.\nAparición en juego y Siempre que ataque:\nDerrumba 2.\nEn Profundidad, gana Frenesí e Imbloqueable.\nDerrotado: Crea una ficha humano 1/1 con Apoyo.",
+    "expansion": "RESURGIR",
+    "rareza": "DIAMANTE",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "HUMANO",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 4,
+    "resistencia": 2
+  },
+  {
+    "id": "garras-de-lo-profundo",
+    "nombre": "GARRAS DE LO PROFUNDO",
+    "coste": 2,
+    "texto": "Los monstruos aliados ganan Dureza.\n(Recibe 1 menos de daño de cada unidad\ncon la que combate).\nGana +1/+1 mientras un oponente\ncontrole un tritón.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 3,
+    "resistencia": 1
+  },
+  {
+    "id": "madre-en-duelo",
+    "nombre": "MADRE EN DUELO",
+    "coste": 2,
+    "texto": "Potenciar:\nAparición en juego:\nExcavar 2. Luego, si fue potenciado,\nregresa una carta de unidad de tu\nDescarte a tu mano.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 2
+  },
+  {
+    "id": "buscador-de-alimento",
+    "nombre": "BUSCADOR DE ALIMENTO",
+    "coste": 3,
+    "texto": "Aparición en juego:\nCondena hasta un permanente no tesoro rival\nobjetivo y gana contadores +1/+1 igual a su coste.\nCuando deje el campo, si no es una ficha, el\ndueño del permanente condenado crea una\nficha monstruo X/X, siendo X el coste del\npermanente condenado.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 0,
+    "resistencia": 2
+  },
+  {
+    "id": "azote-de-la-humanidad",
+    "nombre": "AZOTE DE LA HUMANIDAD",
+    "coste": 3,
+    "texto": "Sorpresivo.\nAparición en juego y Derrotado:\nPon X contadores -1/-1 en otra unidad\nobjetivo, siendo X la cantidad de cartas de\nunidad en tu Descarte. Si es una unidad\naliada, pon contadores +1/+1 en su lugar.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "HUMANO",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 1
+  },
+  {
+    "id": "embestidor-desertico",
+    "nombre": "EMBESTIDOR DESÉRTICO",
+    "coste": 3,
+    "texto": "Resguardo: 1.\nTemible.\nSiempre que ataque o bloquee, puedes\npagar X. Si lo haces, regresa la carta de\nunidad de coste X de tu Descarte a tu mano.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 4,
+    "resistencia": 3
+  },
+  {
+    "id": "rinotortuga-ariete",
+    "nombre": "RINOTORTUGA ARIETE",
+    "coste": 3,
+    "texto": "Dureza. Temible.\nAtaca cada turno si puede.\nNadie estuvo preparado cuando los\nmonstruos emergieron de las\nprofundidades para reclamar la tierra.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 5,
+    "resistencia": 3
+  },
+  {
+    "id": "abominacion-de-guerra",
+    "nombre": "ABOMINACIÓN DE GUERRA",
+    "coste": 4,
+    "texto": "(Puede ser jugado desde tu Descarte si\ncontrolas un Monstruo, descartando una\ncarta como coste adicional).\nArrollar. Temible.\nSi entró al campo desde el Descarte,\nentra con cuatro contadores +1/+1.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 4,
+    "resistencia": 2
+  },
+  {
+    "id": "pantano-muerto",
+    "nombre": "PANTANO MUERTO",
+    "coste": 4,
+    "texto": "Resguardo: 1\nAtracción. Dureza.\nSiempre que reciba daño de una unidad, destruye esa\nunidad. Luego, si lo haces y Pantano muerto\nes una ficha, pon esa unidad en el campo bajo tu control.\nResurrección.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 4
+  },
+  {
+    "id": "vin-ramas-tenebrosas",
+    "nombre": "VIN, RAMAS TENEBROSAS",
+    "coste": 5,
+    "texto": "UnidadRealeza-ElementalMonstruo\nGuardián. Sorpresivo. Temible.\nAparición en juego:\nCrea dos fichas monstruo X/X, siendo X la\ncantidad de cartas de unidad en tu Descarte.\nResurrección: 3",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "ELEMENTAL",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 5,
+    "resistencia": 3
+  },
+  {
+    "id": "leviatan-destructor",
+    "nombre": "LEVIATÁN DESTRUCTOR",
+    "coste": 5,
+    "texto": "Dureza.\nSiempre que ataque o bloquee, el jugador\nobjetivo Derrumba 6.\nDerrotado:\nRegresa hasta dos carta de unidad objetivo\nde tu Descarte a tu mano.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 6,
+    "resistencia": 2
+  },
+  {
+    "id": "hidra-reencarnada",
+    "nombre": "HIDRA REENCARNADA",
+    "coste": 6,
+    "texto": "Arrollar. Sorpresivo.\nCuando juegues esta orden, Derrumba 5.\nAl inicio de tu turno, puedes pagar X. Si lo\nhaces, regresa la carta de unidad objetivo\nde coste X o menos de tu Descarte al campo\ncon un contador de renacimiento.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 6,
+    "resistencia": 5
+  },
+  {
+    "id": "shelley-la-criatura",
+    "nombre": "SHELLEY, LA CRIATURA",
+    "coste": 6,
+    "texto": "(Como coste adicional, condena tres\no más cartas de unidad de tu Descarte).\nResguardo:2.Temible.\nEntra al campo con dos contadores +1/+1 por cada carta de\nunidad condenada.\nMientras no controles otras unidades gana Frenesí y ataca\ncada tumno si puede.\nSiempre que ataque, puedes condenar una çarta de unidad\nde un Descarte. Si lo haces gana Arrollare Indestructible",
+    "expansion": "RESURGIR",
+    "rareza": "DIAMANTE",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "cadaver-voraz",
+    "nombre": "CADÁVER VORAZ",
+    "coste": 8,
+    "texto": "(Cuesta 1\nmenos por cada carta de\nunidad en tu Descarte. El coste no puede\nser menor que 1)\nArrollar. Dureza. Temible.\nDerrotado:\nExcavar 2",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 5,
+    "resistencia": 2
+  },
+  {
+    "id": "ehwold-monstruosidad-magica",
+    "nombre": "EHWOLD, MONSTRUOSIDAD MÁGICA",
+    "coste": 10,
+    "texto": "Resguardo:4\nAtracción. Curar. Guardián. Sorpresivo.\nCuandojuegues esta orden,regresa hasta cuatro cartas de\nunidad de todos los Descartes al campo bajo tu control.\nApariciónenjuego Ponhasta dosotras unidadesobjetivo\neneltope,luegoel jugadorobjetivoDerumba 10.\n2 y Descartarla de tu mano: Condena la unidad no realeza objetivo. Cada jugador gana 2 vidas.",
+    "expansion": "RESURGIR",
+    "rareza": "DIAMANTE",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "ELFO",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 4,
+    "resistencia": 10
+  },
+  {
+    "id": "aun-hay-mas",
+    "nombre": "\"AÚN HAY MÁS!\"",
+    "coste": 1,
+    "texto": "El jugador objetivo Derrumba 2. Roba\nuna carta. Luego, en Profundidad, pon\nhasta una carta de unidad de tu\nDescarte en el tope.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "petrificando-escorias",
+    "nombre": "PETRIFICANDO ESCORIAS",
+    "coste": null,
+    "texto": "Petrifica hasta una unidad rival objetivo.\nEl jugador objetivo Derrumba X. Si X es 5\no más, condena todas las unidades.\n\"Nadie te entrena para enfrentar bestias así.\nSimplemente lo haces e imploras tener la fuerza\nde Baldur de tu lado.\".",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ACCIÓN",
+    "supertipo": null,
+    "subtipos": [
+      "ENANO",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "procreando-los-horrores",
+    "nombre": "PROCREANDO LOS HORRORES",
+    "coste": 3,
+    "texto": "Potenciar: 3.\nCrea una ficha monstruo X/X, siendo X la\ncantidad de cartas de unidad en tu\nDescarte. Si fue potenciado, crea dos de\nesas fichas.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "resurgir-desde-la-tierra",
+    "nombre": "RESURGIR DESDE LA TIERRA",
+    "coste": 4,
+    "texto": "(En Profundidad, es Ininterrumpible).\nRegresa la carta de unidad de tu Descarte\nal campo. Si es de coste 4 o menos, gana\nFrenesí y Hurto hasta el final del turno.\nDe estas calamidades hay creadas miles, y por\ndiferentes propósitos. Como el Garruano, pensado\npara defender el desierto de indeseados.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "ACCIÓN",
+    "supertipo": null,
+    "subtipos": [
+      "INSECTO",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "resucitando-al-ejercito",
+    "nombre": "RESUCITANDO AL EJÉRCITO",
+    "coste": 8,
+    "texto": "Potenciar: 4.\nRegresa todas las cartas de unidad de todos los\nDescartes al campo bajo tu control, Si fue\npotenciado, ganan Frenesí hasta el final del turno.\n5 y Descartarla de tu mano: Hace X daños a cada\noponente, siendo X la cantidad de cartas de unidad\nen tu Descarte. Activa solo durante tu turno.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ACCIÓN",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "JAKARI",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "monticulo-simbiotico",
+    "nombre": "MONTÍCULO SIMBIÓTICO",
+    "coste": 1,
+    "texto": "Aparición en juego y 3: Derrumba 2.\nDestruir: Pon X contadores -1/-1 en\nla unidad objetivo, siendo X la cantidad\nde cartas de unidad en tu Descarte.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "MONUMENTO",
+    "supertipo": null,
+    "subtipos": [
+      "INSECTO",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "estanque-de-la-resurreccion",
+    "nombre": "ESTANQUE DE LA RESURRECCIÓN",
+    "coste": 3,
+    "texto": "Aparición en juego:\nDerrumba 3.\n1 y Descartar una carta: La carta de unidad objetivo de tu descarte gana \"3: Resurrección\" hasta el final del\nturno. Activa solo una vez por turno.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "MONUMENTO",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "mirada-del-kaiju",
+    "nombre": "MIRADA DEL KAIJU",
+    "coste": 2,
+    "texto": "Sorpresivo.\nEquipar: 2.Durabilidad:2.\nAparición en juego:\nDerrumba 3, luego puedes poner una carta\nde unidad de tu Descarte en el tope.\nEn Profundidad: La unidad equipada\ngana +7/+7 y Temible.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ARMA",
+    "supertipo": null,
+    "subtipos": [
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "culto-a-lo-desconocido",
+    "nombre": "CULTO A LO DESCONOCIDO",
+    "coste": 3,
+    "texto": "Sorpresivo. Cuando juegues seta orden, reparte cuatro controlares +1/+1 entre cualquier cantidad de unidades aliadas. Si un jugador fuera a robar una carta por su fase de robo en vez de eso, puede descargar una carta. Si lo hace, roba dos cartas.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "ESCENARIO",
+    "supertipo": null,
+    "subtipos": [
+      "HUMANO",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "deseos-nocturnos",
+    "nombre": "DESEOS NOCTURNOS",
+    "coste": 1,
+    "texto": "Etéreo: 2.\nAl inicio de tu fase final, elige 1 que no\nfue elegida aún:\n1: Crea una ficha de tesoro.\n2: Predicción Bóveda 1.\n3: Ganas 1 vida.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "DJINN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 1
+  },
+  {
+    "id": "orfebre-de-hamrra",
+    "nombre": "ORFEBRE DE HAMRRA",
+    "coste": 1,
+    "texto": "Evasión.\nDerrotado:\nCrea una ficha lámpara.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "DJINN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 1
+  },
+  {
+    "id": "o-man-convocado-al-desierto",
+    "nombre": "O'MAN, CONVOCADO AL DESIERTO",
+    "coste": 2,
+    "texto": "Etéreo: 3\nAlinicio de tu fase final,elige1 que no fue elegida aun:\n1: Condenar Reino 2.\n2: Pierdes 2 vidas.\n3: Crea una ficha demonio 2/2. Cada jugador\ncondena una carta de su mano.\nDerrotado:\nLa unidad rival objetivo gana\n-X/-X hasta el final del turno, siendo X la\ncantidad de cartas de unidad en tu Averno.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "DEMONIO",
+      "DJINN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 2
+  },
+  {
+    "id": "malicioso-genio",
+    "nombre": "MALICIOSO GENIO",
+    "coste": 2,
+    "texto": "Potenciar: 2\nEvasión. Guardián.\nAparición en juego:\nSi fue potenciado, pon la unidad rival\nobjetivo en el fondo.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "DJINN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 4
+  },
+  {
+    "id": "evelin-chispa-de-magia",
+    "nombre": "EVELIN, CHISPA DE MAGIA",
+    "coste": 5,
+    "texto": "Resguardo:2.Etéreo:2.\nEvasión. Guardián. Sorpresivo.\nAl inicio de cada turno, elige 1 que no fue elegida:\n1: Predicción 1.\n2: Predicción Rival 1.\n3: Predicción Bóveda 1.\n4: Predicción Bóveda Rival 1.\nSiempre que elijas por un efecto aliado, crea una ficha\ndjinn 2/3 con Evasión. Dispara solo una vez por tumo.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "DJINN",
+      "ELFO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 4,
+    "resistencia": 0
+  },
+  {
+    "id": "aprendiz-de-eshana",
+    "nombre": "APRENDIZ DE ESHANA",
+    "coste": 3,
+    "texto": "Etéreo:\nAl inicio de tu fase final, elige 1 que no\nfue elegida aún:\n1: Predicción 2.\n2: Crea una ficha Djinn 2/3 con Evasión.\n3: Crea una ficha de tesoro. Ganas 2 vidas",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "DJINN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 3,
+    "resistencia": 2
+  },
+  {
+    "id": "jelin-musa-eterea-mm",
+    "nombre": "JELIN, MUSA ETÉREA MM",
+    "coste": 3,
+    "texto": "Atracción. Guardián.\nAparición en juego:\nCrea una ficha lámpara.\nLos costes de Etéreo que juegues cuestan\n1 menos. El coste no puede ser\nmenor que 1.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "DJINN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 5
+  },
+  {
+    "id": "ilusion-nocturna",
+    "nombre": "ILUSIÓN NOCTURNA",
+    "coste": 4,
+    "texto": "Atracción. Sorpresivo.\nAparición en juego: Elige 1:\n1: Crea una ficha drow 1/1 con Letal.\n2: Predicción Bóveda 2.\nSiempre que elijas por un efecto de una\nunidad aliada, crea una ficha de evocación.\nDispara solo una vez por turno.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "DJINN",
+      "DROW"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 7
+  },
+  {
+    "id": "eshana-arenas-del-tiempo",
+    "nombre": "ESHANA, ARENAS DEL TIEMPO",
+    "coste": 7,
+    "texto": "(Como coste adicional, puedes poner\nuna carta de tu mano en el fondo. Si lo\nhaces, es Ininterrumpible)\nEvasión. Guardián. Sorpresivo. Etéreo:5\nAl inicio de tu fase final, elige 1 que no fue elegida aún:\n1: Pon todas las otras unidades en el fondo.\n2: Puedes descartar una carta. Si lo haces, busca en\ntu Reino una carta no djinn y ponla en el tope.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "DJINN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 6,
+    "resistencia": 9
+  },
+  {
+    "id": "cuidado-con-lo-que-deseas",
+    "nombre": "\"CUIDADO CON LO QUE DESEAS\"",
+    "coste": 1,
+    "texto": "Potenciar: 5.\nPon la unidad rival objetivo de coste 4 o\nmenos en el fondo. Su controlador hace\nPredicción Bóveda X, siendo X su coste.\nSi fue potenciado, crea una ficha copia\nde esa unidad.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "ACCIÓN",
+    "supertipo": null,
+    "subtipos": [
+      "DJINN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "manufacturando-deseos",
+    "nombre": "MANUFACTURANDO DESEOS",
+    "coste": 2,
+    "texto": "Crea una ficha lámpara, luego pon un\ncontador de Disipar en cada ficha\nlámpara aliada.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "ACCIÓN",
+    "supertipo": "RÁPIDA",
+    "subtipos": [
+      "DJINN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "conjurando-al-antiguo",
+    "nombre": "CONJURANDO AL ANTIGUO",
+    "coste": 7,
+    "texto": "Si jugaste otra orden llamada\nConjurando al antiguo este juego, crea una\nficha llamada \"Gran Djinn\". De lo\ncontrario, pon esta carta en tu Reino en\ntercer lugar y las unidades no pueden\natacar hasta tu próximo turno.",
+    "expansion": "RESURGIR",
+    "rareza": "DIAMANTE",
+    "tipo": "ACCIÓN",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "ELFO",
+      "DJINN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "rincon-del-deseo",
+    "nombre": "RINCÓN DEL DESEO",
+    "coste": 1,
+    "texto": "MonumentoRealeza-DjinnHumano\nAl inicio de tu fase final, elige 1 que no\nfue elegida aún:\n1: Pon hasta tres cartas objetivo de un Descarte\no Averno en el fondo,\n2: Crea una ficha humano 1/1 con Apoyo.\n3: Descarta una carta. Si lo haces, roba una.\n5 y Destruir: Busca u Reino una carta no\ndjin y ponla en el tope.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": null,
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "arenas-peligrosas",
+    "nombre": "ARENAS PELIGROSAS",
+    "coste": 3,
+    "texto": "Aparición en juego:\nCrea una ficha lámpara.\nLas unidades rivales que entran\nal campo durante tu turno entran con\ndos contadores -1/-1.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "MONUMENTO",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "DJINN",
+      "INSECTO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "oasis-de-deseos-escenario-elemental",
+    "nombre": "OASIS DE DESEOS ESCENARIO-ELEMENTAL",
+    "coste": 4,
+    "texto": "Sorpresivo. Cuando juegues esta orden, crea dos fichas djinn 2/3 con Evasion. Al inicio del turno de cada jugador, ese jugador elige 1 que no haya sido elegido por nadie aun: 1: Pon la unidad objetivo en el fondo. 2: Naturaliza el tesoro objetivo. Ganas 1 vida. 3: Roba una carta, luego descarga una carta. 4: Crea una ficha de tesoro.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "ESCENARIO",
+    "supertipo": null,
+    "subtipos": [
+      "ELEMENTAL"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "morphs-arlequin-rojo",
+    "nombre": "MORPHS, ARLEQUÍN ROJO",
+    "coste": 1,
+    "texto": "Aparición en juego:\nPredicción 2.\nAl inicio de tu fase de combate, si\ncontrolas cinco \"Morphs\" diferentes,\ncondénalos y crea una ficha \"Gran\nDjinn\".",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "MIMÉTICO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 2
+  },
+  {
+    "id": "morphs-arlequin-negro",
+    "nombre": "MORPHS, ARLEQUÍN NEGRO",
+    "coste": 2,
+    "texto": "Derrotado:\nSi Morphs, Arlequín Negro no es una ficha,\ncrea una ficha copia de esta unidad.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "MIMÉTICO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 2
+  },
+  {
+    "id": "morphs-arlequin-rosa",
+    "nombre": "MORPHS, ARLEQUÍN ROSA",
+    "coste": 3,
+    "texto": "Las unidades mimético aliadas\nganan \"Resguardo:1.\nAl inicio de tu fase final, roba una\ncarta y ganas 2 vidas.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "MIMÉTICO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 2
+  },
+  {
+    "id": "morphs-arlequin-azul",
+    "nombre": "MORPHS, ARLEQUÍN AZUL",
+    "coste": 4,
+    "texto": "Sorpresivo.\nAparición en juego:\nBusca en tu Reino una carta mimético y\nponla en el tope. Ganas 2 vidas.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "MIMÉTICO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 2
+  },
+  {
+    "id": "morphs-arlequin-amarillo",
+    "nombre": "MORPHS,ARLEQUÍN AMARILLO",
+    "coste": 5,
+    "texto": "Cuando juegues esta orden, regresa la\ncarta de unidad de coste 4 o menos de tu\nDescarte al campo.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "MIMÉTICO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 2
+  },
+  {
+    "id": "torbellino-exhumador",
+    "nombre": "TORBELLINO EXHUMADOR",
+    "coste": 2,
+    "texto": "Monumento\nAparición en juego:\nPredicción 2.\nDestruir: Condena todos los Descartes.\nRoba una carta, luego descarta una carta.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "MONUMENTO",
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "espiritu-del-arrecife",
+    "nombre": "ESPÍRITU DEL ARRECIFE",
+    "coste": 2,
+    "texto": "Arrollar.\nGana +1/+1 por cada ficha aliada.\nAparición en juego:\nCrea una copia de la ficha aliada\nobjetivo.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "ELEMENTAL"
+    ],
+    "aclaraciones": null,
+    "fuerza": 0,
+    "resistencia": 1
+  },
+  {
+    "id": "jhoanjo-el-arbol-anciano",
+    "nombre": "JHOANJO, EL ÁRBOL ANCIANO",
+    "coste": 3,
+    "texto": "Resguardo: 1.\nArrollar. Curar.\nSiempre que una o más fichas aliadas entren,\nnao o o voc.\nGanas 1 vida. Dispara solo una vez por turno.\nDerrotado:\nSi esta unidad no es una ficha, crea una ficha\ncopia de esta unidad.",
+    "expansion": "RESURGIR",
+    "rareza": "DIAMANTE",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "ELEMENTAL"
+    ],
+    "aclaraciones": null,
+    "fuerza": 4,
+    "resistencia": 3
+  },
+  {
+    "id": "flama-de-la-mina",
+    "nombre": "FLAMA DE LA MINA",
+    "coste": 4,
+    "texto": "Guardián.\nAparición en juego y Derrotado:\nCrea una ficha de tesoro.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "ELEMENTAL"
+    ],
+    "aclaraciones": null,
+    "fuerza": 5,
+    "resistencia": 4
+  },
+  {
+    "id": "mano-de-piedra",
+    "nombre": "MANO DE PIEDRA",
+    "coste": 5,
+    "texto": "Sorpresivo.\nEquipar: 2.Durabilidad:2.\nAparición enjuego:\nCrea una ficha copia de una unidad, luego equípale\neste arma. Gana Frenesí hasta el final del tumo.\nLas fichas de unidad equipadas con este arma pueden\nluchar como si fuera una acción rápida.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ARMA",
+    "supertipo": null,
+    "subtipos": [
+      "DJINN",
+      "ELEMENTAL"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "doris-amiga-de-la-naturaleza",
+    "nombre": "DORIS,AMIGA DE LA NATURALEZA",
+    "coste": 4,
+    "texto": "Aparición en juego:\nCrea una ficha elemental 5/5 con Arrollar.\nSiempre que crees una ficha, crea una copia de esa\nficha. Si es una unidad, gana Frenesí hasta el final\ndel turno y destrúyela al inicio de la próxima fase\nfinal. Dispara solo una vez por turno.",
+    "expansion": "RESURGIR",
+    "rareza": "DIAMANTE",
+    "tipo": "UNIDAD",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "ELEMENTAL",
+      "JAKARI"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 2
+  },
+  {
+    "id": "reconstruyendo-el-reino",
+    "nombre": "RECONSTRUYENDO EL REINO",
+    "coste": 4,
+    "texto": "(Como coste adicional, destruye\nun monumento aliado no ficha).\nRegresa la carta de monumento objetivo\nde tu Descarte al campo. Si es de coste 2\no menos, crea una ficha copia de ese\nmonumento. Si es de coste 7o más, cada\noponente crea una ficha copia de ese\nmonumento.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": null,
+    "subtipos": [
+      "ENANO",
+      "MONSTRUO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "convocador-de-iron",
+    "nombre": "CONVOCADOR DE IRON",
+    "coste": 4,
+    "texto": "Agrupar. Arrollar.\nAparición en juego:\nCrea dos fichas monumento enano 1/1.\nSiempre que juegues una orden de\nmonumento, puedes condenar esta unidad.\nSi lo haces, regrésala al campo al inicio\nde la próxima fase final. Dispara solo una sola vez por turno",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "MONUMENTO",
+    "supertipo": null,
+    "subtipos": [
+      "ENANO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "cuevas-de-avispas",
+    "nombre": "CUEVAS DE AVISPAS",
+    "coste": 5,
+    "texto": "Letal. Sorpresivo.\nAparición en juego:\nHace 1 daño a todas las unidades.\nLas unidades aliadas de fuerza 1 ganan\nLetal.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "MONUMENTO",
+    "supertipo": null,
+    "subtipos": [
+      "ENANO",
+      "INSECTO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "defendiendo-el-fuerte",
+    "nombre": "DEFENDIENDO EL FUERTE",
+    "coste": 1,
+    "texto": "Hace 3 daños a la unidad atacante\no bloqueadora objetivo. Puedes\ndescartar una carta. Si lo haces, roba\nuna carta.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ACCION RAPIDA",
+    "supertipo": null,
+    "subtipos": [
+      "HUMANO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "tirador-del-campamento",
+    "nombre": "TIRADOR DEL CAMPAMENTO",
+    "coste": 1,
+    "texto": "Apoyo.\nSiempre que descartes una o más cartas,\ngana +1/+1 hasta el final del turno y\nhace 1 daño a cada oponente.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "HUMANO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 1,
+    "resistencia": 0
+  },
+  {
+    "id": "seguidor-de-kel",
+    "nombre": "SEGUIDOR DE KEL",
+    "coste": 2,
+    "texto": "Renacer: 3.Frenesi.Guardián.\nGana +1/+1 por cada carta que hayas\ndescartadoeste turno.\n3 y Descartar una carta: Gana Curar\nhasta el final del turno.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "ETERNO",
+      "HUMANO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 3
+  },
+  {
+    "id": "a-la-carga",
+    "nombre": "A LA CARGA!",
+    "coste": 4,
+    "texto": "(Puede ser jugado como si fuera una acción rápida\ndescartando una carta como coste adicional)\nPotenciar: Descartar una carta.\nSi fue potenciado, es Ininterrumpible.\nCrea dos fichas humano 1/1 con Apoyo, luego pon\nun contador +1/+1 en todas las unidades aliadas.\nGanan Frenesí hasta el final del turno. Si no es tu\nturno, Predicción X, siendo X la cantidad de\nunidades aliadas.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "ACCIÓN",
+    "supertipo": null,
+    "subtipos": [
+      "HUMANO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "la-cucaratigo",
+    "nombre": "LA CUCARÁTIGO",
+    "coste": 2,
+    "texto": "Vigia.\nAl inicio de tu turno, pon un contador-1/-1\nen esta unidad y en hasta una unidad rival\nobjetivo.\nSiempre que se pongan uno o más\ncontadores -1/-1 en esta unidad, Drena 1.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "INSECTO"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 6
+  },
+  {
+    "id": "purgando-a-los-inferiores",
+    "nombre": "PURGANDO A LOS INFERIORES",
+    "coste": null,
+    "texto": "Pon X contadores -1/-1 en cada unidad\nsin un contador de renacimiento.\nCondena hasta X cartas objetivo de un\nDescarte. Ganas X vidas.",
+    "expansion": "RESURGIR",
+    "rareza": "DIAMANTE",
+    "tipo": "ACCIÓN",
+    "supertipo": null,
+    "subtipos": [
+      "ETERNO",
+      "INSECTO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "escuchando-los-recuerdos",
+    "nombre": "ESCUCHANDO LOS RECUERDOS",
+    "coste": 1,
+    "texto": "Resonar. Potenciar: 2.\nCondena la carta objetivo de un\nDescarte. Si es realeza, roba una carta. Si\nes un tesoro, Condenar Bóveda 1. Si fue\npotenciado, condena todos los Descartes\nen su lugar.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "ACCIÓN",
+    "supertipo": "RÁPIDA",
+    "subtipos": [
+      "ELFO",
+      "ETERNO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "implosion-del-cristal",
+    "nombre": "IMPLOSIÓN DEL CRISTAL",
+    "coste": 3,
+    "texto": "Equipar:2.Durabilidad:2\nAparición en juego:\nCondena todos los permanentes no tesoro de\ncoste 2 o menos.\nDerrotado:\nRegresa la carta de tesoro de tu Averno\na Tesoros Agotados.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ARMA",
+    "supertipo": null,
+    "subtipos": [
+      "DROW",
+      "ETERNO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "dibujando-la-eternidad",
+    "nombre": "DIBUJANDO LA ETERNIDAD",
+    "coste": 4,
+    "texto": "Elige 2:\n-Interrumpe la orden de acción o unidad\nobjetivo.\n-Condena el arma objetivo.\n-Naturaliza la unidad rival objetivo.\n-Pon un contador de renacimiento en la\nunidad objetivo.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": null,
+    "subtipos": [
+      "ETERNO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "exploradora-nocryx",
+    "nombre": "EXPLORADORA NOCRYX",
+    "coste": 1,
+    "texto": "Aparición en juego:\nCrea una ficha evocación.\nCondenado:\nExcavar Bóveda 2.\nMientras controles siete o más tesoros,\ngana +1/+1, Evasión y Letal.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "DRAGÓN",
+      "DROW"
+    ],
+    "aclaraciones": null,
+    "fuerza": 2,
+    "resistencia": 3
+  },
+  {
+    "id": "peto-de-dragon",
+    "nombre": "PETO DE DRAGÓN",
+    "coste": 0,
+    "texto": "(Como coste adicional,destruye un tesoro no ficha aliado).\nSorpresivo.\nEquipar: 2. Durabilidad:2.\nAparición enjuego:\nEquipa esta arma en la unidad aliada objetivo.\nCuando deje el campo, regresa la carta de\nAgotados.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ARMA",
+    "supertipo": null,
+    "subtipos": [
+      "DRAGÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "plumas-avaras",
+    "nombre": "PLUMAS AVARAS",
+    "coste": 2,
+    "texto": "Evasión.\nAl inicio de tu combate, Derrumba\nBóveda 1.\nCondenado:\nHace X daños a la unidad rival objetivo,\nsiendo X el número de cartas de tesoro\nen tu Descarte.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "DRAGÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 0,
+    "resistencia": 5
+  },
+  {
+    "id": "alas-de-fuerza-de-cristal",
+    "nombre": "ALAS DE FUERZA DE CRISTAL",
+    "coste": 4,
+    "texto": "Resguardo: 1.\nEvasión.\nSiempre que destruyas un tesoro no\nficha, gana +1/+1 y Frenesí hasta el final\ndel turno.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "DRAGÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": 4,
+    "resistencia": 4
+  },
+  {
+    "id": "bebiendo-el-nectar-del-nocryx",
+    "nombre": "BEBIENDO EL NÉCTAR DEL NOCRYX",
+    "coste": 4,
+    "texto": "Potenciar: 2.\nSi fue potenciado, es Ininterrumpible.\nRegresa todas las cartas de tesoro de tu\nDescarte a Tesoros Agotados. Ganas 4\nvidas.",
+    "expansion": "RESURGIR,",
+    "rareza": "PLATA",
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": null,
+    "subtipos": [
+      "DRAGÓN",
+      "DROW"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "extrayendo-la-fuerza",
+    "nombre": "EXTRAYENDO LA FUERZA",
+    "coste": 2,
+    "texto": "Potenciar: Destruye una unidad aliada.\nDestruye la unidad no-jakari o arma rival\nobjetivo. Si fue potenciado, hasta una unidad\naliada objetivo gana +X/+0 y Arrollar hasta el\nfinal del turno, siendo X el coste del\npermanente destruido.",
+    "expansion": "RESURGIR",
+    "rareza": null,
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": null,
+    "subtipos": [
+      "JAKARI"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "la-roca-de-fuerza",
+    "nombre": "LA ROCA DE FUERZA",
+    "coste": 2,
+    "texto": "Sorpresivo.\nAparición en juego y \"4 y Destruir\":\nLa unidad objetivo gana Arrollar y +X/+0,\nsiendo X su fuerza. Siempre que esa\ndestrúyela.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "MONUMENTO",
+    "supertipo": null,
+    "subtipos": [
+      "GIGANTE"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "tomando-por-la-fuerza",
+    "nombre": "TOMANDO POR LA FUERZA",
+    "coste": 4,
+    "texto": "Elige 2:\n-Hace 2 daños a cada unidad rival y a cada\noponente.\n-La unidad objetivo gana +X/+0 hasta el final\ndel turno, siendo X su fuerza.\n-Revela un tesoro, luego Aplasta 1.\n-Destruye el monumento no unidad o arma",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "GIGANTE"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "tempestad-acida",
+    "nombre": "TEMPESTAD ÁCIDA",
+    "coste": 4,
+    "texto": "Cuando juegues esta orden, destruye todos los permanentes no tesoro de coste 3 o menos. Las unidades entran al campo con dos contadores -1/-1.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "ESCENARIO",
+    "supertipo": "1 TURNO",
+    "subtipos": [
+      "GIGANTE",
+      "INSECTO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "cascarudo-acido",
+    "nombre": "CASCARUDO ÁCIDO",
+    "coste": 8,
+    "texto": "Ininterrumpible.\nArrollar. Letal. Vigía.\nPotenciar: Descarta tu mano.\nAparición en juego: Elige 1. Si fue potenciado, elige 3:\n-Drena 8.\n-Destruye el tesoro rival objetivo. Revela dos tesoros.\n-Destruye todos los permanentes no tesoro de coste 4 o menos.",
+    "expansion": "RESURGIR",
+    "rareza": "DIAMANTE",
+    "tipo": "UNIDAD",
+    "supertipo": null,
+    "subtipos": [
+      "GIGANTE",
+      "INSECTO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "esos-cristales-son-mios",
+    "nombre": "ESOS CRISTALES SON MÍOS!\"",
+    "coste": 3,
+    "texto": "Potenciar: 2.\nDestruye la unidad, arma o tesoro\nobjetivo. Su controlador revela un tesoro,\nluego lo mueve a Tesoros Agotados. Si\nfue potenciado, roba una carta.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": "REALEZA",
+    "subtipos": [
+      "DROW"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "campo-de-cadenas-nocryx-escenario-drow-elfo",
+    "nombre": "CAMPO DE CADENAS NOCRYX ESCENARIO-DROW ELFO",
+    "coste": 4,
+    "texto": "Cuando juegues esta orden, Prediccion Boveda 2. Revela 2 tesoros, luego muevelos a Tesoros Agotados. Ganas 2 vidas. Las unidades no pueden atacarte a menos que su controlador pague 1 por cada una de esas unidades.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "ESCENARIO",
+    "supertipo": "2 TURNOS",
+    "subtipos": [
+      "DROW",
+      "ELFO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "pescando-en-la-escollera",
+    "nombre": "PESCANDO EN LA ESCOLLERA",
+    "coste": 1,
+    "texto": "Potenciar: 2.\nHipnotiza la unidad rival objetivo. Si\nfue potenciada, pon esa unidad en el\ntope y crea una ficha libro en su lugar.",
+    "expansion": "RESURGIR",
+    "rareza": "BRONCE",
+    "tipo": "ACCIÓN RÁPIDA",
+    "supertipo": null,
+    "subtipos": [
+      "ELFO",
+      "TRITÓN"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "purgatorio-de-la-eternidad",
+    "nombre": "PURGATORIO DE LA ETERNIDAD",
+    "coste": 4,
+    "texto": "Sorpresivo. Cuando juegues esta orden, las unidades ganan -4/-4 hasta el final del turno. Ganas 4 vidas. Al inicio del turno de cada jugador, ese jugador condena la primera carta de su Reino y de su Boveda",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "ESCENARIO",
+    "supertipo": "3 TURNOS",
+    "subtipos": [
+      "DEMONIO",
+      "ETERNO"
+    ],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "cristal-de-la-vida",
+    "nombre": "CRISTAL DE LA VIDA",
+    "coste": 0,
+    "texto": "Aparición en juego:\nGanas 1 vida.\n1 y Destruir: Ganas 1 vida.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "TESORO",
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "ciudad-en-ruinas",
+    "nombre": "CIUDAD EN RUINAS",
+    "coste": 0,
+    "texto": "Agotar: El jugador objetivo Derrumba 1.\n3 y Destruir: El jugador objetivo\nDerrumba3.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "TESORO",
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "la-coleccion-de-thon",
+    "nombre": "LA COLECCIÓN DE THON",
+    "coste": 0,
+    "texto": "Aparición en juego:\nPuedes pagar 1 . Si lo haces, crea una\nEnvenena la unidad rival objetivo\"\n3 y Destruir: Genera X, siendo X la\ncantidad de unidades aliadas.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "TESORO",
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "luz-de-poder",
+    "nombre": "LUZ DE PODER",
+    "coste": 0,
+    "texto": "1 y Agotar: Elige 1:\n-La unidad objetivo gana +1/+0 hasta el\nfinal del turno\n-La unidad objetivo gana +0/+1 hasta el\nfinal del turno",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "TESORO",
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "fosa-de-crianza",
+    "nombre": "FOSA DE CRIANZA",
+    "coste": 0,
+    "texto": "4 y Agotar: Crea una ficha triton 0/1\ncon Destreza. Esta habilidad cuesta\nmenos por cada acción que jugaste\neste turno.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "TESORO",
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "anillos-de-resurreccion",
+    "nombre": "ANILLOS DE RESURRECCIÓN",
+    "coste": 0,
+    "texto": "3 y Destruir y Descartar una carta:\nRegresa la carta de unidad objetivo de\ntu Descarte al campo con un contador\nde renacimiento. Activa solo durante\ntu turno.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "TESORO",
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "dibujando-el-deseo",
+    "nombre": "DIBUJANDO EL DESEO",
+    "coste": 0,
+    "texto": "3 y Poner en el fondo: Crea una ficha\nlámpara. Activa solo durante tu turno.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "TESORO",
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "poder-contenido",
+    "nombre": "PODER CONTENIDO",
+    "coste": 0,
+    "texto": "2 y Condenar: Cancela el efecto rival\nobjetivo a menos que su controlador\npague 2. En Profundidad, cancela ese\nefecto en su lugar.",
+    "expansion": "RESURGIR",
+    "rareza": "ORO",
+    "tipo": "TESORO",
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "vasija-de-almas",
+    "nombre": "VASIJA DE ALMAS",
+    "coste": 0,
+    "texto": "Al inicio de tu turno, puedes descartar\nuna carta. Si lo haces, Predicción 2.\nX y Destruir: Condena X cartas objetivo\ndeun Descarte.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "TESORO",
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
+  },
+  {
+    "id": "sembrando-el-elemento",
+    "nombre": "SEMBRANDO EL ELEMENTO",
+    "coste": 0,
+    "texto": "Siempre que crees una o más fichas,\npuedes poner un contador sobre este\ntesoro.\nCuando pongas el quinto contador,\ndestrúyelo y crea una ficha elemental\n5/5 con Arrollar.",
+    "expansion": "RESURGIR",
+    "rareza": "PLATA",
+    "tipo": "TESORO",
+    "supertipo": null,
+    "subtipos": [],
+    "aclaraciones": null,
+    "fuerza": null,
+    "resistencia": null
   }
 ]

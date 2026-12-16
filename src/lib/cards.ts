@@ -26,6 +26,7 @@ export const EXPANSION_OPTIONS = [
   "ESCAMAS AVERNALES",
   "HERMANDAD EN BERIN",
   "PROFUNDIDADES",
+  "RESURGIR",
 ] as const;
 
 export const TYPE_OPTIONS = [
