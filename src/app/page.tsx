@@ -174,12 +174,12 @@ export default function Home() {
       turn: 1,
       logs: [],
     });
-    timer.reset();
+    timer.resetToDefault();
     setModal(null);
   };
 
   return (
-    <main className="flex h-[100dvh] w-full flex-col overflow-hidden bg-obsidian">
+    <main className="fixed inset-0 flex flex-col overflow-hidden bg-obsidian touch-manipulation">
       <div className="flex min-h-0 flex-1 flex-col overflow-hidden pb-[calc(64px+var(--safe-bottom))]">
         <PlayerPanel
           playerId="player2"

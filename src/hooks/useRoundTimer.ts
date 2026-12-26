@@ -73,6 +73,16 @@ export function useRoundTimer() {
   };
 
   /**
+   * Reinicia el reloj a la duración estándar de torneo (35:00) y persiste esa
+   * duración como la activa. Se usa para el reinicio de partida, donde el reloj
+   * siempre debe volver al tiempo reglamentario aunque el usuario haya elegido
+   * una duración personalizada.
+   */
+  const resetToDefault = () => {
+    setDuration(ROUND_SECONDS);
+  };
+
+  /**
    * Aplica una duración personalizada (en segundos), la persiste en
    * localStorage y reinicia el contador con ese tiempo. Si el reloj estaba
    * corriendo, se pausa y se reinicia con la nueva duración.
@@ -102,6 +112,7 @@ export function useRoundTimer() {
     setDuration,
     toggle,
     reset,
+    resetToDefault,
     extend,
   };
 }
