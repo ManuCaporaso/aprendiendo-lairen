@@ -16,6 +16,9 @@ interface PlayerPanelProps {
   active?: boolean;
   onLifeChange: (delta: number) => void;
   onThemeChange: (theme: PlayerThemeId) => void;
+  /** Temporizador sincronizado: mismo reloj (mismo source de tiempo) en ambos paneles. */
+  timerClock?: string;
+  timerFinished?: boolean;
 }
 
 type Side = -1 | 1;
@@ -36,6 +39,8 @@ export function PlayerPanel({
   active = false,
   onLifeChange,
   onThemeChange,
+  timerClock,
+  timerFinished = false,
 }: PlayerPanelProps) {
   const pressRef = useRef<PressState | null>(null);
   const [themeOpen, setThemeOpen] = useState(false);
@@ -170,6 +175,32 @@ export function PlayerPanel({
           </span>
         )}
       </div>
+
+      {/* Temporizador grande dentro de la mitad de pantalla de cada jugador.
+          Ambos paneles reciben el mismo `timerClock` (misma fuente de tiempo:
+          el restante se calcula del timestamp, así no hay desfasajes).
+          En el panel del oponente (sector rotado 180°) el temporizador
+          hereda ese giro, igual que el resto del panel. */}
+      {typeof timerClock === "string" && (
+        <div className="pointer-events-none absolute inset-x-0 bottom-2 flex flex-col items-center gap-0.5">
+          <span className="font-display text-[10px] font-bold uppercase tracking-[0.25em] text-parchment/70">
+            Tiempo restante
+          </span>
+          <span
+            className={`font-counter tabular-nums ${
+              timerFinished ? "text-red-300" : "text-gold-bright text-gold-glow"
+            }`}
+            style={{ fontSize: "clamp(1.75rem, 14vw, 4.5rem)" }}
+            aria-label={
+              timerFinished
+                ? `Tiempo restante: ${timerClock} (tiempo cumplido)`
+                : `Tiempo restante: ${timerClock}`
+            }
+          >
+            {timerClock}
+          </span>
+        </div>
+      )}
 
       {/* Selector de color */}
       <button

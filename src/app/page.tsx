@@ -46,6 +46,10 @@ export default function Home() {
   const timer = useRoundTimer();
   const wakeLock = useWakeLock(true);
   const [modal, setModal] = useState<ActiveModal>(null);
+  // Un solo reloj para toda la pantalla: el mismo `remaining` alimenta el
+  // centro, ambos paneles y el modal. Se calcula del timestamp, así los
+  // paneles quedan sincronizados sin desfasajes.
+  const clock = formatClock(timer.remaining);
 
   // Espejos síncronos: permiten acumular ráfagas rápidas sin perder toques
   // entre renders (React puede agrupar varios eventos seguidos).
@@ -185,12 +189,14 @@ export default function Home() {
           burst={bursts.player2}
           rotated
           active={game.turn === 2}
+          timerClock={clock}
+          timerFinished={timer.finished}
           onLifeChange={(delta) => changeLife("player2", delta)}
           onThemeChange={(theme) => changeTheme("player2", theme)}
         />
 
         <CenterControls
-          clock={formatClock(timer.remaining)}
+          clock={clock}
           timerRunning={timer.running}
           timerFinished={timer.finished}
           turn={game.turn}
@@ -211,6 +217,8 @@ export default function Home() {
           theme={game.players.player1.theme}
           burst={bursts.player1}
           active={game.turn === 1}
+          timerClock={clock}
+          timerFinished={timer.finished}
           onLifeChange={(delta) => changeLife("player1", delta)}
           onThemeChange={(theme) => changeTheme("player1", theme)}
         />
@@ -219,9 +227,11 @@ export default function Home() {
       <RoundTimerModal
         open={modal === "timer"}
         onClose={() => setModal(null)}
-        clock={formatClock(timer.remaining)}
+        clock={clock}
         running={timer.running}
         finished={timer.finished}
+        duration={timer.duration}
+        onSetDuration={timer.setDuration}
         onToggle={timer.toggle}
         onReset={timer.reset}
         onExtendTen={() => timer.extend(EXTRA_TURN_SECONDS)}

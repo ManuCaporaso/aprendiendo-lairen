@@ -15,6 +15,12 @@ export function formatClock(totalSeconds: number): string {
 
 /** Reloj de ronda de 35:00 con persistencia y extensión de 10 minutos extras. */
 export function useRoundTimer() {
+  // Duración configurada por el usuario (minutos/segundos personalizados).
+  // Se persiste en localStorage: "lairen:timer:duration".
+  const [duration, setDurationValue] = useLocalStorage<number>(
+    "lairen:timer:duration",
+    ROUND_SECONDS
+  );
   const [remaining, setRemaining, hydratedRemaining] = useLocalStorage(
     "lairen:timer:remaining",
     ROUND_SECONDS
@@ -52,7 +58,7 @@ export function useRoundTimer() {
       setRunning(false);
       setStartedAt(0);
     } else {
-      const nextBase = remaining > 0 ? remaining : ROUND_SECONDS;
+      const nextBase = remaining > 0 ? remaining : duration;
       setBase(nextBase);
       setStartedAt(Date.now());
       setRunning(true);
@@ -62,8 +68,22 @@ export function useRoundTimer() {
   const reset = () => {
     setRunning(false);
     setStartedAt(0);
-    setBase(ROUND_SECONDS);
-    setRemaining(ROUND_SECONDS);
+    setBase(duration);
+    setRemaining(duration);
+  };
+
+  /**
+   * Aplica una duración personalizada (en segundos), la persiste en
+   * localStorage y reinicia el contador con ese tiempo. Si el reloj estaba
+   * corriendo, se pausa y se reinicia con la nueva duración.
+   */
+  const setDuration = (seconds: number) => {
+    const next = Math.max(1, Math.floor(seconds));
+    setDurationValue(next);
+    setBase(next);
+    setRemaining(next);
+    setStartedAt(0);
+    setRunning(false);
   };
 
   const extend = (seconds: number) => {
@@ -78,6 +98,8 @@ export function useRoundTimer() {
     running: running && hydratedRemaining,
     hydrated: hydratedRemaining,
     finished: hydratedRemaining && remaining <= 0 && !running,
+    duration,
+    setDuration,
     toggle,
     reset,
     extend,

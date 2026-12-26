@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cinzel, Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
 import { BottomNav } from "@/components/layout/BottomNav";
 import { SplashScreen } from "@/components/layout/SplashScreen";
+import { ServiceWorkerUpdateBanner } from "@/components/ui/ServiceWorkerUpdateBanner";
 import "./globals.css";
 
 const cinzel = Cinzel({
@@ -98,6 +99,7 @@ export default function RootLayout({
         <SplashScreen />
         {children}
         <BottomNav />
+        <ServiceWorkerUpdateBanner />
       </body>
     </html>
   );

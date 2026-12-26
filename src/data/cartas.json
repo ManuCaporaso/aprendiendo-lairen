@@ -9759,7 +9759,7 @@
   {
     "id": "ciudad-en-ruinas",
     "nombre": "CIUDAD EN RUINAS",
-    "coste": 0,
+    "coste": 1,
     "texto": "Agotar: El jugador objetivo Derrumba 1.\n3 y Destruir: El jugador objetivo\nDerrumba3.",
     "expansion": "RESURGIR",
     "rareza": "PLATA",
@@ -9773,7 +9773,7 @@
   {
     "id": "la-coleccion-de-thon",
     "nombre": "LA COLECCIÓN DE THON",
-    "coste": 0,
+    "coste": 2,
     "texto": "Aparición en juego:\nPuedes pagar 1 . Si lo haces, crea una\nEnvenena la unidad rival objetivo\"\n3 y Destruir: Genera X, siendo X la\ncantidad de unidades aliadas.",
     "expansion": "RESURGIR",
     "rareza": "PLATA",
@@ -9787,7 +9787,7 @@
   {
     "id": "luz-de-poder",
     "nombre": "LUZ DE PODER",
-    "coste": 0,
+    "coste": 2,
     "texto": "1 y Agotar: Elige 1:\n-La unidad objetivo gana +1/+0 hasta el\nfinal del turno\n-La unidad objetivo gana +0/+1 hasta el\nfinal del turno",
     "expansion": "RESURGIR",
     "rareza": "ORO",
@@ -9801,7 +9801,7 @@
   {
     "id": "fosa-de-crianza",
     "nombre": "FOSA DE CRIANZA",
-    "coste": 0,
+    "coste": 3,
     "texto": "4 y Agotar: Crea una ficha triton 0/1\ncon Destreza. Esta habilidad cuesta\nmenos por cada acción que jugaste\neste turno.",
     "expansion": "RESURGIR",
     "rareza": "ORO",
@@ -9815,7 +9815,7 @@
   {
     "id": "anillos-de-resurreccion",
     "nombre": "ANILLOS DE RESURRECCIÓN",
-    "coste": 0,
+    "coste": 6,
     "texto": "3 y Destruir y Descartar una carta:\nRegresa la carta de unidad objetivo de\ntu Descarte al campo con un contador\nde renacimiento. Activa solo durante\ntu turno.",
     "expansion": "RESURGIR",
     "rareza": "ORO",
@@ -9829,7 +9829,7 @@
   {
     "id": "dibujando-el-deseo",
     "nombre": "DIBUJANDO EL DESEO",
-    "coste": 0,
+    "coste": 3,
     "texto": "3 y Poner en el fondo: Crea una ficha\nlámpara. Activa solo durante tu turno.",
     "expansion": "RESURGIR",
     "rareza": "PLATA",
@@ -9843,7 +9843,7 @@
   {
     "id": "poder-contenido",
     "nombre": "PODER CONTENIDO",
-    "coste": 0,
+    "coste": 4,
     "texto": "2 y Condenar: Cancela el efecto rival\nobjetivo a menos que su controlador\npague 2. En Profundidad, cancela ese\nefecto en su lugar.",
     "expansion": "RESURGIR",
     "rareza": "ORO",
@@ -9857,7 +9857,7 @@
   {
     "id": "vasija-de-almas",
     "nombre": "VASIJA DE ALMAS",
-    "coste": 0,
+    "coste": 4,
     "texto": "Al inicio de tu turno, puedes descartar\nuna carta. Si lo haces, Predicción 2.\nX y Destruir: Condena X cartas objetivo\ndeun Descarte.",
     "expansion": "RESURGIR",
     "rareza": "PLATA",
@@ -9871,7 +9871,7 @@
   {
     "id": "sembrando-el-elemento",
     "nombre": "SEMBRANDO EL ELEMENTO",
-    "coste": 0,
+    "coste": 5,
     "texto": "Siempre que crees una o más fichas,\npuedes poner un contador sobre este\ntesoro.\nCuando pongas el quinto contador,\ndestrúyelo y crea una ficha elemental\n5/5 con Arrollar.",
     "expansion": "RESURGIR",
     "rareza": "PLATA",
