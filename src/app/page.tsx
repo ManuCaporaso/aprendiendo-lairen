@@ -179,8 +179,8 @@ export default function Home() {
   };
 
   return (
-    <main className="flex h-dvh w-full flex-col overflow-hidden bg-obsidian">
-      <div className="flex min-h-0 flex-1 flex-col pb-[calc(64px+var(--safe-bottom))]">
+    <main className="flex h-[100dvh] w-full flex-col overflow-hidden bg-obsidian">
+      <div className="flex min-h-0 flex-1 flex-col overflow-hidden pb-[calc(64px+var(--safe-bottom))]">
         <PlayerPanel
           playerId="player2"
           name={game.players.player2.name}

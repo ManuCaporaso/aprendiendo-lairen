@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "parse:pdfs": "tsx scripts/parse-pdfs.ts",
     "validate:data": "tsx scripts/validate-data.ts",
+    "sync:glosario": "node scripts/sync-glosario.mjs",
     "cards:pipeline": "node scripts/build-cards.mjs",
     "data:pipeline": "npm run parse:pdfs && npm run validate:data && npm run cards:pipeline"
   },

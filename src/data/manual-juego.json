@@ -1026,7 +1026,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Agrupar",
-    "content": "Durante la declaración de atacantes, si el jugador va a atacar con una unidad con “Agrupar”, puede mover a la Zona de Combate otras unidades que compartan subtipo y pudieran también atacar, para sumarle sus fuerzas hasta el final del turno.\n\n• Las unidades subidas a la Zona de Combate para “agrupar” no son consideradas “atacantes”; sólo la unidad que originalmente atacó y utiliza el “agrupar”.\n\n• No es un efecto disparado: las unidades se eligen durante la declaración de ataque, y una vez terminadas de elegir, la fuerza ya está sumada.\n\n• Si alguna unidad “apoyando” al atacante es removida o su fuerza es modificada, TAMBIÉN se modificará la fuerza total del atacante.",
+    "content": "Durante la declaración de atacantes, si el jugador va a atacar con una unidad con “Agrupar”, puede mover a la Zona de Combate otras unidades que compartan subtipo y pudieran también atacar, para sumarle sus fuerzas hasta el final del turno.\n\n. No es un efecto disparado: las unidades se eligen durante la declaración de ataque, y una vez terminadas de elegir, la fuerza ya está sumada.\n\n. Si alguna unidad “apoyando” al atacante es removida o su fuerza es modificada, TAMBIÉN se modificará la fuerza total del atacante.",
     "keywords": [
       "glosario",
       "definición",
@@ -1063,7 +1063,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Aplastar X",
-    "content": "efecto que pone X contadores de “Aplaste” en tesoros agotados. Un tesoro con un contador de “Aplaste”, la próxima vez que fuera a desagotarse, en su lugar se le remueve un contador de “aplaste” y se mantiene agotado.\n\n• Aparece en formas como “Aplasta X” (pondremos 1 contador en X tesoros agotados aliados) o “Aplasta X tesoros agotados rivales” (pondremos 1 contador en X tesoros agotados rivales).\n\n• Algunas cartas con “Aplastar X” indican que su “Aparición en juego” SÓLO dispara si fueron jugadas de la mano. Si el permanente entrara al campo desde cualquier otra zona, NO DISPARA su aparición en juego.",
+    "content": "pone contadores de “Aplaste” en tesoros aliados agotados. La próxima vez que fueran a desagotarse, remueve un contador en su lugar y se mantienen agotados. Si fuera a afectar tesoros agotados RIVALES en vez de aliados, la carta lo indicará.\n\n. Aparece en formas como “Aplasta X” (pondremos 1 contador en X tesoros agotados aliados) o “Aplasta X tesoros agotados rivales” (pondremos 1 contador en X tesoros agotados rivales).\n\n. Algunas cartas con “Aplastar X” indican que su “Aparición en juego” SÓLO dispara si fueron jugadas de la mano. Si el permanente entrara al campo desde cualquier otra zona, NO DISPARA su aparición en juego.",
     "keywords": [
       "glosario",
       "definición",
@@ -1100,7 +1100,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Arrollar",
-    "content": "Habilidad estática que modifica la asignación de daño de combate de una unidad atacante (es decir, si está bloqueando o el daño que hace no es de combate, arrollar no afecta). Cuando una unidad atacante con “arrollar” es bloqueada, y en la asignación de daño, ha asignado daño letal a todas las unidades bloqueadoras, cualquier cantidad de daño restante puede traspasar al jugador defensor al que esta unidad estuviera atacando (el jugador atacante elige cómo repartir los daños). En el caso de que la(s) unidad(es) bloqueadora(s) dejaran de estar en el campo antes de la fase de asignación de daño, el daño de la unidad atacante con “arrollar” pasará al jugador que ha sido atacado de todas formas.\n\n• El jugador atacante puede decidir hacer todo el daño entero solo en la primera unidad bloqueadora, de forma tal que no exista daño sobrante (no dañará a las demás unidades bloqueadoras y/o al jugador defensor).",
+    "content": "Es una habilidad estática que modifica las reglas de la asignación de daño de combate de una unidad atacante (es decir, si está bloqueando o el daño que hace no es de combate, arrollar no modifica nada). El controlador de una unidad atacante con la habilidad de arrollar primero asigna daño a la(s) unidad(es) que la bloqueen. Cuando se ha asignado daño letal a todas las unidades bloqueadoras, cualquier cantidad de daño restante traspasa al jugador defensor al que esta unidad estuviera atacando. En el caso de que la(s) unidad(es) bloqueadora(s) dejaran de estar en el campo antes de la fase de asignación de daño, el daño de la unidad atacante con arrollar pasará al jugador que ha sido atacado. El jugador atacante puede decidir hacer todo el daño entero solo en la primera unidad bloqueadora, de forma tal que no exista daño sobrante (no dañará a las demás unidades bloqueadoras y/o al jugador defensor).",
     "keywords": [
       "glosario",
       "definición",
@@ -1133,7 +1133,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Atracción",
-    "content": "Habilidad estática de palabra clave. La unidad con esta habilidad puede bloquear hasta 2 unidades atacantes.. El combate en este caso hace que el jugador atacante designe qué unidad ataca primero (del mismo modo en que se resuelve un “doble bloqueo”, ver página 9). La unidad bloqueadora recibe el daño de ambas unidades atacantes, aunque el daño de la primera ya supere su valor de resistencia.",
+    "content": "Habilidad estática de palabra clave. La unidad con esta habilidad puede bloquear hasta 2 unidades atacantes. El combate en este caso hace que el jugador atacante designe qué unidad ataca primero. La unidad bloqueadora recibe el daño de ambas unidades atacantes, aunque el daño de la primera ya supere su valor de resistencia.",
     "keywords": [
       "glosario",
       "definición",
@@ -1147,7 +1147,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Averno",
-    "content": "El averno es una zona Fuera de juego en tu mesa dónde las cartas son enviadas únicamente por un efecto específico que indique que debe ser enviada a dicha zona. (denominado “Condenar”, ver página 39).",
+    "content": "El averno es una zona Fuera de juego en tu mesa dónde las cartas son enviadas únicamente por el efecto específico de un objeto que indique que debe ser enviada a dicha zona.",
     "keywords": [
       "glosario",
       "definición",
@@ -1165,7 +1165,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Bloquear",
-    "content": "Para evitar que una unidad atacante dañe tu vida, puedes hacer que una o varias de tus unidades aliadas, que estén en tu Zona de Formación, la bloqueen. (ver página 9). Una unidad puede ser bloqueada por una o más unidades (a menos que el texto indique lo contrario). Si se bloquea a una unidad atacante, hará su daño de combate según su Fuerza a la Resistencia de la unidad que lo bloquea, en lugar de a tu vida.",
+    "content": "Para evitar que una Unidad atacante dañe tu vida, puedes hacer que luche con una o varias de tus otras unidades que estén en tu zona de formación. Después de que tu oponente ataque con una o más unidades, puedes hacer que cualquier cantidad de tus unidades bloqueen. Una unidad puede ser bloqueada por una o más unidades a menos que el texto indique lo contrario. Si se bloquea a una unidad atacante, hará su daño de combate según su Fuerza a la Resistencia de la unidad que lo bloquea en lugar de a tu vida.",
     "keywords": [
       "glosario",
       "definición",
@@ -1179,7 +1179,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Buscar",
-    "content": "Palabra clave que indica que se tomará un mazo (según especifique el texto de la carta) y se buscará una carta o cartas que cumplan determinados requisitos, o bien cualquier carta, según el efecto. Importante: las cartas buscadas, en caso de tener condiciones específicas de búsqueda, deben ser mostraradas a los demás jugadores para confirmar que cumplen con esas condiciones, antes de finalmente ir a la zona que corresponda..Este efecto no cuenta como robar..Siempre después de buscar una carta, se debe mezclar el mazo. Importante: NO es obligatorio encontrar una carta, incluso teniendo opciones legales; es decir, se puede “fallar la búsqueda” sin dar pruebas ni explicación alguna.",
+    "content": "Palabra clave que indica que se tomará un mazo (según especifique el texto de la carta) y que se buscará una carta que cumpla determinados requisitos, o bien cualquier carta, según el efecto (si tiene condiciones específicas de búsqueda, debe mostrar esa carta a los demás jugadores antes de colocarse en tu mano). Este efecto no cuenta como robar. Siempre después de buscar una carta, se debe mezclar el mazo.",
     "keywords": [
       "glosario",
       "definición",
@@ -1212,7 +1212,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Campo",
-    "content": "Zona de juego de “Lairen: La Historia”; comprende todo lo que llamamos En Juego (Zona de combate, Zona de formación, Reserva y Tesoros agotados). Todos los permanentes que entren a cualquiera de estas cuatro zonas se considerarán “En Juego”, es decir, dentro del campo.",
+    "content": "Zona de juego de Lairen: la historia; comprende todo lo que llamamos En Juego (Zona de combate, Zona de formación, Reserva y Tesoros agotados).",
     "keywords": [
       "glosario",
       "definición",
@@ -1230,7 +1230,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Cancelar",
-    "content": "Palabra clave que indica que se está anulando un efecto, disparado o activado, que se encuentra en la pila, sea en juego o fuera del juego (según lo aclare el texto). Cancelar un efecto hace que, dicho efecto, no resuelva satisfactoriamente.",
+    "content": "Palabra clave que indica que se está anulando un efecto disparado o activado, sea en juego o fuera del juego (según lo aclare el texto) que se encuentra en la pila. Cancelar un efecto hace que, dicho efecto, no se resuelva satisfactoriamente.",
     "keywords": [
       "glosario",
       "definición",
@@ -1251,7 +1251,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Carta",
-    "content": "Las reglas del juego o las habilidades sólo toman a las cartas como \"cartas\" cuando están en la mano, Reino, Descarte de un jugador o en el Averno (es decir, cualquier zona que no esté dentro del “Campo”)..Las fichas nunca son consideradas como cartas, incluso si se utilizan cartas para representarlas..Importante: Cuando una carta está siendo jugada y se encuentra en la pila, esperando para resolverse, el juego se refiere a ella como \"Orden\" (en ese momento, NO es una “carta”, sino una orden en la pila). Cuando una carta está en el campo, el juego se refiere a ella como un \"Permanente\".",
+    "content": "Las reglas del juego o las habilidades sólo toman a las cartas como \"cartas\" cuando están en la mano, Reino, Descarte de un jugador o en el Averno. Las fichas nunca son consideradas como cartas, incluso si se utilizan cartas para representarlas. Cuando una carta está siendo jugada y se encuentra en la pila, esperando para resolverse, el juego se refiere a ella como \"Orden\". Cuando una carta está en el campo de batalla, el juego se refiere a ella como un \"Permanente\" (o hace referencia a su Tipo o Subtipo).",
     "keywords": [
       "glosario",
       "definición",
@@ -1331,7 +1331,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Condenado",
-    "content": "Palabra clave de efecto disparado en juego, qué ocurre cuando un permanente es condenado (es decir, va del Campo al Averno). Para disparar se debe chequear que efectivamente haya ido directo al Averno, caso contrario el efecto de condenado no disparará.\n\n• Al momento de ser condenado, el condenado chequea las estadísticas del permanente tal cual estaba en el campo antes de su condenación.",
+    "content": "Palabra clave de efecto disparado en juego, qué ocurre cuando un permanente es condenado (es decir, va del Campo al Averno). Para disparar se debe chequear que efectivamente haya ido directo al Averno, caso contrario el efecto de condenado no disparará.\n. Al momento de ser condenado, el condenado chequea las estadísticas del permanente tal cual estaba en el campo antes de su condenación.",
     "keywords": [
       "glosario",
       "definición",
@@ -1410,7 +1410,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Control",
-    "content": "Palabra clave que referencia el controlar y poder tomar decisiones sobre un permanente en nuestro campo (es decir, cartas “En Juego”) u órden (cartas o habilidades que hemos puesto en la pila, esperando para resolver), independientemente de quién sea el dueño de la carta (ver “Controlador”) ￬",
+    "content": "Palabra clave que nos referencia que es una carta que controlamos En Juego y de nuestro lado del campo, independientemente de quién sea el dueño de la carta.",
     "keywords": [
       "glosario",
       "definición",
@@ -1428,7 +1428,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Controlador",
-    "content": "El controlador de una carta es el jugador que la tiene como permanente de su lado del campo en ese momento, o quién la puso en la pila como una orden. El controlador de una habilidad es quien la puso en la pila originalmente.\n\n• “Controlar” es independientemente de quién sea el propietario (ver “Tomar el Control”, página 57)..Para los efectos que mezclan una carta o la suben a la mano de un jugador, siempre se realiza en el Reino, Bóveda o mano del propietario de esa carta.",
+    "content": "El controlador de una carta es el jugador que la tiene de su lado del campo de juego en ese momento, independientemente de quién es el propietario de la carta. Para los efectos que mezclan una carta o la suben a la mano de un jugador, siempre se realiza en el Reino, Bóveda o mano del propietario de esa carta.",
     "keywords": [
       "glosario",
       "definición",
@@ -1446,7 +1446,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Copia (permanente)",
-    "content": "Palabra clave que indica que se está creando/generando una copia de un permanente, o que un permanente está copiando a otro. Las copias que son fichas, como cualquier otra ficha, cuando dejan de estar “En Juego”, llegan a la zona correspondiente de “Fuera de juego” y luego desaparecen. Una copia hecha de otro permanente, entra en juego como la versión original del permanente (es decir, sin ningún tipo de habilidades extra que haya recibido el permanente mientras estaba en juego).\n\nImportante: modificaciones de fuerza o resistencia NO se copian, por NO ser “habilidades” (Ver “habilidades, página 27).Las copias de otros permanentes también copian el coste de oro de ese permanente.\n\n• Si se fuera a copiar un permanente que ha copiado OTRO permanente previamente, se estará copiando LO COPIADO por el primer “copiador” jugado (puesto que YA ES UNA COPIA, ha dejado de ser la versión original)",
+    "content": "Palabra clave que indica que se está creando/generando una ficha/token. Las copias cuando dejan de estar en “En Juego” llegan a la zona correspondiente de “Fuera de juego” y luego desaparecen. Una copia hecha de otro permanente, entra en juego como la versión default de esa carta (es decir, sin ningún tipo de habilidad extra que haya recibido el permanente mientras estaba en juego. Es una copia tal cual de la carta como está impresa).",
     "keywords": [
       "glosario",
       "definición",
@@ -1484,7 +1484,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Coste",
-    "content": "Un coste es algo que debes pagar para jugar una carta, o activar una habilidad en caso que lo requiera. El coste puede ser de Oro, vida, destruir, descartar, mover de zona o que cumplas una determinada interacción, entre otros. En caso de NO contar con los recursos necesarios para pagar ese coste, no se podrá jugar la orden o activar la habilidad (ejemplo: no podremos activar “Recuerdo Amoroso” si estamos en 2 o menos vidas).",
+    "content": "Un coste es algo que debes pagar para jugar una carta, activar o disparar una habilidad en caso que lo requiera. El coste puede ser de Oro, vida, destruir, descartar, mover de zona o que cumplas una determinada interacción, entre otros.",
     "keywords": [
       "glosario",
       "definición",
@@ -1498,7 +1498,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Coste adicional",
-    "content": "Algunas cartas requerirán un coste adicional para ser jugadas. Debes pagar tanto el coste de Oro especificado que está en la esquina superior izquierda de la carta, como su coste adicional, de lo contrario no puedes apilar la orden, es decir, no podrás jugarla.\n\n• Algunos costes adicionales son opcionales. En ese caso, no será obligatorio pagar el coste adicional, sino que esté será una alternativa que, por lo general, otorga un beneficio extra a la carta que queremos jugar.",
+    "content": "Algunas cartas te dicen que tienen un coste adicional. Para jugar una carta o activar una habilidad que indique esto, debes pagar tanto el coste de Oro especificado que está en la esquina superior derecha de la carta, como su coste adicional, de lo contrario no puedes apilar la Orden o efecto. Si no puedes cumplir un coste adicional, se considera que nunca has puesto la orden en la pila. Si un efecto de reemplazo hubiese reemplazado la condición de activación (por ejemplo, destruiste un permanente como coste de activación, y hay un efecto de reemplazo interviniendo de forma tal que no pueden ocurrir destrucciones) se considera igualmente que el coste de activación fue cumplido al momento de activarse, por lo que el efecto se podrá en pila correctamente.",
     "keywords": [
       "glosario",
       "definición",
@@ -1517,7 +1517,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Curar",
-    "content": "Palabra clave de efecto estático. Cuando la unidad con curar hace daño, hará que el controlador gane vidas igual al daño realizado.\n\n• Si varias fuentes con curar hacen daño al mismo tiempo, ocasionan eventos de ganancia de vida separados.\n\n• Si estás en una situación de combate donde recibes suficiente daño para llegar a 0 puntos de vida, pero una unidad aliada con Curar ha bloqueado, la ganancia de vida ocurre al mismo tiempo que recibes el daño, por lo tanto podrías no perder la partida..Si la habilidad estuviera repetida varias veces en la unidad, la misma se considera que no es acumulable. Es decir, no ganarás más vidas debido a ese motivo, ya que el daño se considera que fue hecho una única vez, y se gana vidas en relación a eso y solo eso.",
+    "content": "Palabra clave de efecto estático. Cuando la unidad con curar hace daño, hará que el controlador gane X cantidad de vidas igual al daño realizado. Si varias fuentes con curar hacen daño al mismo tiempo, ocasionan eventos de ganancia de vida separados. Si estás en una situación de combate donde recibes suficiente daño para llegar a 0 puntos de vida, pero una unidad tuya con Curar ha bloqueado, la ganancia de vida ocurre al mismo tiempo que recibes el daño, por lo tanto podrías no perder la partida (según cuanto hayas podido curarse y cuánto daño te ha pasado a tus puntos de vida).",
     "keywords": [
       "glosario",
       "definición",
@@ -1545,7 +1545,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Daño acumulado",
-    "content": "Este concepto nos hace referencia al hecho de que las unidades no alteran su valor de resistencia al recibir daño, sino que guardan un registro de haber recibido X cantidad de daño. Esta acumulación es eliminada en la Fase de Purificación.",
+    "content": "Este concepto nos hace referencia al hecho de que las unidades no alteran su valor de resistencia al recibir daño, sino que guardan un registro de haber recibido X cantidad de daño. Esta acumulación es eliminada en la fase de purificación.",
     "keywords": [
       "glosario",
       "definición",
@@ -1560,7 +1560,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Daño de combate",
-    "content": "Este concepto hace referencia al daño que las unidades realizan cuando atacan, bloquean, combaten o luchan. Esto ocurre sea el momento del turno donde sea que ocurra. Esto EXCLUYE los daños de habilidades que se realizan donde la unidad es fuente de la habilidad.\n\nImportante: Todo el daño de combate que haya sido asignado se hace de manera simultánea. No se resuelve por partes ni en momentos separados dentro del mismo paso de daño. Si una unidad va a recibir daño de combate de múltiples fuentes al mismo tiempo, ese daño se considera un único evento de daño recibido, aunque provenga de varias fuentes.",
+    "content": "Este concepto hace referencia al daño que las unidades realizan cuando atacan, bloquean, combaten o luchan. Esto ocurre sea el momento del turno donde sea que ocurra. Esto EXCLUYE los daños de habilidades que se realizan donde la unidad es fuente de la habilidad.",
     "keywords": [
       "glosario",
       "definición",
@@ -1575,7 +1575,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Daño letal",
-    "content": "Este concepto hace referencia a que una unidad va a recibir o ha recibido un daño igual o mayor a su resistencia, es decir, suficiente para destruirla. Usualmente, la carta morirá y acabará en el Descarte, aunque no es necesario que muera para que sea considerado daño letal (hay efectos que podrían llegar a salvarla).",
+    "content": "Este concepto hace referencia a que una unidad ha recibido un daño igual o mayor a su resistencia. Usualmente, la carta morirá y acabará en el descarte, aunque no es necesario que muera para que sea considerado daño letal (hay efectos que podrían llegar a salvarla).",
     "keywords": [
       "glosario",
       "definición",
@@ -1595,7 +1595,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Derrotado",
-    "content": "Palabra clave de habilidad disparada en juego qué ocurre cuando un permanente muere (es decir, va del Campo al Descarte). Para disparar se debe chequear que efectivamente haya ido directo al Descarte, caso contrario el efecto de derrotado no disparará.\n\n• Al momento de ir al descarte, el derrotado chequea las estadísticas del permanente tal cual estaba en el campo antes de morir.",
+    "content": "Palabra clave de habilidad disparada en juego qué ocurre cuando un permanente muere (es decir, va del Campo al Descarte). Para disparar se debe chequear que efectivamente haya ido directo al Descarte, caso contrario el efecto de derrotado no disparará. . Al momento de ir al descarte, el derrotado chequea las estadísticas del permanente tal cual estaba en el campo antes de morir.",
     "keywords": [
       "glosario",
       "definición",
@@ -1612,7 +1612,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Derrumbar",
-    "content": "Palabra clave que hace referencia a que un jugador coloca cartas del tope de su Reino en el descarte (conocido también como milleo).\n\n• En caso de hacer referencia a cartas de Bóveda, se denominará “Derrumbar Bóveda”.",
+    "content": "Palabra clave que hace referencia a que un jugador coloca cartas del tope de su Reino en el descarte (conocido también como milleo).",
     "keywords": [
       "glosario",
       "definición",
@@ -1636,7 +1636,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Desafiante",
-    "content": "siempre que una unidad con “Desafiante” ataque, el controlador elige hasta una unidad rival objetivo, que pudiera bloquearla, para que DEBA bloquearla en ese combate.\n\n• Dispara un trigger en el que el jugador hace objetivo.\n\n• NO debe ser el único bloqueador necesariamente: El jugador defensor podrá bloquear con múltiples unidades a esa misma unidad con “Desafiante” si puede y quiere.\n\n• La unidad rival objetivo del “Desafiante” puede NO CUMPLIR las condiciones para bloquear, en cuyo caso podrá bloquear libremente a otros atacantes en ese combate.\n\n• Si múltiples unidades con “Desafiante” hacen objetivo a la misma unidad para que las bloquee, el jugador defensor ELIGE a cuáles de esas bloqueará.",
+    "content": "siempre que una unidad con “Desafiante” ataque, el controlador elige hasta una unidad rival objetivo. Esa unidad debe bloquearla este combate si puede. Dispara un trigger en el que el jugador hace objetivo. . NO debe ser el único bloqueador necesariamente: El jugador defensor podrá bloquear con múltiples unidades a esa misma unidad con “Desafiante” si puede y quiere.. La unidad rival objetivo del “Desafiante” puede NO CUMPLIR las condiciones para bloquear, en cuyo caso podrá bloquear libremente otros atacantes ese combate.",
     "keywords": [
       "glosario",
       "definición",
@@ -1674,7 +1674,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Descartar",
-    "content": "Es tomar una carta de tu mano y ponerla en tu Descarte. Si un efecto o una orden te obliga a descartar, podrás elegir qué cartas descartar, a menos que un efecto u orden diga lo contrario.\n\n• Si tienes más de siete cartas en la mano durante tu propia Fase de Purificación, tienes que descartar hasta tener siete cartas como máximo.",
+    "content": "Es tomar una carta de tu mano y ponerla en tu descarte. Si un efecto o una orden te obliga a descartarte, podrás elegir qué cartas descartar, a menos que un efecto o la orden diga lo contrario. Si tienes más de siete cartas en la mano durante tu propia Fase de Purificación, tienes que descartar hasta tener siete cartas como máximo.",
     "keywords": [
       "glosario",
       "definición",
@@ -1708,7 +1708,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Deseos",
-    "content": "Opciones que pueden ser elegidas sólo una vez en la partida. Se indican con un símbolo redondo azul con un número. Pueden ser elegidos en cualquier orden.\n\n• Si un permanente con “Deseos” sale del campo y vuelve a entrar, los deseos pueden volver a ser elegidos (por ser un NUEVO permanente).",
+    "content": "Opciones que pueden ser elegidas SÓLO una vez en la partida. Se indican con un símbolo redondo azul con un número. Pueden ser elegidos en cualquier orden. Si un permanente con “Deseos” sale del campo y vuelve a entrar, los deseos pueden volver a ser elegidos (por ser un NUEVO permanente)",
     "keywords": [
       "glosario",
       "definición",
@@ -1722,7 +1722,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Despertar",
-    "content": "Habilidad activada propia de unidades. Pagando el coste de Despertar (siempre es 2 de oro + descartar una carta), la unidad gana dos contadores +1+1 y se convierte en Realeza. No pierde ninguna de sus otras características, solo se le agrega la Realeza al tipo de unidad. Puede activarse sólo una vez.\n\n• Si tuviéramos una unidad “Despierta” (es decir, ya Realeza) y quisiéramos “despertar” una con el mismo nombre, tendremos que elegir cuál de las dos quedará en el campo. Esta decisión sucede EN RESOLUCIÓN del Despertar (es decir, al resolver satisfactoriamente el Despertar de la nueva realeza, pero ANTES de que queden en juego ambas juntas. Por ende, NUNCA SE VERÁN EN JUEGO A LA VEZ). Si elegimos dejar en juego la última unidad transformada en Realeza, la que ya estaba en juego es destruida, es decir, va del campo al Descarte. Si por el contrario, decidimos dejar en juego la que YA estaba en el campo, la que iba a transformarse satisfactoriamente es la que es destruida.\n\n- Si la habilidad de “Despertar” de una unidad fuera cancelada, NO podrá volver a activarse, por más que no resolviera satisfactoriamente (sólo puede ser activada una vez por partida).",
+    "content": "Habilidad activada propia de unidades. Pagando el coste de Despertar (siempre es 2 de oro + descartar una carta), la unidad gana dos contadores +1+1 y se convierte en Realeza. No pierde ninguna de sus otras características, solo se le agrega la Realeza al tipo de unidad. Puede activarse sólo una vez.. Si tuviéramos una unidad “Despierta” (es decir, ya Realeza) y quisiéramos “despertar” una con el mismo nombre, tendremos que elegir cuál de las dos quedará en el campo. Esta decisión sucede EN RESOLUCIÓN del Despertar (es decir, al resolver satisfactoriamente el Despertar de la nueva realeza, pero ANTES de que queden en juego ambas juntas. Por ende, NUNCA SE VERÁN EN JUEGO A LA VEZ). Si elegimos dejar en juego la última unidad transformada en Realeza, la que ya estaba en juego es destruida, es decir, va del campo al Descarte. Si por el contrario, decidimos dejar en juego la que YA estaba en el campo, la que iba a transformarse satisfactoriamente es la que es destruida.Si la habilidad de “Despertar” de una unidad fuera cancelada, NO podrá volver a activarse, por más que no resolviera satisfactoriamente (sólo puede ser activada una vez por partida).",
     "keywords": [
       "glosario",
       "definición",
@@ -1740,7 +1740,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Destruir o morir",
-    "content": "Cuando un permanente se mueve desde el Campo a un Descarte, se considera que ha muerto.\n\n• Una unidad puede ser “destruida” (lo que se considera también morir) o bien morir por otros métodos sin ser “destruida”, (cómo por contadores negativos o efectos -X/-X).\n\n• Las unidades son destruidas cuando reciben una cantidad de daño igual o mayor que su Resistencia.\n\n• Las unidades mueren (sin considerarse que fueron destruidas) cuando reciben contadores negativos o -X/-X igual o mayor a la resistencia de la unidad.\n\n• Los permanentes pueden ser destruidos por el efecto de un objeto que destruya directamente.\n\n• Si una orden o efecto requiere información de un permanente que dejó el campo, se utiliza la última información conocida de ese permanente mientras estaba en el campo (Ver “Permanente, página 55)",
+    "content": "Cuando un permanente se mueve desde el Campo a un Descarte, se considera que ha muerto. . Una unidad puede ser “destruida” (lo que se considera también morir) o bien morir por otros métodos sin ser “destruida”, (cómo por contadores negativos o efectos -X/-X). . Las unidades son destruidas cuando reciben una cantidad de daño igual o mayor que su Resistencia. . Las unidades mueren (sin considerarse que fueron destruidas) cuando reciben contadores negativos o -X/-X igual o mayor a la resistencia de la unidad. . Los permanentes pueden ser destruidos por el efecto de un objeto que destruya directamente.",
     "keywords": [
       "glosario",
       "definición",
@@ -1758,7 +1758,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Destruir (efecto de activación)",
-    "content": "Es una palabra clave de habilidad activada. Puedes destruir el permanente para activar su habilidad especificada después de los dos puntos (“:”)",
+    "content": "Es una palabra clave de habilidad activada. Puedes destruir el permanente para activar su habilidad especificada después de los dos puntos.",
     "keywords": [
       "glosario",
       "definición",
@@ -1774,7 +1774,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Disipar",
-    "content": "Palabra clave de efecto disparado. El controlador del permanente con “Disipar” debe remover un “Contador de Disipar” de ese permanente AL INICIO de CADA UNO de sus turnos. Cuando quite el último, pone el permanente en el fondo y dispara su “Habilidad de Disipar”.\n\n• Ejemplo: una unidad con “Disipar 2: crea una ficha de tesoro” entrará al campo con 2 “Contadores de Disipar” y, una vez removido el último, será puesto en el fondo del Reino y disparará su “Habilidad de Disipar” (“crea una ficha de tesoro”)\n\n• Al remover el último “Contador de Disipar”, dispara un trigger de “Cuando se quite el último contador, pon el permanente en el fondo y dispara su habilidad”. Si este trigger fuera cancelado, el permanente queda en juego y su “Habilidad de Disipar” no dispara.\n\n• Un permanente puede GANAR contadores de Disipar y una “Habilidad de Disipar” (como con la carta “Deseo Encerrar la Entidad”).\n\n• Si un permanente tuviera MÚLTIPLES “Habilidades de Disipar”, disparan todas una vez removidos TODOS los contadores de Disipar del permanente (independientemente de cuántos contadores pusiera cada habilidad individual).",
+    "content": "Palabra clave de efecto disparado. El controlador del permanente con “Disipar” debe remover un “Contador de Disipar” de ese permanente AL INICIO de CADA UNO de sus turnos. Cuando quite el último, pone el permanente en el fondo y dispara su “Habilidad de Disipar”.\n\n. Ejemplo: una unidad con “Disipar 2: crea una ficha de tesoro” entrará al campo con 2 “Contadores de Disipar” y, una vez removido el último, será puesto en el fondo del reino y disparará su “Habilidad de Disipar” (“crea una ficha de tesoro”)\n\n. Al remover el último “Contador de Disipar”, dispara un trigger de “Cuando se quite el último contador, pon el permanente en el fondo y dispara su habilidad”. Si este trigger fuera cancelado, el permanente queda en juego y su “Habilidad de Disipar” no dispara.\n\n. Un permanente puede GANAR contadores de Disipar y una “Habilidad de Disipar” (como con la carta “Deseo Encerrar la Entidad”.\n\n. Si un permanente tuviera MÚLTIPLES “Habilidades de Disipar”, disparan todas una vez removidos TODOS los contadores de Disipar del permanente (independientemente de cuántos contadores pusiera cada habilidad individual).",
     "keywords": [
       "glosario",
       "definición",
@@ -1808,7 +1808,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Dureza",
-    "content": "Palabra clave de habilidad estática. Una unidad con Dureza recibe 1 punto menos de daño de cualquier unidad con la que combate (ver “Combate, página 39).",
+    "content": "Es una palabra clave de una habilidad estática. Una unidad con Dureza recibe 1 punto menos de daño de cualquier unidad con la que combata.",
     "keywords": [
       "glosario",
       "definición",
@@ -1822,7 +1822,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Elige 1",
-    "content": "Cuando veas “Elige 1:” en una carta, tienes que elegir una de las opciones que haya en el texto de la carta cuando vayas a jugarla, o bien cuando vayas a activar alguna de sus habilidades, o para poner en pila una habilidad disparada.\n\n• La elección ocurre antes de que la orden o el efecto entren en la pila.\n\n• En el caso de que haya elegido más de una opción, se resolverán siguiendo el mismo orden de cómo están escritas en la carta.",
+    "content": "Cuando veas “Elige 1:” en una carta, tienes que elegir una de las habilidades que haya en el texto de la carta cuando vayas a jugarla, o bien cuando vayas a activar alguna de sus habilidades. Elige bien, porque si te arrepientes no podrás cambiar de opinión y elegir otra cosa. Este evento ocurre antes de que la orden o el efecto entren en la pila. En el caso de que haya elegido más de una opción, se resolverán siguiendo el mismo orden de cómo están escritas en la carta.",
     "keywords": [
       "glosario",
       "definición",
@@ -1840,7 +1840,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Efecto",
-    "content": "Un efecto es un objeto que se coloca en la pila como resultado de una habilidad. Cuando se apila una habilidad activada o habilidad disparada, puede crear uno o más efectos.\n\n• Cuando se habla de “Cancelar un efecto”, se está englobando tanto a efectos disparados como activados.",
+    "content": "Un efecto es un objeto que se coloca en la pila como resultado de una habilidad. Cuando se apila una habilidad activada o habilidad disparada, puede crear uno o más efectos. Algunos efectos pueden generar habilidades a los permanentes, este tipo de efectos están indicados con las palabras (“tiene”, “tienen”, “gana” o “ganan\"). Cuando se habla de “Cancelar un efecto”, se está englobando tanto a efectos disparados como activados.",
     "keywords": [
       "glosario",
       "definición",
@@ -1899,7 +1899,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Efecto de reemplazo",
-    "content": "Estos efectos son estáticos, por lo que no generan pila. Reemplazan la habilidad en cuestión al ocurrir un determinado evento.\n\n• Se considera que nunca ocurrió ese otro evento que fue reemplazado.\n\n• Si el efecto de reemplazo interactuara con un coste de activación, dicho coste de activación se considerará igualmente que fue pagado correctamente (por lo que podrá activarse sin problemas).",
+    "content": "Estos efectos son estáticos, por lo que no generan pila. Reemplazan la habilidad en cuestión al ocurrir un determinado evento (y el reemplazo es algo que ocurre una sola vez). Se considera que nunca ocurrió ese otro evento que fue reemplazado. Si el efecto de reemplazo interactuara con un coste de activación, dicho coste de activación se considerará igualmente que fue pagado correctamente (por lo que podrá activarse sin problemas).",
     "keywords": [
       "glosario",
       "definición",
@@ -1956,7 +1956,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "En Supervivencia",
-    "content": "Palabra clave de efecto de reemplazo cuando el jugador tiene 5 o menos vidas.",
+    "content": "Palabra clave de efecto estático que ocurre mientras el jugador tiene 5 o menos vidas.",
     "keywords": [
       "glosario",
       "definición",
@@ -1989,7 +1989,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Envenenado",
-    "content": "Palabra clave de habilidad estática que puede ganar una unidad. Una unidad envenenada gana otro contador -1/-1 al inicio de cada turno del controlador de dicha unidad. Esto sucede como un efecto disparado, el cual chequea, al momento de resolver, que la unidad tenga al menos un contador -1/-1 todavía presente en la unidad envenenada.\n\n• Si una unidad envenenada pierde todos sus contadores -1/-1, pierde la habilidad estática de estar envenenado, y no ganará ningún contador -1/-1. En cualquier momento del turno donde la unidad dejase de tener contadores -1/-1, también perdería dicha habilidad estática de envenenamiento.\n\n• Esta habilidad solo puede estar presente una vez en una unidad, es decir, no es acumulable. Si se envenena a una unidad ya envenenada, solo ganará el contador negativo.",
+    "content": "Palabra clave de habilidad estático que puede ganar una unidad. Una unidad envenenada gana otro contador -1/-1 al principio de cada turno del jugador que es controlador de dicha unidad. Eso es un efecto disparado, y el cual chequea, al momento de resolver, que la unidad tenga al menos un contador -1/-1 todavía presente en la unidad envenenada. Si ya no posee contadores -1/-1, pierde la habilidad estática de estar envenenado, y no gana ningún contador -1/-1. A su vez, en cualquier momento del turno donde la unidad dejase de tener contadores -1/-1, también perdería dicha habilidad estática de envenenamiento. Esta habilidad solo puede estar presente una vez en una unidad, es decir, no es acumulable. Si se envenena a una unidad ya envenenada, solo ganará el contador negativo.",
     "keywords": [
       "glosario",
       "definición",
@@ -2003,7 +2003,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Erosión X",
-    "content": "Habilidad estática de palabra clave, presente en cartas de monumento. Un monumento solo puede tener hasta X contadores de Erosión, donde X es lo estipulado por el texto de esa carta. Una vez que tiene esa cantidad, el monumento es enviado automáticamente al Descarte (este evento no genera pila).",
+    "content": "Habilidad estática de palabra clave. Un monumento solo puede tener hasta X contadores de Erosión, donde X es lo estipulado por el texto de esa carta. Una vez que tiene esa cantidad, el monumento es enviado automáticamente al descarte (este evento no genera pila).",
     "keywords": [
       "glosario",
       "definición",
@@ -2038,7 +2038,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Evasión",
-    "content": "Habilidad estática de palabra clave. La unidad con esta habilidad no puede ser bloqueada excepto por unidades que tengan también Evasión, o Vigía.",
+    "content": "Habilidad estática de palabra clave. La unidad con esta habilidad no puede ser bloqueada a menos que la otra unidad tenga también Evasión o tenga Vigía.",
     "keywords": [
       "glosario",
       "definición",
@@ -2104,7 +2104,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Ficha",
-    "content": "También denominadas “tokens”, son cartas que no existen dentro del juego de forma previa. Es decir, no están en nuestro mazo, ni el sidedeck. Las fichas, al igual que las copias, al abandonar las zonas de “En Juego” o Campo, llegan a la zona correspondiente (por ej: Descarte, Averno, mano, Reino) y luego desaparecen.\n\n• Todas las fichas creadas tienen coste 0 (cero), a menos que sean copias de otros permanentes. Las fichas que son copias de una unidad, arma o monumento copian también su coste.\n\n• Las fichas pueden representarse con cualquier elemento físico, sea un dado o una moneda, o una carta distinta, mientras todos los jugadores estén de acuerdo en qué representa.\n\n• Las fichas de tesoro no poseen un valor de Bóveda.\n\n• Las fichas de unidad creadas (que no son copias de otros permanentes con nombres propios) tendrán como “nombre” el mismo subtipo de unidad del cual son parte. Ésto incluye todas las versiones de ficha del mismo subtipo (Ejemplo: una ficha de unidad insecto 3/2 tendrá de nombre “Insecto”, al igual que otra ficha de unidad insecto 1/1).",
+    "content": "También denominadas tokens, son cartas que no existen dentro del juego de forma previa. Es decir, no están en nuestro mazo, ni el sidedeck; es un objeto que se puede representar con cualquier elemento físico, sea un dado o una moneda, o una carta distinta. Lo importante es que todos los jugadores entiendan perfectamente que representa. Las fichas, al igual que las copias, al abandonar las zonas de “En Juego”, llegan a la zona correspondiente (por ej: descarte, averno, mano, mazo) y luego desaparecen.",
     "keywords": [
       "glosario",
       "definición",
@@ -2128,7 +2128,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Frenesí",
-    "content": "Habilidad estática de palabra clave. Una unidad con Frenesí puede atacar el mismo turno que entra bajo tu control.",
+    "content": "Habilidad estática de palabra clave que hay en algunas unidades. Una unidad con el efecto de Frenesí puede atacar tan pronto como entra bajo tu control.",
     "keywords": [
       "glosario",
       "definición",
@@ -2250,7 +2250,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Generar",
-    "content": "Palabra clave que se utiliza para explicar que se está generando Oro. Usualmente se realiza a través de Agotar un tesoro, aunque algunas habilidades podrían generar Oro de otras formas (por ejemplo Lluvia de oro).",
+    "content": "Palabra clave que se utiliza para explicar que se está creando Oro. Usualmente se realiza a través de Agotar un tesoro, aunque algunas habilidades podrían generar Oro también (por ejemplo Lluvia de oro).",
     "keywords": [
       "glosario",
       "definición",
@@ -2271,7 +2271,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Guardián",
-    "content": "Palabra clave de efecto estático. Si esta unidad está en la Zona de Combate al final de la Fase de Combate por haber sido declarada como atacante en la subfase de declaración de atacantes, regresala a la Zona de Formación (queda excluido que se encuentre en la Zona de Combate por haber sido utilizada en la declaración de una lucha con un arma). Habilidades estáticas acumulables: Habilidades estáticas que no se acumulan: Curar, Arrollar, Atracción, Temible, Centinela, Vigía, Guardián, Envenenado, Evasión, Fantasmal, Frenesí, Letal, Protección, Sorpresivo. Habilidades estáticas que si se acumulan: Apoyo, Furia, Dureza, Oler sangre.",
+    "content": "Palabra clave de efecto estático. Si esta unidad está en la Zona de Combate al final de la Fase de Combate por haber sido declarada como atacante en la subfase de declaración de atacantes, regresala a la Zona de Formación (queda excluido que se encuentre en la Zona de Combate por haber sido utilizada en la declaración de una lucha con un arma).",
     "keywords": [
       "glosario",
       "definición",
@@ -2285,7 +2285,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Hipnotizar",
-    "content": "Palabra clave de efecto disparado. La unidad hipnotizada no puede atacar ni bloquear hasta el próximo turno del dueño de la fuente que la hipnotizó, y gana un contador de Hipnosis. Cuando gane el tercero, el jugador hipnotizándola toma el control de esa unidad, mientras no sea un Tritón.",
+    "content": "No puede atacar ni bloquear hasta tu próximo turno (del jugador que hipnotizó) y gana un contador de Hipnosis. Cuando gane el tercero, toma el control de esa unidad si no es un Tritón.",
     "keywords": [
       "glosario",
       "definición",
@@ -2299,7 +2299,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Hurto",
-    "content": "Habilidad disparada de palabra clave. La unidad con esta habilidad, cuando hace daño de combate a un jugador, hace que ese jugador deba descartar una carta de su mano. Esta habilidad es acumulable.",
+    "content": "Habilidad disparada de palabra clave. La unidad con esta habilidad, cuando hace daño de combate a un jugador, hace que ese jugador deba descartar una carta de su mano.",
     "keywords": [
       "glosario",
       "definición",
@@ -2313,7 +2313,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Indestructible",
-    "content": "Palabra clave de habilidad estática. El permanente con esta habilidad no puede ser destruido. Nota: aún puede ser objetivo de órdenes o efectos que INTENTEN destruir, que simplemente fallarán.",
+    "content": "Palabra clave de habilidad estática. El permanente con esta habilidad no puede ser destruido.",
     "keywords": [
       "glosario",
       "definición",
@@ -2328,7 +2328,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Ininterrumpible",
-    "content": "Palabra clave que indica que la orden NO puede ser interrumpida. Nota: aún puede ser objetivo válido de órdenes o efectos que INTENTEN interrumpir, que simplemente fallarán.",
+    "content": "Una carta con ininterrumpible no puede ser interrumpida por efectos u órdenes que interrumpan.",
     "keywords": [
       "glosario",
       "definición",
@@ -2346,7 +2346,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Interrumpir",
-    "content": "Palabra clave que indica que se está anulando una Orden en la pila, es decir, no se le permite resolver. Cuando una orden es interrumpida en la pila, va al Descarte.",
+    "content": "Palabra clave que indica que se está anulando una Orden en la pila. Cuando una Orden es interrumpida en la pila, va al descarte.",
     "keywords": [
       "glosario",
       "definición",
@@ -2452,7 +2452,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Letal",
-    "content": "Palabra clave que indica que una unidad con esta habilidad estática, al hacer cualquier cantidad de daño a otra, este realizando daño letal (es decir, se destruirá dicha unidad que recibió el daño). Normalmente, la fuerza de una unidad debe superar la resistencia de otra para destruirla, pero esta habilidad cambia esto..Cambia la forma también en que una unidad asigna daño a otras unidades: -Si tiene la habilidad Arrollar, asigna solo 1 daño a la unidad bloqueadora y el resto ya traspasa a la vida del jugador que está siendo atacado. -Si hay múltiples bloqueadores, con asignar solo 1 daño a cada uno es suficiente para destruirlas.",
+    "content": "Palabra clave que indica que una fuente con esta habilidad estática, al hacer cualquier cantidad de daño a otra, este realizando daño letal (es decir, se destruirá dicha unidad que recibió el daño). Normalmente, la fuerza de una unidad debe superar la resistencia de otra para destruirla, pero esta habilidad cambia esto. .Cambia la forma también en que una unidad asigna daño a otras unidades: -Si tiene la habilidad Arrollar, asigna solo 1 daño a la unidad bloqueadora y el resto ya traspasa a la vida del jugador que está siendo atacado. -Si hay múltiples bloqueadores, con asignar solo 1 daño a cada uno es suficiente para destruirlas.",
     "keywords": [
       "glosario",
       "definición",
@@ -2570,7 +2570,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Naturalizar",
-    "content": "Palabra clave que indica que el permanente pierde todas sus habilidades. Es decir, pierde todo el texto de habilidades dentro de ella (excepto habilidades que explícitamente definen que no pueden ser naturalizadas, como las de generar Oro). Nota: las habilidades perdidas son las impresas en la carta, y las que haya “ganado” de manera temporal (es decir, NO por algún efecto estático que AÚN permanezca en la mesa).\n\nEjemplo: si un arma equipada da a la unidad “Dureza”, por más que sea naturalizada la unidad, la fuente de la “Dureza” es el arma, por ende continúa teniéndola. O sí un tesoro agotado tiene un contador de “Aplaste”, la fuente del Aplastar es el contador)",
+    "content": "Palabra clave que indica que el permanente objetivo pierde todas sus habilidades (excepto habilidades que explícitamente definen que no pueden ser naturalizadas).",
     "keywords": [
       "glosario",
       "definición",
@@ -2598,7 +2598,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Objetivo",
-    "content": "Palabra clave que indica que un efecto o una orden necesitan de forma obligatoria, en el momento de entrar en pila, señalar un objeto, en juego o fuera de juego, para poder resolver un efecto posterior. Los objetivos pueden ser inválidos si no pueden cumplirse.\n\n• Un objetivo se considera que no puede cumplirse cuando el objeto en cuestión es movido de zona previamente a que se resuelva el efecto (los cambios dentro de las zonas En Juego no hacen perder el target. En cambio que la carta se mueva de una zona En Juego a una Fuera de Juego, si pierde objetivo. Lo mismo ocurre en los cambios entre las zonas Fuera de Juego).\n\n• Si hubiera múltiples objetivos, y algunos de ellos ya no están presentes al momento de la resolución, igual resuelven aquellos que sigan presentes y válidos. Si un efecto u órden ha perdido la totalidad de sus objetivos, se considera que ha fallado (esto incluye efectos/órdenes de varias elecciones).",
+    "content": "Palabra clave que indica que un efecto o una orden necesitan de forma obligatoria, en el momento de entrar en pila, señalar un objeto, en juego o fuera de juego, para poder resolver un efecto posterior. Los objetivos pueden ser inválidos si no pueden cumplirse. Un objetivo se considera que no puede cumplirse cuando el objeto en cuestión es movido de zona previamente a que se resuelva el efecto (los cambios dentro de las zonas En Juego no hacen perder el target. En cambio que la carta se mueva de una zona En Juego a una Fuera de Juego, si pierde objetivo. Lo mismo ocurre en los cambios entre las zonas Fuera de Juego). Si hubiera múltiples objetivos, y algunos de ellos ya no están presentes al momento de la resolución, igual resuelven aquellos que sigan presentes y válidos.",
     "keywords": [
       "glosario",
       "definición",
@@ -2692,7 +2692,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Pacificar",
-    "content": "Palabra clave de habilidad disparada que indica que la unidad no podrá atacar o bloquear en el próximo momento que el controlador pudiera hacerlo (si se eligió “atacar”, no podrá usar esa unidad en su próxima fase de declaración de atacantes. Si se eligió bloquear, no podrá usar esa unidad en su próxima fase de declaración de bloqueadores).",
+    "content": "Palabra clave de habilidad dispara que indica que la unidad objetivo no podrá atacar o bloquear en el próximo momento que el controlador pudiera hacerlo (si se eligió atacar, no podrá usar esa unidad en su próxima fase de declaración de atacantes. Si se eligió bloquear, no podrá usar esa unidad en su próxima fase de declaración de bloqueadores).",
     "keywords": [
       "glosario",
       "definición",
@@ -2742,7 +2742,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Pedramancia X",
-    "content": "coste adicional de una orden de permanente (como unidades o monumentos) que requiere condenar X unidades aliadas de fuerza 1 o menos para ser jugada. Si ese permanente es destruido, las unidades condenadas por el coste adicional regresan al campo.\n\n• Si el permanente con “Pedramancia” es removido del campo sin ser destruido (como condenado o devuelto a la mano), las unidades condenadas por el coste adicional no regresan al campo, quedan condenadas.\n\n• Si la orden de permanente con “Pedramancia” no llegara a resolver (como por ser interrumpida), las unidades condenadas por el coste adicional quedan condenadas.\n\n• La cantidad de unidades de fuerza 1 o menos a condenar por el coste adicional deben ser EXACTAMENTE las que indica la “Pedramancia” de la carta.",
+    "content": "coste adicional de una orden de permanente (como unidades o monumentos) que requiere condenar X unidades aliadas de fuerza 1 o menos para ser jugada. Si ese permanente es destruido, las unidades condenadas por el coste adicional regresan al campo.\n\n. Si es permanente con “Pedramancia” es removido del campo sin ser destruido (como condenado o devuelto a la mano), las unidades condenadas por el coste adicional no regresan al campo, quedan condenadas.\n\n. Si la orden de permanente con “Pedramancia” no llegara a resolver (como por ser interrumpida), las unidades condenadas por el coste adicional quedan condenadas.\n\n. La cantidad de unidades de fuerza 1 o menos a condenar por el coste adicional deben ser EXACTAMENTE las que indica la “Pedramancia” de la carta.",
     "keywords": [
       "glosario",
       "definición",
@@ -2774,7 +2774,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Permanente",
-    "content": "Un permanente es una carta o una ficha En Juego (es decir, en el Campo). Los permanentes permanecen en el campo de batalla indefinidamente. Las cartas o fichas se convierten en permanentes en cuanto entran en juego y dejan de ser permanentes en cuanto un efecto o una regla las ponga fuera de juego.\n\nMuy Importante: Si una orden o efecto requiere información de un permanente que dejó el campo, se utiliza la última información conocida de ese permanente mientras estaba en el campo. (ejemplo 1: si controlamos un “Campeón del clan” 1/1, jugamos una 2/2, dispara su habilidad de “ganar un contador +1+1. En respuesta, nuestro rival juega una orden y le da -2-2 a esa unidad, que muere por ser 0/0. Al momento de resolver la habilidad del “Campeón del clan”, el juego encuentra la última información de la 2/2 siendo 0/0, por ende falla). (ejemplo 2: si el oponente juega una “Balanza de Cadáveres” y controlamos un “Grok, tirador vengativo”, al morir dispara su propia habilidad para hacer 1 daño: su último estado antes de dejar el campo era “ser una unidad”)",
+    "content": "Un permanente es una carta o una ficha En Juego. Los permanentes permanecen en el campo de batalla indefinidamente. Las cartas o fichas se convierten en permanentes en cuanto entran en juego y dejan de ser permanentes en cuanto un efecto o una regla las ponga fuera de juego.",
     "keywords": [
       "glosario",
       "definición",
@@ -2804,7 +2804,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Predicción X",
-    "content": "Ver las X primeras cartas de su Reino (donde X es lo que diga el texto de esa carta). Luego elegirá cuáles pondrá en el fondo y cuáles en el tope (puede colocar todas en el fondo, todas en el tope en el orden deseado, o una cantidad en un lado y otras en otro lado).\n\n• Si fuera a referirse a la Bóveda, dirá “Predicción Bóveda X”.",
+    "content": "Ver las X primeras cartas de su Reino (donde X es lo que diga el texto de esa carta). Luego elegirá cuáles pondrá en el fondo y cuáles en el tope (puede colocar todas en el fondo, todas en el tope en el orden deseado, o una cantidad en un lado y otras en otro lado). . Si fuera a referirse a la Bóveda, dirá “Predicción Bóveda X”.",
     "keywords": [
       "glosario",
       "definición",
@@ -2847,7 +2847,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Prevenir",
-    "content": "La prevención de daño evita que se pueda efectivamente, hacer daño durante una instancia, fase, o turno en particular. También puede prevenirse el daño que se le hiciera a una fuente específica, o que una fuente en particular fuera a hacer.\n\n• En el caso de las armas, no perderán durabilidad al usarse si el daño fue prevenido este turno.\n\n• Cuando se ha prevenido el daño de combate, se considera que no se han producido combates, puesto que no hubo un acto de contrarrestar fuerza y resistencia entre las unidades involucradas.",
+    "content": "La prevención de daño evita que se pueda efectivamente, hacer daño durante una instancia, fase, o turno en particular. También puede prevenirse el daño que se le hiciera a una fuente específica, o que una fuente en particular fuera a hacer.\n. En el caso de las armas, no perderán durabilidad al usarse si el daño fue prevenido este turno.\n. Cuando se ha prevenido el daño de combate, se considera que no se han producido combates, puesto que no hubo un acto de contrarrestar fuerza y resistencia entre las unidades involucradas.",
     "keywords": [
       "glosario",
       "definición",
@@ -2861,7 +2861,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Prioridad",
-    "content": "Como los jugadores pueden activar habilidades y jugar Acciones Rápidas durante el turno del otro jugador, el juego necesita un sistema para asegurar que un solo jugador pueda hacer algo en un determinado momento. La prioridad determina que, en un momento específico, cual es el jugador que puede jugar una Acción o activar una habilidad. El jugador activo (el jugador de quien sea el turno) obtiene la prioridad al comienzo de cada Fase. Cuando obtienes prioridad, puedes jugar una carta, activar una habilidad o pasar (elegir no hacer nada). Si haces algo, entonces la prioridad de jugar algo la tiene tu oponente y así sucesivamente. Si no haces nada, entonces el oponente tiene esa prioridad antes de cambiar de fase. Una vez que ambos no quieren hacer nada en esa fase, entonces se continúa con la siguiente.\n\n• Es posible “Mantener prioridad” al momento de jugar una orden o activar una habilidad, para jugar más órdenes o activar habilidades que se pondrán encima de la primera en la pila (es decir, las últimas jugadas/activadas resolverán primero). Para “mantener prioridad”, el jugador debe COMUNICAR CLARAMENTE Y SIN PAUSAS que va a ejecutar múltiples acciones encadenadas, SIN la intención de ceder prioridad al rival aún.\n\n• Al jugar una o múltiples órdenes o activar habilidades y ceder prioridad al rival, una vez el oponente ceda nuevamente dando el “ok”, el jugador NO PUEDE volver a apilar órdenes o efectos sobre lo jugado. Es decir, lo jugado/activado irá resolviendo mientras el rival da el “ok” a cada una. Si el oponente no decide responder a ninguna de esas órdenes/habilidades activadas, el jugador no tendrá una instancia de apilar nuevas órdenes/habilidades activadas. Esta regla NO APLICA para los EFECTOS DISPARADOS: el jugador puede mandar a la pila múltiples efectos disparados al mismo tiempo. Si un jugador fuera a apilar múltiples órdenes/habilidades activadas reteniendo prioridad, y ya resolviendose la pila ocurriera que una de esas resoluciones hiciese que se dispare un efecto, recuperará la posibilidad de apilar nuevamente.",
+    "content": "Como los jugadores pueden activar habilidades y jugar Acciones Rápidas durante el turno del otro jugador, el juego necesita un sistema para asegurar que un solo jugador pueda hacer algo en un determinado momento. La prioridad determina que, en un momento específico, cual es el jugador que puede jugar una Acción o activar una habilidad. El jugador activo (el jugador de quien sea el turno) obtiene la prioridad al comienzo de cada Fase. Cuando obtienes prioridad, puedes jugar una carta, activar una habilidad o pasar (elegir no hacer nada). Si haces algo, entonces la prioridad de jugar algo la tiene tu oponente y así sucesivamente. Si no haces nada, entonces el oponente tiene esa prioridad antes de cambiar de fase. Una vez que ambos no quieren hacer nada en esa fase, entonces se continúa con la siguiente.\n\n. Es posible “Mantener prioridad” al momento de jugar una orden o activar una habilidad, para jugar más órdenes o activar habilidades que se pondrán encima de la primera en la pila (es decir, las últimas jugadas/activadas resolverán primero). Para “mantener prioridad”, el jugador debe COMUNICAR CLARAMENTE Y SIN PAUSAS que va a ejecutar múltiples acciones encadenadas, SIN la intención de ceder prioridad al rival aún.\n\n. Al jugar una o múltiples órdenes o activar habilidades y ceder prioridad al rival, una vez el oponente ceda nuevamente dando el “ok”, el jugador NO PUEDE volver a apilar órdenes o efectos sobre lo jugado. Es decir, lo jugado/activado irá resolviendo mientras el rival da el “ok” a cada una. Si el oponente no decide responder a ninguna de esas órdenes/habilidades activadas, el jugador no tendrá una instancia de apilar nuevas órdenes/habilidades activadas.\n\nEsta regla NO APLICA para los EFECTOS DISPARADOS: el jugador puede mandar a la pila múltiples efectos disparados al mismo tiempo, e ir apilando en medio. Si un jugador fuera a apilar múltiples órdenes/habilidades activadas, y una de ella hiciera disparar un efecto, recupera la posibilidad de apilar nuevamente.",
     "keywords": [
       "glosario",
       "definición",
@@ -2894,7 +2894,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Protección",
-    "content": "El permanente que recibió Protección no puede ser objetivo. Un objetivo debe seguir siendo válido al momento de resolver la orden o efecto que le hizo objetivo, por lo tanto, darle protección a un permanente que fue objetivo de algo, convertirá ese objetivo en inválido/ilegal (es decir, hace fallar al efecto/orden que le había hecho objetivo originalmente antes de que tuviera Protección).",
+    "content": "El permanente que recibió Protección no puede ser objetivo. Un objetivo debe seguir siendo válido al momento de resolver la orden o efecto que le hizo objetivo, por lo tanto, darle protección a un permanente que fue objetivo de algo, convertirá ese objetivo en inválido.",
     "keywords": [
       "glosario",
       "definición",
@@ -2960,7 +2960,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Realeza",
-    "content": "La ‘Realeza’ es un supertipo especial que tienen algunas cartas. Sólo puede haber una copia de cada permanente con Realeza, en cada lado del campo (ejemplo: solo podremos controlar 1 copia de “Sombra del desierto” a la vez).\n\n• Cuando un permanente con Realeza fuera a entrar al campo, y ya controlamos otro permanente con el subtipo Realeza con el mismo nombre de esa carta, el jugador debe elegir cuál quiere que permanezca en juego y cuál deberá ser enviado al descarte.\n\n• Si dos o más Realezas de un mismo nombre entrarán al campo al mismo tiempo (resolución de un efecto), se elige cual de ellas entra al campo y las demás se envían al descarte (se considera que nunca entraron al campo, por lo que no dispara ninguna aparición en juego o similares).\n\n• Si se eligiera mantener en el campo el nuevo permanente, y enviar al descarte el que YA estaba en juego, este se enviará del campo al Descarte (dispara efectos como Derrotado). Si se eligiera, por el contrario, mantener el que YA estaba en juego, el nuevo permanente recién jugado irá al Descarte sin ser destruido (ya que nunca llegó a estar en el campo). Lo mismo aplica si dos permanentes Realeza del mismo nombre fueran a entrar a nuestro campo de manera simultánea: el envío al Descarte NO cuenta como “destruido”, puesto que nunca llegó a estar en juego en el caso de quedarse con la copia ya en juego y enviar al descarte la que se jugó en la pila.\n\n• Las Acciones Realeza, son acciones especiales que, en caso de controlar una unidad realeza al momento de jugarlas, costarán 1 oro menos, y mientras controlemos una unidad realeza, serán Ininterrumpibles.",
+    "content": "La ‘Realeza’ es un supertipo especial que tienen algunas cartas. Sólo puede haber una copia de cada permanente con Realeza, en cada lado del campo (ejemplo: solo podremos controlar 1 copia de “Sombra del desierto” a la vez). . Cuando un permanente con Realeza fuera a entrar al campo, y ya controlamos otro permanente con el subtipo Realeza con el mismo nombre de esa carta, el jugador debe elegir cuál quiere que permanezca en juego y cuál deberá ser enviado al descarte. . Si se eligiera mantener en el campo el nuevo permanente, y enviar al descarte el que YA estaba en juego, este se enviará del campo al Descarte (dispara efectos como Derrotado). Si se eligiera, por el contrario, mantener el que YA estaba en juego, el nuevo permanente recién jugado irá al Descarte sin ser destruido (ya que nunca llegó a estar en el campo). Lo mismo aplica si dos permanentes Realeza del mismo nombre fueran a entrar a nuestro campo de manera simultánea: el envío al Descarte NO cuenta como “destruido”, puesto que nunca llegó a estar en juego en el caso de quedarse con la copia ya en juego y enviar al descarte la que se jugó en la pila. . Las Acciones Realeza, son acciones especiales que, en caso de controlar una unidad realeza al momento de jugarlas, costarán 1 oro menos, y mientras controlemos una unidad realeza, serán Ininterrumpibles.",
     "keywords": [
       "glosario",
       "definición",
@@ -2974,7 +2974,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Reaparecer",
-    "content": "Palabra clave que indica que la carta que ha sido objetivo por este tipo de efecto, es enviada al Averno (es decir, condenada) y luego regresa inmediatamente al campo de batalla (de esta manera, la carta se considera un nuevo permanente. Es decir, pierde contadores, estados con los cuales haya sido afectado, etc).",
+    "content": "Palabra clave que indica que la carta que ha sido objetivo por este tipo de efecto, es enviado al averno y luego regresa inmediatamente al campo de batalla (de esta manera, la carta se considera que se reinicia. Es decir, pierde contadores, estados con los cuales haya sido afectado, etc).",
     "keywords": [
       "glosario",
       "definición",
@@ -3017,7 +3017,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Resguardo",
-    "content": "Palabra clave de habilidad disparada. Cuando un oponente hace objetivo a un permanente aliado con resguardo, esto genera un efecto disparado en la pila. Cuando tenga que resolverse dicho efecto disparado, deberá cumplir una condición indicada en esa habilidad para lograr que la orden o efecto se resuelva exitosamente, sino, será interrumpido o cancelado (falla en resolver). Hay casos que implicarán el pago de un coste determinado (pudiendo así fallar si no puede pagarse), y casos donde simplemente requerirá la aprobación de cumplir la condición requerida.\n\n• Los efectos del permanente no están protegidos por el resguardo. Si el efecto disparado de Resguardo fue cumplido, todavía puede cancelarse/interrumpirse el efecto/orden que hizo objetivo y generó el detonante de la habilidad de resguardo.",
+    "content": "Palabra clave de habilidad disparada. Cuando un oponente hace objetivo a un permanente con resguardo, esto genera un efecto disparado en la pila. Cuando tenga que resolverse dicho efecto disparado, deberá cumplir una condición indicada en esa habilidad para lograr que la orden o efecto se resuelva exitosamente, sino, será interrumpido o cancelado. Hay casos que implicarán el pago de un coste determinado (pudiendo así fallar si no puede pagarse), y casos donde simplemente requerirá la aprobación de cumplir la condición requerida. Los efectos del permanente no están protegidos por el resguardo. Si el efecto disparado de Resguardo fue cumplido, todavía puede cancelarse/interrumpirse el efecto/orden que hizo objetivo y generó el detonante de la habilidad de resguardo.",
     "keywords": [
       "glosario",
       "definición",
@@ -3038,7 +3038,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Resonar",
-    "content": "Palabra clave que aparece en algunas acciones. Representa dos habilidades estáticas: una que funciona mientras la carta está en el descarte de un jugador y otra que funciona mientras la carta está en la pila. \"Resonar\" significa \"Puedes jugar esta carta desde tu descarte descartando una carta como coste adicional\" y \"Si se pagó el coste de Resonar, condena esta carta en lugar de ponerla en cualquier otro lugar cuando fuera a abandonar la pila\".\n\n- Importante: Si la carta de acción tuviera costes adicionales (obligatorios u opcionales) PUEDEN ser pagados al jugarse por Resonar desde el Descarte.",
+    "content": "Palabra clave que aparece en algunas acciones. Representa dos habilidades estáticas: una que funciona mientras la carta está en el descarte de un jugador y otra que funciona mientras la carta está en la pila. \"Resonar\" significa \"Puedes jugar esta carta desde tu descarte descartando una carta como coste adicional\" y \"Si se pagó el coste de Resonar, condena esta carta en lugar de ponerla en cualquier otro lugar cuando fuera a abandonar la pila\". Importante: Si la carta de acción tuviera costes adicionales (obligatorios u opcionales) PUEDEN ser pagados al jugarse por Resonar desde el Descarte.",
     "keywords": [
       "glosario",
       "definición",
@@ -3059,7 +3059,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Revelar",
-    "content": "Palabra clave que es parte de la mecánica propia de la Fase de Recargo, donde siempre se revela la carta del tope de la Bóveda y se pone en la zona de Reserva (excepto que ya no hubiera cartas en dicho mazo). Este efecto no cuenta como Robar.",
+    "content": "Palabra clave que indica que debe mostrarse, a todos los jugadores, la carta del tope del mazo indicado según el efecto a resolver. También es parte de la mecánica propia de la Fase de Recargo, donde siempre se revela la carta del tope de la Bóveda (excepto que ya no hubiera cartas en dicho mazo). Este efecto no cuenta como Robar.",
     "keywords": [
       "glosario",
       "definición",
@@ -3110,7 +3110,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Subir carta a la mano",
-    "content": "Palabra clave que indica que, el permanente al cual se le ha hecho objetivo, debe ser subido a la mano de su dueño.",
+    "content": "Palabra clave que indica que, la carta a la cual se le ha hecho objetivo, debe ser subida a la mano de quien esté aclarado en el texto de la carta. (Si se hace objetivo a un Tesoro convertido en otro tipo de carta, dicha carta es mezclada en la bóveda).",
     "keywords": [
       "glosario",
       "definición",
@@ -3207,7 +3207,7 @@
     "source": "manual",
     "category": "glosario",
     "title": "Vigía",
-    "content": "Habilidad estática de palabra clave. La unidad con esta habilidad puede bloquear el ataque de unidades con Evasión. [1] Wikipedia: https://es.wikipedia.org/wiki/Juego_de_cartas_coleccionables",
+    "content": "Habilidad estática de palabra clave. La unidad con esta habilidad puede bloquear el ataque de unidades con Evasión.",
     "keywords": [
       "glosario",
       "definición",
@@ -3215,5 +3215,197 @@
       "vigía"
     ],
     "page": 76
+  },
+  {
+    "id": "glosario-contador-de-renacimiento",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Contador de Renacimiento",
+    "content": "Una unidad con este contador gana \"si fuera a morir, condénala en su lugar\".",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "contador",
+      "de",
+      "renacimiento"
+    ],
+    "page": 50
+  },
+  {
+    "id": "glosario-destreza",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Destreza",
+    "content": "Siempre que juegues una orden de acción, gana un contador +1+1.",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "destreza"
+    ],
+    "page": 48
+  },
+  {
+    "id": "glosario-durabilidad",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Durabilidad",
+    "content": "La “durabilidad” del arma se reduce cada vez que la unidad equipada luche, o golpee por un ataque en la Fase de Combate del turno (sea atacando o bloqueando). Si la unidad golpea con 0 (cero) de fuerza, igualmente perderá durabilidad el arma. Efectos de prevención de daño evitarán que la durabilidad se gaste. Una vez el arma pierda toda la durabilidad, muere (es decir, es enviada al Descarte. Esto ocurre aunque el arma sea indestructible, al igual que pasa con una unidad indestructible cuando recibe -X/-X o contadores negativos).",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "durabilidad"
+    ],
+    "page": 48
+  },
+  {
+    "id": "glosario-etereo",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Etéreo",
+    "content": "Coste alternativo. Entra como 0/0. Los deseos se combinan en una sola \"Aparición en juego\".",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "etereo"
+    ],
+    "page": 48
+  },
+  {
+    "id": "glosario-fulgor-x",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Fulgor X",
+    "content": "Palabra clave de costo alternativo. Si se paga el costo de Fulgor, entra al campo con frenesí y debe ser destruida al inicio de la próxima fase final. Si la carta tuviera otros costes adicionales obligatorios, deben ser pagados incluso siendo jugada por su coste de Fulgor.",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "fulgor",
+      "x"
+    ],
+    "page": 48
+  },
+  {
+    "id": "glosario-habilidades-estaticas-acumulables",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Habilidades estáticas acumulables",
+    "content": "Habilidades estáticas que no se acumulan: Curar, Arrollar, Atracción, Temible, Centinela, Vigía, Guardián, Envenenado, Evasión, Fantasmal, Frenesí, Letal, Protección, Sorpresivo.\n\nHabilidades estáticas que si se acumulan: Apoyo, Furia, Dureza, Oler sangre.",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "habilidades",
+      "estaticas",
+      "acumulables"
+    ],
+    "page": 48
+  },
+  {
+    "id": "glosario-lucha-arma",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Lucha (Arma)",
+    "content": "Las armas otorgan la posibilidad de hacer luchas entre unidades. Para poder luchar usando un arma, se debe equipar una a una unidad. La unidad debe poder atacar para declarar una lucha contra otra unidad rival objetivo, y al declarar la lucha, avanza hacia la zona de combate (es decir, no podrá combatir en la fase de combate normal del turno). Declarar una lucha con un arma solo podemos hacerlo en una fase central nuestra y con la pila vacía. Las luchas declaradas a través de armas generan pila, pero no pueden ser canceladas. Estos requerimientos especiales para luchar usando Armas NO deben confundirse con las luchas que provienen de efectos que directamente hacen luchar a dos unidades.",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "lucha",
+      "arma"
+    ],
+    "page": 66
+  },
+  {
+    "id": "glosario-lucha-efecto",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Lucha (Efecto)",
+    "content": "Esta palabra clave puede aparecer como \"lucha con la unidad objetivo\" y significa que ambas unidades se hacen daño mutuamente igual a su fuerza. Si una unidad a la que se le indica luchar ya no está en el campo de batalla o ya no es una unidad, no se hace daño. Dos unidades pueden luchar en cualquier fase.",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "lucha",
+      "efecto"
+    ],
+    "page": 54
+  },
+  {
+    "id": "glosario-para",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Para",
+    "content": "Palabra clave que indica que -el texto anterior a esta palabra- es el coste que se debe cumplir para realizar un evento determinado. No se puede realizar ningún tipo de jugada, (dícese disparar habilidades o jugar cartas) en respuesta a que un jugador pague el coste de una carta. También es escrito con “:” como reemplazo del uso de esta palabra.",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "para"
+    ],
+    "page": 48
+  },
+  {
+    "id": "glosario-poner",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Poner",
+    "content": "Es una palabra clave que se utiliza para describir un evento concreto de ciertas habilidades u Órdenes, cuando un efecto requiere usar las palabras “poner”, “ponlo”, “ponla”, “ponlos”, “ponlas” “Pon”, quiere decir que la carta no entra en la pila y se colocan en la zona que pida el efecto u Orden en cuestión. Si por ejemplo tenemos un efecto que dice “pon 2 unidades en el campo de batalla” estas entran al mismo tiempo y disparan su efecto al mismo tiempo también.",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "poner"
+    ],
+    "page": 48
+  },
+  {
+    "id": "glosario-prediccion-boveda-x",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Predicción Bóveda X",
+    "content": "El jugador pueda ver las X primeras cartas de su Bóveda (donde X es lo que diga el texto de esa carta). Luego elegirá cuáles pondrá en el fondo y cuáles en el tope (puede colocar todas en el fondo, todas en el tope en el orden deseado, o una cantidad en un lado y otras en otro lado).",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "prediccion",
+      "boveda",
+      "x"
+    ],
+    "page": 52
+  },
+  {
+    "id": "glosario-profundidad",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Profundidad",
+    "content": "Mientras haya diez o más cartas en tu Descarte.",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "profundidad"
+    ],
+    "page": 48
+  },
+  {
+    "id": "glosario-resurreccion-x",
+    "source": "manual",
+    "category": "glosario",
+    "title": "Resurrección X",
+    "content": "Condena esta carta de tu Descarte: Crea una ficha copia de esta carta de unidad. Activa solo durante tu turno.",
+    "keywords": [
+      "glosario",
+      "definición",
+      "palabra clave",
+      "resurreccion",
+      "x"
+    ],
+    "page": 48
   }
 ]

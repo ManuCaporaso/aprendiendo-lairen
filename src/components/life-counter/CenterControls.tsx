@@ -100,7 +100,7 @@ export function CenterControls({
       </ControlButton>
 
       <span
-        className={`pointer-events-none absolute right-2 top-0.5 text-[8px] uppercase tracking-widest ${
+        className={`pointer-events-none absolute left-2 top-0.5 text-[8px] uppercase tracking-widest ${
           wakeLockActive ? "text-emerald-400/80" : "text-muted/40"
         }`}
         aria-label={wakeLockActive ? "Pantalla bloqueada" : undefined}

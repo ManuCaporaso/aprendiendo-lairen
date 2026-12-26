@@ -97,7 +97,7 @@ export function PlayerPanel({
 
   return (
     <section
-      className={`relative flex-1 overflow-hidden select-none-touch shadow-[inset_0_0_0_1px_rgba(212,175,55,0.18)] ${
+      className={`relative flex-1 min-h-0 overflow-hidden select-none-touch shadow-[inset_0_0_0_1px_rgba(212,175,55,0.18)] ${
         rotated ? "rotate-180" : ""
       }`}
       style={{
@@ -154,22 +154,22 @@ export function PlayerPanel({
       {/* Número y etiquetas */}
       <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center">
         {active && (
-          <span className="mb-1 rounded-full border border-gold/40 bg-black/25 px-3 py-0.5 text-[10px] font-bold uppercase tracking-[0.2em] text-gold-bright">
+          <span className="mb-0.5 rounded-full border border-gold/40 bg-black/25 px-3 py-0.5 text-[10px] font-bold uppercase tracking-[0.2em] text-gold-bright">
             Turno
           </span>
         )}
         <span
           className="font-counter text-gold-glow font-bold leading-none text-parchment"
-          style={{ fontSize: "clamp(5.5rem, 22vw, 8.5rem)" }}
+          style={{ fontSize: "clamp(3rem, min(16dvh, 8.5rem), 8.5rem)" }}
         >
           {life}
         </span>
-        <span className="mt-2 font-display text-xs font-bold uppercase tracking-[0.2em] text-parchment/80">
+        <span className="mt-1 font-display text-xs font-bold uppercase tracking-[0.2em] text-parchment/80">
           {name}
         </span>
 
         {life <= 5 && (
-          <span className="mt-3 flex animate-[survival-pulse_1.4s_ease-in-out_infinite] items-center gap-1.5 rounded-full border border-gold bg-[#451A03]/90 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.18em] text-[#FBBF24] shadow-[0_0_18px_rgba(212,175,55,0.35)]">
+          <span className="mt-2 flex animate-[survival-pulse_1.4s_ease-in-out_infinite] items-center gap-1.5 rounded-full border border-gold bg-[#451A03]/90 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.18em] text-[#FBBF24] shadow-[0_0_18px_rgba(212,175,55,0.35)]">
             <GiCrackedShield size={18} aria-hidden />
             Supervivencia
           </span>
@@ -182,15 +182,15 @@ export function PlayerPanel({
           En el panel del oponente (sector rotado 180°) el temporizador
           hereda ese giro, igual que el resto del panel. */}
       {typeof timerClock === "string" && (
-        <div className="pointer-events-none absolute inset-x-0 bottom-2 flex flex-col items-center gap-0.5">
-          <span className="font-display text-[10px] font-bold uppercase tracking-[0.25em] text-parchment/70">
+        <div className="pointer-events-none absolute inset-x-0 bottom-2 flex flex-col items-center gap-0">
+          <span className="font-display text-[10px] font-bold uppercase tracking-[0.25em] text-parchment/70 leading-none">
             Tiempo restante
           </span>
           <span
             className={`font-counter tabular-nums ${
               timerFinished ? "text-red-300" : "text-gold-bright text-gold-glow"
             }`}
-            style={{ fontSize: "clamp(1.75rem, 14vw, 4.5rem)" }}
+            style={{ fontSize: "clamp(1.5rem, min(11vw, 5.5dvh), 3.75rem)" }}
             aria-label={
               timerFinished
                 ? `Tiempo restante: ${timerClock} (tiempo cumplido)`
