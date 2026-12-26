@@ -2,6 +2,7 @@
 
 import { XCircle } from "@phosphor-icons/react";
 import { useEffect, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 
 interface ModalProps {
   open: boolean;
@@ -37,9 +38,9 @@ export function Modal({
 
   if (!open) return null;
 
-  return (
+  const backdrop = (
     <div
-      className="fixed inset-0 z-[100] flex items-end justify-center bg-black/70 p-3 pb-[calc(16px+var(--safe-bottom))] backdrop-blur-sm sm:items-center"
+      className="fixed inset-0 z-[100] flex items-center justify-center bg-black/70 p-4 backdrop-blur-sm"
       role="presentation"
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) onClose();
@@ -73,4 +74,7 @@ export function Modal({
       </section>
     </div>
   );
+
+  if (typeof document === "undefined") return null;
+  return createPortal(backdrop, document.body);
 }
