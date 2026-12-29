@@ -8587,7 +8587,7 @@
     "id": "embestidor-desertico",
     "nombre": "EMBESTIDOR DESÉRTICO",
     "coste": 3,
-    "texto": "Resguardo: 1.\nTemible.\nSiempre que ataque o bloquee, puedes\npagar X. Si lo haces, regresa la carta de\nunidad de coste X de tu Descarte a tu mano.",
+    "texto": "Resguardo: 1.\nTemible.\nSiempre que ataque o bloquee, puedes\npagar X. Si lo haces, regresa la carta de\nunidad objetivo de coste X de tu Descarte a tu mano.",
     "expansion": "RESURGIR",
     "rareza": "PLATA",
     "tipo": "UNIDAD",
@@ -8595,7 +8595,7 @@
     "subtipos": [
       "MONSTRUO"
     ],
-    "aclaraciones": null,
+    "aclaraciones": "Fe de erratas: Le faltó la aclaración de objetivo en la habilidad",
     "fuerza": 4,
     "resistencia": 3
   },
@@ -8798,7 +8798,7 @@
     "id": "resurgir-desde-la-tierra",
     "nombre": "RESURGIR DESDE LA TIERRA",
     "coste": 4,
-    "texto": "(En Profundidad, es Ininterrumpible).\nRegresa la carta de unidad de tu Descarte\nal campo. Si es de coste 4 o menos, gana\nFrenesí y Hurto hasta el final del turno.\nDe estas calamidades hay creadas miles, y por\ndiferentes propósitos. Como el Garruano, pensado\npara defender el desierto de indeseados.",
+    "texto": "(En Profundidad, es Ininterrumpible).\nRegresa la carta de unidad objetivo de tu Descarte\nal campo. Si es de coste 4 o menos, gana\nFrenesí y Hurto hasta el final del turno.\nDe estas calamidades hay creadas miles, y por\ndiferentes propósitos. Como el Garruano, pensado\npara defender el desierto de indeseados.",
     "expansion": "RESURGIR",
     "rareza": "BRONCE",
     "tipo": "ACCIÓN",
@@ -9123,7 +9123,7 @@
   },
   {
     "id": "oasis-de-deseos-escenario-elemental",
-    "nombre": "OASIS DE DESEOS ESCENARIO-ELEMENTAL",
+    "nombre": "OASIS DE DESEOS ESCENARIO",
     "coste": 4,
     "texto": "Sorpresivo. Cuando juegues esta orden, crea dos fichas djinn 2/3 con Evasion. Al inicio del turno de cada jugador, ese jugador elige 1 que no haya sido elegido por nadie aun: 1: Pon la unidad objetivo en el fondo. 2: Naturaliza el tesoro objetivo. Ganas 1 vida. 3: Roba una carta, luego descarga una carta. 4: Crea una ficha de tesoro.",
     "expansion": "RESURGIR",
@@ -9131,9 +9131,10 @@
     "tipo": "ESCENARIO",
     "supertipo": null,
     "subtipos": [
-      "ELEMENTAL"
+      "ELEMENTAL",
+      "DJINN"
     ],
-    "aclaraciones": null,
+    "aclaraciones": "Fe de erratas: La versión impresa le falta el subtipo Djinn",
     "fuerza": null,
     "resistencia": null
   },
@@ -9205,7 +9206,7 @@
     "id": "morphs-arlequin-amarillo",
     "nombre": "MORPHS,ARLEQUÍN AMARILLO",
     "coste": 5,
-    "texto": "Cuando juegues esta orden, regresa la\ncarta de unidad de coste 4 o menos de tu\nDescarte al campo.",
+    "texto": "Cuando juegues esta orden, regresa la\ncarta de unidad objetivo de coste 4 o menos de tu\nDescarte al campo.",
     "expansion": "RESURGIR",
     "rareza": "PLATA",
     "tipo": "UNIDAD",
@@ -9213,7 +9214,7 @@
     "subtipos": [
       "MIMÉTICO"
     ],
-    "aclaraciones": null,
+    "aclaraciones": "Fe de erratas: Le faltó la aclaración de objetivo en la habilidad",
     "fuerza": 1,
     "resistencia": 2
   },
@@ -9482,7 +9483,7 @@
     "id": "implosion-del-cristal",
     "nombre": "IMPLOSIÓN DEL CRISTAL",
     "coste": 3,
-    "texto": "Equipar:2.Durabilidad:2\nAparición en juego:\nCondena todos los permanentes no tesoro de\ncoste 2 o menos.\nDerrotado:\nRegresa la carta de tesoro de tu Averno\na Tesoros Agotados.",
+    "texto": "Equipar:2.Durabilidad:2\nAparición en juego:\nCondena todos los permanentes no tesoro de\ncoste 2 o menos.\nDerrotado:\nRegresa la carta de tesoro objetivo de tu Averno\na Tesoros Agotados.",
     "expansion": "RESURGIR",
     "rareza": "PLATA",
     "tipo": "ARMA",
@@ -9491,7 +9492,7 @@
       "DROW",
       "ETERNO"
     ],
-    "aclaraciones": null,
+    "aclaraciones": "Fe de erratas: Le faltó la aclaración de objetivo en la habilidad",
     "fuerza": null,
     "resistencia": null
   },
@@ -9613,7 +9614,7 @@
     "id": "la-roca-de-fuerza",
     "nombre": "LA ROCA DE FUERZA",
     "coste": 2,
-    "texto": "Sorpresivo.\nAparición en juego y \"4 y Destruir\":\nLa unidad objetivo gana Arrollar y +X/+0,\nsiendo X su fuerza. Siempre que esa\ndestrúyela.",
+    "texto": "Sorpresivo.\nAparición en juego y \"4 y Destruir\":\nLa unidad objetivo gana Arrollar y +X/+0 hasta el final del turno,\nsiendo X su fuerza. Siempre que esa\ndestrúyela.",
     "expansion": "RESURGIR",
     "rareza": "BRONCE",
     "tipo": "MONUMENTO",
@@ -9621,7 +9622,7 @@
     "subtipos": [
       "GIGANTE"
     ],
-    "aclaraciones": null,
+    "aclaraciones": "Fe de erratas: La habilidad es ´La unidad objetivo gana Arrollar y +X/+0 hasta el final del turno...´, le faltó la aclaración de hasta el final del turno.",
     "fuerza": null,
     "resistencia": null
   },
